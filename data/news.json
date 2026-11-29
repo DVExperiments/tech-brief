@@ -1,37 +1,87 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T21:45:08Z",
+  "updated_at": "2026-11-29T02:40:26Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-28T21:45:08Z",
+      "last_success_at": "2026-11-29T02:40:25Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-28T21:45:08Z",
+      "last_success_at": "2026-11-29T02:40:25Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-11-28T21:45:08Z",
+      "last_success_at": "2026-11-29T02:40:25Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-28T21:45:08Z",
+      "last_success_at": "2026-11-29T02:40:26Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "63184e2898b2f2a8ef80",
+      "source": "wired",
+      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+      "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+      "summary": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+      "image": "https://media.wired.com/photos/69248bc79646e5d0d46730d3/master/pass/Now's%20the%20Best%20Time%20to%20Upgrade%20to%20a%20Herman%20Miller%20Office%20Chair.png",
+      "published_at": "2026-11-29T02:00:38Z",
+      "category": "Gear"
+    },
+    {
+      "id": "06c0b73c73b188c8e03a",
+      "source": "wired",
+      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+      "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "summary": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+      "image": "https://media.wired.com/photos/68a91b1c8930cbd96bd0da81/master/pass/The%20Best%20Keyboards%20for%20Work%20and%20Play.png",
+      "published_at": "2026-11-29T01:59:08Z",
+      "category": "Gear"
+    },
+    {
+      "id": "c0b98facf32edd699bff",
+      "source": "verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early…",
+      "image": "",
+      "published_at": "2026-11-29T00:29:18Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "06cb2c8fd0a3d546eb3f",
+      "source": "wired",
+      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+      "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
+      "published_at": "2026-11-28T23:47:11Z",
+      "category": "Gear"
+    },
+    {
+      "id": "39e54a027127a9c92e8c",
+      "source": "wired",
+      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
+      "image": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg",
+      "published_at": "2026-11-28T22:33:42Z",
+      "category": "Gear"
+    },
     {
       "id": "2b4041516b341f4f2a74",
       "source": "wired",
@@ -133,16 +183,6 @@
       "category": "Black Friday"
     },
     {
-      "id": "c0b98facf32edd699bff",
-      "source": "verge",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early…",
-      "image": "",
-      "published_at": "2026-11-28T19:02:00Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "50d1048056b2e0c89380",
       "source": "wired",
       "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
@@ -181,16 +221,6 @@
       "image": "",
       "published_at": "2026-11-28T18:15:00Z",
       "category": "Black Friday"
-    },
-    {
-      "id": "06cb2c8fd0a3d546eb3f",
-      "source": "wired",
-      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-      "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
-      "published_at": "2026-11-28T18:15:00Z",
-      "category": "Gear"
     },
     {
       "id": "04e515977cf418985fdd",
@@ -301,16 +331,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg",
       "published_at": "2026-11-28T12:00:20Z",
       "category": "Features"
-    },
-    {
-      "id": "39e54a027127a9c92e8c",
-      "source": "wired",
-      "title": "The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-      "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
-      "image": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg",
-      "published_at": "2026-11-28T12:00:04Z",
-      "category": "Gear"
     },
     {
       "id": "9c8b4b20cda3b1f37f52",
@@ -499,26 +519,6 @@
       "url": "https://www.wired.com/story/udemy-promo-code/",
       "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
       "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "87bc148944938f201dc5",
-      "source": "wired",
-      "title": "Ray-Ban Promo Codes: Save 50% in November 2026",
-      "url": "https://www.wired.com/story/ray-ban-promo-code/",
-      "summary": "Upgrade your frames with major savings on classic shapes, custom designs, and prescription lenses using these verified Ray-Ban discounts.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "37f002868ef0db533ab7",
-      "source": "wired",
-      "title": "Altra Running Promo Codes: 10% Off November 2026",
-      "url": "https://www.wired.com/story/altra-promo-code/",
-      "summary": "Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
       "published_at": "2026-11-28T06:00:00Z",
       "category": "Gear"
     },

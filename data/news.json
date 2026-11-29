@@ -1,37 +1,97 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T02:40:26Z",
+  "updated_at": "2026-11-29T11:00:13Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T02:40:25Z",
+      "last_success_at": "2026-11-29T11:00:12Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T02:40:25Z",
+      "last_success_at": "2026-11-29T11:00:13Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-11-29T02:40:25Z",
+      "last_success_at": "2026-11-29T11:00:13Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T02:40:26Z",
+      "last_success_at": "2026-11-29T11:00:13Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "aeeb6b889e3f1f02603e",
+      "source": "wired",
+      "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
+      "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
+      "image": "https://media.wired.com/photos/6b06f703968691d675d1f192/master/pass/112526-Apple%20Parental%20Contorl.jpg",
+      "published_at": "2026-11-29T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "c54a2d1b960df02d630b",
+      "source": "wired",
+      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+      "url": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
+      "published_at": "2026-11-29T10:25:05Z",
+      "category": "Gear"
+    },
+    {
+      "id": "3f0a95f68fc61d5d552b",
+      "source": "wired",
+      "title": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "url": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
+      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
+      "published_at": "2026-11-29T10:04:17Z",
+      "category": "Gear"
+    },
+    {
+      "id": "dc4f6ce28f8625b07685",
+      "source": "wired",
+      "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
+      "url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
+      "summary": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
+      "image": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/master/pass/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg",
+      "published_at": "2026-11-29T10:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7f6865257e4fe0a41838",
+      "source": "wired",
+      "title": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+      "url": "https://www.wired.com/story/black-friday-best-buy-deals-11-29-2026/",
+      "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
+      "image": "https://media.wired.com/photos/6b065575c1bbde0424406c60/master/pass/The-Best-Black-Friday-Tech-Deals-at-Best-Buy.jpg",
+      "published_at": "2026-11-29T09:53:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "fff046199c99920f6d69",
+      "source": "wired",
+      "title": "The Best Black Friday Deals of 2026: Deepest Discounts on Our Editor's Favorite Gadgets",
+      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
+      "published_at": "2026-11-29T09:46:47Z",
+      "category": "Gear"
+    },
     {
       "id": "63184e2898b2f2a8ef80",
       "source": "wired",
@@ -141,16 +201,6 @@
       "image": "",
       "published_at": "2026-11-28T20:15:00Z",
       "category": "Black Friday"
-    },
-    {
-      "id": "c54a2d1b960df02d630b",
-      "source": "wired",
-      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-      "url": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
-      "published_at": "2026-11-28T20:15:00Z",
-      "category": "Gear"
     },
     {
       "id": "265447430196787536f9",
@@ -469,56 +519,6 @@
       "url": "https://www.wired.com/story/top-walmart-promo-codes/",
       "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
       "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "2bcce98c18a65edce8c0",
-      "source": "wired",
-      "title": "Govee Discount Codes and Deals: 30% Off",
-      "url": "https://www.wired.com/story/govee-discount-code/",
-      "summary": "New to Govee? Get a $5 coupon on your first purchase just for signing up.",
-      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "8f61b74ad57364bcd55e",
-      "source": "wired",
-      "title": "Motley Fool Promo Code: $200 Off on Stock Advisor November 2026",
-      "url": "https://www.wired.com/story/the-motley-fool-promo-code/",
-      "summary": "Scale your portfolio for less with these verified The Motley Fool membership discounts, stock advisor promo codes, and Epic Bundle deals.",
-      "image": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "567d1b48fbaa56355cfe",
-      "source": "wired",
-      "title": "Corsair Discount Code: Up to 50% Off for November 2026",
-      "url": "https://www.wired.com/story/corsair-coupon/",
-      "summary": "Upgrade your gaming setup or PC build for less with these verified Corsair coupon codes, student discounts, and refurbished deals.",
-      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "2110335493358b70a6aa",
-      "source": "wired",
-      "title": "Zoro Coupon Codes: 20% Off November 2026",
-      "url": "https://www.wired.com/story/zoro-promo-code/",
-      "summary": "Find the best Zoro coupon codes, deals, and free shipping offers to save big on industrial equipment, tools, and supplies in November 2026.",
-      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
-      "published_at": "2026-11-28T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ce4b29e12ad2a4415cbd",
-      "source": "wired",
-      "title": "Udemy Coupon Codes: 20% Off November 2026",
-      "url": "https://www.wired.com/story/udemy-promo-code/",
-      "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
-      "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
       "published_at": "2026-11-28T06:00:00Z",
       "category": "Gear"
     },

@@ -1,37 +1,147 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T19:14:31Z",
+  "updated_at": "2026-11-30T01:23:53Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T19:14:31Z",
+      "last_success_at": "2026-11-30T01:23:53Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T19:14:31Z",
+      "last_success_at": "2026-11-30T01:23:53Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-11-29T19:14:31Z",
+      "last_success_at": "2026-11-30T01:23:53Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-29T19:14:31Z",
+      "last_success_at": "2026-11-30T01:23:53Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "fa8a3b45fcdaaadf4c47",
+      "source": "wired",
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+      "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/master/pass/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg",
+      "published_at": "2026-11-30T00:58:10Z",
+      "category": "Gear"
+    },
+    {
+      "id": "fff046199c99920f6d69",
+      "source": "wired",
+      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+      "summary": "It's not too late to shop the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
+      "published_at": "2026-11-30T00:17:24Z",
+      "category": "Gear"
+    },
+    {
+      "id": "e22147bac2116b4b6c3b",
+      "source": "verge",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest…",
+      "image": "",
+      "published_at": "2026-11-29T22:21:43Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "41f5dcd818781c92215b",
+      "source": "wired",
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+      "url": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
+      "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
+      "image": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg",
+      "published_at": "2026-11-29T21:44:34Z",
+      "category": "Gear"
+    },
+    {
+      "id": "554e00d02ff3f4ade4f5",
+      "source": "verge",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a…",
+      "image": "",
+      "published_at": "2026-11-29T21:43:48Z",
+      "category": "AI"
+    },
+    {
+      "id": "2abfbef209d576f29889",
+      "source": "verge",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024…",
+      "image": "",
+      "published_at": "2026-11-29T21:01:01Z",
+      "category": "Column"
+    },
+    {
+      "id": "6abbc33a45571cd5e260",
+      "source": "verge",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at…",
+      "image": "",
+      "published_at": "2026-11-29T20:30:00Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "61d7e92d4e1810d5c20f",
+      "source": "verge",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and…",
+      "image": "",
+      "published_at": "2026-11-29T20:02:26Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "460622a3abb8cb3f8d16",
+      "source": "verge",
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can…",
+      "image": "",
+      "published_at": "2026-11-29T20:00:00Z",
+      "category": "Audio"
+    },
+    {
+      "id": "ea097ad27d379b4c4c0d",
+      "source": "wired",
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "url": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/",
+      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
+      "published_at": "2026-11-29T19:58:15Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7c2ca0d3102d0ab52e2b",
+      "source": "verge",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of…",
+      "image": "",
+      "published_at": "2026-11-29T19:48:46Z",
+      "category": "Black Friday"
+    },
     {
       "id": "2c2051cb94fbc0881b51",
       "source": "wired",
@@ -41,16 +151,6 @@
       "image": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
       "published_at": "2026-11-29T18:40:00Z",
       "category": "Gear"
-    },
-    {
-      "id": "ed00d3a77d88ca2a8d5c",
-      "source": "verge",
-      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to…",
-      "image": "",
-      "published_at": "2026-11-29T18:33:42Z",
-      "category": "Cyber Monday"
     },
     {
       "id": "db8551c309502748a81c",
@@ -83,6 +183,16 @@
       "category": "Black Friday"
     },
     {
+      "id": "ed00d3a77d88ca2a8d5c",
+      "source": "verge",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to…",
+      "image": "",
+      "published_at": "2026-11-29T17:17:00Z",
+      "category": "Cyber Monday"
+    },
+    {
       "id": "d5b48614991632e7af22",
       "source": "verge",
       "title": "How GoPro built a better action camera at the exact right time",
@@ -105,7 +215,7 @@
     {
       "id": "133aa1774ff3b392232e",
       "source": "wired",
-      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
       "url": "https://www.wired.com/live/cyber-monday-live-2026/",
       "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
       "image": "https://media.wired.com/photos/692cea5db985ca582649d57c/master/pass/Wired%20-%20Cyber%20monday%20live.jpg",
@@ -143,16 +253,6 @@
       "category": "Elon Musk"
     },
     {
-      "id": "e22147bac2116b4b6c3b",
-      "source": "verge",
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest…",
-      "image": "",
-      "published_at": "2026-11-29T15:14:23Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "6f109def820c42d46bab",
       "source": "verge",
       "title": "The best Cyber Monday deals on our favorite smart home gear",
@@ -170,16 +270,6 @@
       "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
       "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg",
       "published_at": "2026-11-29T14:47:40Z",
-      "category": "Gear"
-    },
-    {
-      "id": "fff046199c99920f6d69",
-      "source": "wired",
-      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
-      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg",
-      "published_at": "2026-11-29T14:16:10Z",
       "category": "Gear"
     },
     {
@@ -603,36 +693,6 @@
       "category": "Features"
     },
     {
-      "id": "9c8b4b20cda3b1f37f52",
-      "source": "wired",
-      "title": "7 Pro Tips to Get More Out of the Google Health App",
-      "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-      "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
-      "image": "https://media.wired.com/photos/6b057e3f74d3321439b6c95a/master/pass/GettyImages-2274928644.jpg",
-      "published_at": "2026-11-28T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "5488a3d6602598a8151d",
-      "source": "wired",
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-28-2026/",
-      "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "image": "https://media.wired.com/photos/6b00a8e85e9b91466a86b55b/master/pass/The-Best-Black-Friday-Nintendo-Switch-2-Deals.jpg",
-      "published_at": "2026-11-28T11:33:21Z",
-      "category": "Gear"
-    },
-    {
-      "id": "4dac2834bf40d1e42319",
-      "source": "wired",
-      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-      "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-      "summary": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
-      "image": "https://media.wired.com/photos/6afdfad71581bbef3a3945cc/master/pass/Swift_in_space_15_ac.jpg",
-      "published_at": "2026-11-28T11:30:00Z",
-      "category": "Science"
-    },
-    {
       "id": "26bd12d117461465a474",
       "source": "verge",
       "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
@@ -650,16 +710,6 @@
       "summary": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post, and this one…",
       "image": "",
       "published_at": "2026-11-28T03:28:32Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "7c2ca0d3102d0ab52e2b",
-      "source": "verge",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of…",
-      "image": "",
-      "published_at": "2026-11-28T01:30:00Z",
       "category": "Black Friday"
     },
     {
@@ -720,56 +770,6 @@
       "summary": "No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding which movie to…",
       "image": "",
       "published_at": "2026-11-27T23:30:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "4cf2937e0a98a3de8932",
-      "source": "verge",
-      "title": "The new iPad Mini is getting its first major discount for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "summary": "We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable discount for…",
-      "image": "",
-      "published_at": "2026-11-27T22:30:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "38aafe058070f24b6245",
-      "source": "verge",
-      "title": "Allstate has been suffering an outage since Monday",
-      "url": "https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday",
-      "summary": "On Monday, November 23rd, Allstate began dealing with an outage that has impacted its website, mobile apps, and roadside assistance service. It's just the latest company, including Microsoft and JPMorgan Chase, to…",
-      "image": "",
-      "published_at": "2026-11-27T21:52:42Z",
-      "category": "News"
-    },
-    {
-      "id": "cad4febd3a1b363ed371",
-      "source": "verge",
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "summary": "While deals on consoles and key PC components are in short supply during Black Friday (or simply not good enough to warrant covering), there are numerous fantastic discounts on video games, accessories, and…",
-      "image": "",
-      "published_at": "2026-11-27T21:50:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "f2ec007fd58724c8e8fc",
-      "source": "verge",
-      "title": "My favorite MPC beat maker is ready for your vibe-coded firmware and effects",
-      "url": "https://www.theverge.com/gadgets/1044485/mpc-sample-firmware-sdk",
-      "summary": "Akai is continuing to open up its various music-making platforms with the MPC Sample 1.4 firmware. My favorite (and the most affordable) of the MPC samplers has become a popular home for vibe-coded custom firmwares…",
-      "image": "",
-      "published_at": "2026-11-27T20:48:04Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "f8565c79d00886e6da3e",
-      "source": "verge",
-      "title": "Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday",
-      "url": "https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale",
-      "summary": "If our sub-$30 Black Friday roundup has you hungry for more great gadgets at low prices, you can currently grab the Nothing CMF Buds 2A in black starting at $17.89 on Amazon for Black Friday, which is about $11…",
-      "image": "",
-      "published_at": "2026-11-27T20:30:00Z",
       "category": "Black Friday"
     },
     {

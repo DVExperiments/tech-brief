@@ -1,37 +1,367 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T23:42:59Z",
+  "updated_at": "2026-12-01T12:16:55Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-30T23:42:59Z",
+      "last_success_at": "2026-12-01T12:16:55Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-30T23:42:59Z",
+      "last_success_at": "2026-12-01T12:16:55Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 31,
-      "last_success_at": "2026-11-30T23:42:59Z",
+      "count": 33,
+      "last_success_at": "2026-12-01T12:16:55Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-11-30T23:42:59Z",
+      "last_success_at": "2026-12-01T12:16:55Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "f80b8bc463b3ca2c2ff3",
+      "source": "verge",
+      "title": "This car really sucks",
+      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+      "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge…",
+      "image": "",
+      "published_at": "2026-12-01T12:00:00Z",
+      "category": "Electric Cars"
+    },
+    {
+      "id": "026c71b7c89e4ff268b9",
+      "source": "mit",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the…",
+      "image": "",
+      "published_at": "2026-12-01T12:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "815dac403d83289f82fa",
+      "source": "verge",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time…",
+      "image": "",
+      "published_at": "2026-12-01T11:48:41Z",
+      "category": "AI"
+    },
+    {
+      "id": "a1248d5d3c0509fafbd4",
+      "source": "wired",
+      "title": "If You Only Read One Book About Shitty Men, Make It This",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "summary": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
+      "image": "https://media.wired.com/photos/6b0e1ab523cacc4bf1ca72b8/master/pass/Big-Interview-UV-Jon-Ronson.jpg",
+      "published_at": "2026-12-01T11:30:00Z",
+      "category": "The Big Story"
+    },
+    {
+      "id": "f9786830e2dae59b0d82",
+      "source": "verge",
+      "title": "Is this working?",
+      "url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+      "summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values…",
+      "image": "",
+      "published_at": "2026-12-01T11:00:02Z",
+      "category": "Features"
+    },
+    {
+      "id": "4d99e0ed11f472f619c0",
+      "source": "wired",
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+      "image": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg",
+      "published_at": "2026-12-01T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "1f7ac601085b9b531d16",
+      "source": "wired",
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+      "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg",
+      "published_at": "2026-12-01T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "961429b3e107cd870f18",
+      "source": "wired",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "image": "https://media.wired.com/photos/6b0ddc34f39696d0a74eccc8/master/pass/GettyImages-2299098173.jpg",
+      "published_at": "2026-12-01T10:30:00Z",
+      "category": "Politics"
+    },
+    {
+      "id": "a91a29a673bb1348955b",
+      "source": "mit",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of…",
+      "image": "",
+      "published_at": "2026-12-01T10:25:16Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "5f090d4ad423e1e8d802",
+      "source": "verge",
+      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+      "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps…",
+      "image": "",
+      "published_at": "2026-12-01T10:00:00Z",
+      "category": "Audio"
+    },
+    {
+      "id": "569461adc9f200ec5e97",
+      "source": "wired",
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "summary": "The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.",
+      "image": "https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/master/pass/KULTURELL_03.jpg",
+      "published_at": "2026-12-01T09:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "17f7d40e829738e82938",
+      "source": "verge",
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But…",
+      "image": "",
+      "published_at": "2026-12-01T06:08:37Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "eb52d7239d30b4616b01",
+      "source": "verge",
+      "title": "The best last-minute deals to grab for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be…",
+      "image": "",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "60ad035bdf279ccc12e9",
+      "source": "wired",
+      "title": "Loop Earplugs Discount Codes: 25% Off",
+      "url": "https://www.wired.com/story/loop-earplugs-discount-code/",
+      "summary": "Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.",
+      "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "195a3ff89573b33c6ef5",
+      "source": "wired",
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "url": "https://www.wired.com/story/uber-eats-promo-code/",
+      "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+      "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "fedebf0cdaf219f861d5",
+      "source": "wired",
+      "title": "Columbia Promo Codes: 15% Off | December 2026",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "6b20f817163097bd83a8",
+      "source": "wired",
+      "title": "Norton Coupon Codes: Up to 58% Off",
+      "url": "https://www.wired.com/story/norton-coupon-code/",
+      "summary": "Whether you’re looking to protect your small business or your personal computer, we have the top coupons and deals to help you save at Norton.",
+      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "53507d55cace6973a278",
+      "source": "wired",
+      "title": "Valvoline Coupons and Promo Codes for December 2026",
+      "url": "https://www.wired.com/story/valvoline-coupons/",
+      "summary": "We've gathered all the top Valvoline coupons and promo codes for 2026, including deals on full synthetic oil changes and other essential maintenance.",
+      "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "416632ed5ad9a7981737",
+      "source": "wired",
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "url": "https://www.wired.com/story/hungryroot-promo-code/",
+      "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+      "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "525a5e645569d3e22b70",
+      "source": "wired",
+      "title": "NZXT Discount Codes: 50% Off in December 2026",
+      "url": "https://www.wired.com/story/nzxt-discount-code/",
+      "summary": "Save 50%, plus up to $250 with NZXT promo codes and discounts.",
+      "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "b854d1cf87417218d0d0",
+      "source": "wired",
+      "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+      "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "5abbe246fc72e9e2cacb",
+      "source": "wired",
+      "title": "Target Promo Code: $50 Off | December 2026",
+      "url": "https://www.wired.com/story/target-promo-code/",
+      "summary": "Get $50 off your next order or up to 50% off site wide with Target coupon codes and Circle deals.",
+      "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "c85cb1ebd0e58206a21a",
+      "source": "wired",
+      "title": "Coleman Promo Codes and Deals: Up to 75% Off in December 2026",
+      "url": "https://www.wired.com/story/coleman-promo-code/",
+      "summary": "Gear up for your next adventure with these Coleman coupons and discount codes to save on camping essentials and outdoor gear.",
+      "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "559c313e50395334cb0a",
+      "source": "wired",
+      "title": "Hulu Promo Codes & Discounts: 20% Off in December 2026",
+      "url": "https://www.wired.com/story/hulu-promo-code/",
+      "summary": "Students can get a Hulu plan for $1.99 per month. Get more details on this and other great deals below.",
+      "image": "https://media.wired.com/photos/66ea0770dbf190a9d5157ecd/master/pass/WIRED-Coupons-7.jpg",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "8e0818bcc64684f69f03",
+      "source": "wired",
+      "title": "30% Off Tempur-Pedic Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/tempur-pedic-promo-code/",
+      "summary": "Whether you’re looking to upgrade your mattress or swap out your bedding, browse our Tempur-Pedic coupons for up to $300 off and the best sleep of your life.",
+      "image": "https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "cafcd932ee246ffcfd01",
+      "source": "wired",
+      "title": "Petlibro Offers: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/petlibro-discount-code/",
+      "summary": "Save on Petlibro essentials, including automatic feeders, water fountains, and accessories to keep cats and dogs fed, hydrated, and comfortable every day.",
+      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7917344e344b24cd336f",
+      "source": "wired",
+      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "url": "https://www.wired.com/story/hr-block-coupon/",
+      "summary": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "published_at": "2026-12-01T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "58c51e9a0f56fd520e1c",
+      "source": "verge",
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers…",
+      "image": "",
+      "published_at": "2026-12-01T03:12:56Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "cc768289d70882335034",
+      "source": "verge",
+      "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+      "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario…",
+      "image": "",
+      "published_at": "2026-12-01T02:46:53Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "ad6799a2d6720110b083",
+      "source": "verge",
+      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+      "summary": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and…",
+      "image": "",
+      "published_at": "2026-12-01T01:00:00Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "de82c1bb0d685396eca1",
+      "source": "verge",
+      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The…",
+      "image": "",
+      "published_at": "2026-12-01T00:44:30Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "14cb375f26f54a42d1cb",
+      "source": "wired",
+      "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
+      "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+      "summary": "Large swaths of Southern California are under flash flood warnings as a powerful storm brings heavy rains and gusty winds ashore starting Monday evening.",
+      "image": "https://media.wired.com/photos/6b0dc8e190321b60e773bbb8/master/pass/Heavy-Rain-LA-Fire-Burn-Scars-Are-Recipe-for-Mudslide-Disaster-Science-2305531739.jpg",
+      "published_at": "2026-12-01T00:35:13Z",
+      "category": "Science"
+    },
+    {
+      "id": "28f9981fbc37799f7729",
+      "source": "wired",
+      "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
+      "url": "https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/",
+      "summary": "Grab the carry-ons, toiletry bags, and packing cubes WIRED writers and editors bring on their own trips.",
+      "image": "https://media.wired.com/photos/6893588e2d5fc658cf0c25e4/master/pass/Packing%20Cubes-2024_00-Lede.jpg",
+      "published_at": "2026-12-01T00:13:12Z",
+      "category": "Gear"
+    },
     {
       "id": "42411c10e52ee70c74db",
       "source": "ars",
@@ -65,7 +395,7 @@
     {
       "id": "51e18348449e8427c8ec",
       "source": "wired",
-      "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+      "title": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
       "url": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
       "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
       "image": "https://media.wired.com/photos/6a823658a0ec4702efa7eaf3/master/pass/Review-(2026)--CookUnity-Prepared-Delivery-Meals.jpg",
@@ -95,29 +425,19 @@
     {
       "id": "f18d8e7ad166711f9389",
       "source": "wired",
-      "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
+      "title": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
       "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Cyber Monday.",
+      "summary": "Apple’s cheapest MacBook is down to $599, and Microsoft’s 13.8-inch Surface Laptop is $470 off.",
       "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
       "published_at": "2026-11-30T22:04:09Z",
       "category": "Gear"
     },
     {
-      "id": "eb52d7239d30b4616b01",
-      "source": "verge",
-      "title": "The best Cyber Monday deals we’ve found so far",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases…",
-      "image": "",
-      "published_at": "2026-11-30T21:58:49Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "f5ed9bde7057d368ff72",
       "source": "wired",
-      "title": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers",
+      "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
       "url": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-      "summary": "From a brand-new metallic Kindle to Alexa-powered smart speakers, these are the Amazon device Cyber Monday sales you won’t want to miss.",
+      "summary": "From Kindles and Echo speakers to smart-home gadgets and Fire TV devices, these are the Amazon deals worth grabbing before Cyber Monday ends.",
       "image": "https://media.wired.com/photos/6abd58106f8c64341c3fc8f7/master/pass/Best%20Early%20Amazon%20Device%20Deals%20092026%20top%20art%20SOURCE%20Amazon.jpg",
       "published_at": "2026-11-30T21:38:56Z",
       "category": "Gear"
@@ -255,9 +575,9 @@
     {
       "id": "9c010dc97467815fea29",
       "source": "wired",
-      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+      "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)",
       "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
-      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo.",
+      "summary": "Cyber Monday is winding down, but the Air, Neo, and Pro are all still on sale.",
       "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
       "published_at": "2026-11-30T19:30:00Z",
       "category": "Gear"
@@ -285,9 +605,9 @@
     {
       "id": "80f95b9441129514afef",
       "source": "wired",
-      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "title": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games",
       "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
-      "summary": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games.",
+      "summary": "We found discounts on toys and games we’ve played with and loved, from Magna-Tiles to the crowd-pleasing Herd Mentality.",
       "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg",
       "published_at": "2026-11-30T18:56:34Z",
       "category": "Gear"
@@ -295,9 +615,9 @@
     {
       "id": "9c2f8a8481fd3c545c83",
       "source": "wired",
-      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
       "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
-      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
+      "summary": "Some of the best prices have already disappeared. Here are the discounts on WIRED-tested Apple gear you can still grab.",
       "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/master/pass/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg",
       "published_at": "2026-11-30T18:30:00Z",
       "category": "Gear"
@@ -365,9 +685,9 @@
     {
       "id": "fc264d733ed957792308",
       "source": "wired",
-      "title": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
+      "title": "Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
       "url": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
-      "summary": "Always wanted a Sonos speaker but scared off by the price? Cyber Monday is one of the best times to shop the brand.",
+      "summary": "Cyber Monday deals bring two of our favorite Sonos soundbars to their lowest prices yet.",
       "image": "https://media.wired.com/photos/6b0789a23bd9d3dedf314ef2/master/pass/The-Best-Black-Friday-Sonos-Deals.jpg",
       "published_at": "2026-11-30T16:41:11Z",
       "category": "Gear"
@@ -395,7 +715,7 @@
     {
       "id": "a555bcca0c46b52d59ac",
       "source": "wired",
-      "title": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off",
+      "title": "Best Cyber Monday AirPods Deals (2026): Last Call for up to $150 Off",
       "url": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
       "summary": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
       "image": "https://media.wired.com/photos/6a6a501f4a743f1551e95445/master/pass/If-You%E2%80%99ve-Been-Waiting-to-Upgrade-Your-AirPods,-This-Is-Your-Chance.jpg",
@@ -407,7 +727,7 @@
       "source": "wired",
       "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
       "url": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/",
-      "summary": "Get these discounts on Apple’s best iPads before Cyber Monday sales end, including $150 off the latest iPad Air.",
+      "summary": "Whether you want a compact tablet for travel or more room for multitasking, here are the iPad discounts we’d check before calling it a night.",
       "image": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg",
       "published_at": "2026-11-30T16:14:53Z",
       "category": "Gear"
@@ -415,41 +735,11 @@
     {
       "id": "66f1990eb3a02fac5365",
       "source": "wired",
-      "title": "The Best Cyber Monday Streaming Deals (2026): Up to 62% Off Disney, HBO, and More",
+      "title": "The Best Last-Minute Cyber Monday Streaming Deals (2026): Up to 62% Off",
       "url": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026/",
-      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage of these last-minute deals.",
       "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg",
       "published_at": "2026-11-30T15:57:18Z",
-      "category": "Gear"
-    },
-    {
-      "id": "4ffaa9f55d954ea68834",
-      "source": "wired",
-      "title": "The Best Cyber Monday Gaming Deals I’ve Found (2026)",
-      "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/",
-      "summary": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far.",
-      "image": "https://media.wired.com/photos/6a8c77cd68e309e12a12eda0/master/pass/The-Gaming-Headset-I-Use-Every-Day-Is-on-Sale-in-3-of-4-Color-Options.jpg",
-      "published_at": "2026-11-30T15:30:15Z",
-      "category": "Gear"
-    },
-    {
-      "id": "c7856d4774c1a12a9e2b",
-      "source": "wired",
-      "title": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)",
-      "url": "https://www.wired.com/story/currentbody-cyber-monday-deals-11-30-2026/",
-      "summary": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
-      "image": "https://media.wired.com/photos/6920afe3ed8e2a8960c3319b/master/pass/The%20Best%20Red%20Light%20Therapy%20Mask%20You%20Can%20Buy%20Is%20Currently%20on%20Sale.png",
-      "published_at": "2026-11-30T15:20:19Z",
-      "category": "Gear"
-    },
-    {
-      "id": "cbad8e16938dc747b7f9",
-      "source": "wired",
-      "title": "19 Best Buy Cyber Monday Deals on Hot Tech (2026): Up to 65% Off",
-      "url": "https://www.wired.com/story/cyber-monday-best-buy-deals-11-30-2026/",
-      "summary": "Score deals of up to 65 percent off on WIRED-tested headphones, laptops, and soundbars.",
-      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
-      "published_at": "2026-11-30T14:58:08Z",
       "category": "Gear"
     },
     {
@@ -461,56 +751,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
       "published_at": "2026-11-30T14:40:03Z",
       "category": "AI"
-    },
-    {
-      "id": "f8573312506996a9263f",
-      "source": "wired",
-      "title": "Last Chance: Save Up to 38% on WIRED-Tested Espresso Machines (2026)",
-      "url": "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026/",
-      "summary": "Score discounts on WIRED-tested coffee gear before these Cyber Monday savings disappear.",
-      "image": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/master/pass/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg",
-      "published_at": "2026-11-30T14:33:21Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9f8d10b668b8f730fc32",
-      "source": "wired",
-      "title": "30 Best Cyber Monday Deals Under $100 (2026)",
-      "url": "https://www.wired.com/story/best-cyber-monday-deals-under-100-11-30-2026/",
-      "summary": "Here are the best Cyber Monday discounts we’ve found so far on WIRED-tested gear.",
-      "image": "https://media.wired.com/photos/6b0657c48c678381572b588c/master/pass/The-Best-Black-Friday-Deals-for-$100-or-Less.jpg",
-      "published_at": "2026-11-30T14:20:33Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ef4c222a61e8375e97b8",
-      "source": "wired",
-      "title": "17 Best Cyber Monday Headphone Deals (2026): Up to 57% Off",
-      "url": "https://www.wired.com/story/cyber-monday-headphone-deals-11-30-26/",
-      "summary": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more.",
-      "image": "https://media.wired.com/photos/6af7d0c3d135dcb52741f5c1/master/pass/The-Best-Early-Black-Friday-Headphone-Deals.jpg",
-      "published_at": "2026-11-30T14:16:40Z",
-      "category": "Gear"
-    },
-    {
-      "id": "b82f3e1a0e64b0da1e0f",
-      "source": "wired",
-      "title": "The 18 Best Cyber Monday TV Deals (2026): Up to 60% Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-tv-deals-11-30-2026/",
-      "summary": "The best Cyber Monday TV deals are here. Snag up to 60 percent off some of the best WIRED-tested TVs from TCL, Samsung, Hisense, and more ahead of the holidays.",
-      "image": "https://media.wired.com/photos/6af63561cf6e4fa5fe151274/master/pass/The-Best-Early-Black-Friday-TV-Deals.jpg",
-      "published_at": "2026-11-30T14:12:47Z",
-      "category": "Gear"
-    },
-    {
-      "id": "66e87717a190499f7669",
-      "source": "wired",
-      "title": "The 36 Best REI Holiday Sale Outdoor Deals (2026)",
-      "url": "https://www.wired.com/story/best-rei-cyber-week-outdoor-deals-2026/",
-      "summary": "Stock up on outdoor gear and gifts for friends at REI’s annual holiday sale.",
-      "image": "https://media.wired.com/photos/6af78becda0b3f5acb040c4d/master/pass/The-21-Best-REI-Holiday-Sale-Outdoor-Deals.jpg",
-      "published_at": "2026-11-30T13:27:51Z",
-      "category": "Gear"
     },
     {
       "id": "de585c9dce9bcb747b0e",
@@ -533,16 +773,6 @@
       "category": "Artificial intelligence"
     },
     {
-      "id": "133aa1774ff3b392232e",
-      "source": "wired",
-      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-      "url": "https://www.wired.com/live/cyber-monday-live-2026/",
-      "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
-      "image": "https://media.wired.com/photos/692cea5db985ca582649d57c/master/pass/Wired%20-%20Cyber%20monday%20live.jpg",
-      "published_at": "2026-11-30T12:50:49Z",
-      "category": "Gear"
-    },
-    {
       "id": "22e84263efe70c183d89",
       "source": "ars",
       "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
@@ -551,36 +781,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-1152x648.jpg",
       "published_at": "2026-11-30T12:00:18Z",
       "category": "Features"
-    },
-    {
-      "id": "6c82fa400035c0677aac",
-      "source": "wired",
-      "title": "Best Cyber Monday Nintendo Switch 2 Deals (2026): Up to $50 Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026/",
-      "summary": "Get your game on for less with these Cyber Monday deals on official Nintendo Switch 2 bundles and games.",
-      "image": "https://media.wired.com/photos/6b00a8e85e9b91466a86b55b/master/pass/The-Best-Black-Friday-Nintendo-Switch-2-Deals.jpg",
-      "published_at": "2026-11-30T11:26:32Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9fb6b1027249598239c0",
-      "source": "wired",
-      "title": "I Found the Best Cyber Monday Phone Deals (2026): Up to 50% Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
-      "summary": "If you're due for an upgrade, you need to check out these tempting Cyber Monday phone deals.",
-      "image": "https://media.wired.com/photos/6afde765a3ba61ac1ff46232/master/pass/The-Best-Early-Black-Friday-Phone-Deals.jpg",
-      "published_at": "2026-11-30T11:13:17Z",
-      "category": "Gear"
-    },
-    {
-      "id": "de1428a91645644a1e7f",
-      "source": "wired",
-      "title": "Trump Media Is in a World of Trouble",
-      "url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
-      "summary": "The company behind Truth Social faces a plummeting stock price, multiple investigations, and just took out $450 million in loans on Monday. And that’s just for starters.",
-      "image": "https://media.wired.com/photos/6b05d02b06fb65b683c9ce3c/master/pass/Trump-Media-Business-2305544656.jpg",
-      "published_at": "2026-11-30T11:00:00Z",
-      "category": "Business"
     },
     {
       "id": "7426594f776b1db4713f",
@@ -593,36 +793,6 @@
       "category": "Law"
     },
     {
-      "id": "2574a2c6b45f9bd2d81e",
-      "source": "wired",
-      "title": "I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)",
-      "url": "https://www.wired.com/story/best-cyber-monday-tech-deals-11-29-26/",
-      "summary": "The best Cyber Monday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-      "image": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
-      "published_at": "2026-11-30T10:33:09Z",
-      "category": "Gear"
-    },
-    {
-      "id": "e9ff6c0a3c32df3396ce",
-      "source": "wired",
-      "title": "I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)",
-      "url": "https://www.wired.com/story/best-cyber-monday-tech-deals-11-30-26/",
-      "summary": "The best Cyber Monday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-      "image": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg",
-      "published_at": "2026-11-30T10:33:09Z",
-      "category": "Gear"
-    },
-    {
-      "id": "e2b17aa1c9ee4b5b4a27",
-      "source": "wired",
-      "title": "Add Almost Anything to Your Apple Wallet or Google Wallet",
-      "url": "https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/",
-      "summary": "Not every pass, ticket, coupon, or discount card is compatible with your phone’s digital wallet. A couple of free apps can solve that for you.",
-      "image": "https://media.wired.com/photos/6b05b90a537ea9583b165f2e/master/pass/112426-Add%20Anything%20E%20Wallet.jpg",
-      "published_at": "2026-11-30T10:30:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "2da34fad3cc70926d0ed",
       "source": "mit",
       "title": "AI learns from us. How can we learn from AI?",
@@ -631,66 +801,6 @@
       "image": "",
       "published_at": "2026-11-30T10:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "776ebb4d9a9e32485952",
-      "source": "wired",
-      "title": "The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off",
-      "url": "https://www.wired.com/story/amazon-cyber-monday-deals-11-30-2026/",
-      "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products until the end of today.",
-      "image": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg",
-      "published_at": "2026-11-30T09:43:42Z",
-      "category": "Gear"
-    },
-    {
-      "id": "040344a74b5a008e398a",
-      "source": "wired",
-      "title": "Best Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026/",
-      "summary": "If a Dyson vacuum is on yours (or a loved one’s) Christmas list, don't sleep on the Cyber Monday sales.",
-      "image": "https://media.wired.com/photos/6afdff856266953106784d1e/master/pass/The-Best-Early-Black-Friday-Deals-on-Dyson-Vacuums.jpg",
-      "published_at": "2026-11-30T09:38:12Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ca17a43205341e76b76b",
-      "source": "wired",
-      "title": "Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
-      "url": "https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/",
-      "summary": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
-      "image": "https://media.wired.com/photos/6affa2c5fc894cda63c23f38/master/pass/Roborock%E2%80%99s-Early-Black-Friday-Sale-Isn%E2%80%99t-One-to-Miss.jpg",
-      "published_at": "2026-11-30T09:07:46Z",
-      "category": "Gear"
-    },
-    {
-      "id": "17dfa9ed6cc9cb835f6b",
-      "source": "wired",
-      "title": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off",
-      "url": "https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/",
-      "summary": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Cyber Monday is your last chance to shop some of the best e-reader deals.",
-      "image": "https://media.wired.com/photos/6b065cf9cc0f89d6f7338ba8/master/pass/The-Best-Black-Friday-Kindle-Deals-(and-Other-E-Readers,-Too!).jpg",
-      "published_at": "2026-11-30T08:30:40Z",
-      "category": "Gear"
-    },
-    {
-      "id": "e57cfa98be5cbf32a0ad",
-      "source": "wired",
-      "title": "The New Amazon Kindle is On Sale (20% off) for Cyber Monday (2026)",
-      "url": "https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/",
-      "summary": "The 2026 Kindle and Kindle Aluminum get their first-ever deal event discount for Cyber Monday.",
-      "image": "https://media.wired.com/photos/6b00f9e814eeaa83681a415e/master/pass/Kindle-(32-MB,-Aluminum).jpg",
-      "published_at": "2026-11-30T08:29:22Z",
-      "category": "Gear"
-    },
-    {
-      "id": "8cfdf1a635fe31266a40",
-      "source": "wired",
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
-      "image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif",
-      "published_at": "2026-11-30T08:00:00Z",
-      "category": "Security"
     },
     {
       "id": "e22147bac2116b4b6c3b",
@@ -783,16 +893,6 @@
       "category": "Black Friday"
     },
     {
-      "id": "17f7d40e829738e82938",
-      "source": "verge",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But…",
-      "image": "",
-      "published_at": "2026-11-29T17:46:36Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "d5b48614991632e7af22",
       "source": "verge",
       "title": "How GoPro built a better action camera at the exact right time",
@@ -871,86 +971,6 @@
       "image": "",
       "published_at": "2026-11-28T21:15:00Z",
       "category": "Black Friday"
-    },
-    {
-      "id": "ba8c38286b39146652c6",
-      "source": "verge",
-      "title": "A tech girlie’s Black Friday guide to fabulous nails",
-      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy…",
-      "image": "",
-      "published_at": "2026-11-28T20:15:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "265447430196787536f9",
-      "source": "verge",
-      "title": "People are pissed about Shrek 5’s new look",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a…",
-      "image": "",
-      "published_at": "2026-11-28T20:04:57Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "9ffb360a105c70b160c7",
-      "source": "verge",
-      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook…",
-      "image": "",
-      "published_at": "2026-11-28T19:15:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "b6b0aea8d5b94e67c992",
-      "source": "verge",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app…",
-      "image": "",
-      "published_at": "2026-11-28T18:54:58Z",
-      "category": "AI"
-    },
-    {
-      "id": "ff95fc3ae20313d7086f",
-      "source": "verge",
-      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-      "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the…",
-      "image": "",
-      "published_at": "2026-11-28T18:15:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "743741c0ab08c3b817d9",
-      "source": "verge",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a…",
-      "image": "",
-      "published_at": "2026-11-28T17:15:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "fba3f4fcc7c5811bab0b",
-      "source": "verge",
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care…",
-      "image": "",
-      "published_at": "2026-11-28T16:17:05Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "cad2a6b917cfa6184e88",
-      "source": "verge",
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth…",
-      "image": "",
-      "published_at": "2026-11-28T16:04:47Z",
-      "category": "Law"
     },
     {
       "id": "5946f05f0bf4e40b3c05",

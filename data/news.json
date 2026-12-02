@@ -1,37 +1,447 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T12:16:55Z",
+  "updated_at": "2026-12-02T10:59:02Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-01T12:16:55Z",
+      "last_success_at": "2026-12-02T10:59:01Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-01T12:16:55Z",
+      "last_success_at": "2026-12-02T10:59:01Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-01T12:16:55Z",
+      "count": 32,
+      "last_success_at": "2026-12-02T10:59:02Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-01T12:16:55Z",
+      "last_success_at": "2026-12-02T10:59:02Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "3d01f604a9e5575fd9e0",
+      "source": "verge",
+      "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+      "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+      "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels. Adding pixels that are…",
+      "image": "",
+      "published_at": "2026-12-02T10:00:00Z",
+      "category": "Cameras"
+    },
+    {
+      "id": "0636799e9a46be492f05",
+      "source": "mit",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in…",
+      "image": "",
+      "published_at": "2026-12-02T10:00:00Z",
+      "category": "Biotechnology and health"
+    },
+    {
+      "id": "f68ad0c39266083ecb55",
+      "source": "wired",
+      "title": "TurboTax Full Service Coupons This December 2026",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "published_at": "2026-12-02T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "1a2d02470ad0f74408f5",
+      "source": "wired",
+      "title": "20% Off Brooks Promo Code | December 2026",
+      "url": "https://www.wired.com/story/brooks-promo-code/",
+      "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "published_at": "2026-12-02T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "15ae9788e01f3210f8c3",
+      "source": "wired",
+      "title": "Office Depot Coupons: $20 Off December 2026",
+      "url": "https://www.wired.com/story/office-depot-promo-codes/",
+      "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
+      "image": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
+      "published_at": "2026-12-02T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "48eb1254324c712f505f",
+      "source": "wired",
+      "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+      "url": "https://www.wired.com/story/hostgator-coupon/",
+      "summary": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
+      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
+      "published_at": "2026-12-02T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "4536474f209a0b1905bb",
+      "source": "wired",
+      "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+      "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+      "summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+      "image": "https://media.wired.com/photos/6b0f5a84e4220ef4d6ba756d/master/pass/Death-Valley-Much-More-Rain-Science-2016310525.jpg",
+      "published_at": "2026-12-02T01:15:44Z",
+      "category": "Science"
+    },
+    {
+      "id": "25bde72a786db169138c",
+      "source": "wired",
+      "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+      "url": "https://www.wired.com/gallery/best-samsung-phones/",
+      "summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+      "image": "https://media.wired.com/photos/6ab2d5c26c487a05d975772b/master/pass/Samsung%20Galaxy%20S26%20and%20S26+%20SOURCE%20Julian%20Chokkattu.jpg",
+      "published_at": "2026-12-01T23:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "134f5669e650c919369e",
+      "source": "verge",
+      "title": "Congress passed a giant infrastructure bill",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA)…",
+      "image": "",
+      "published_at": "2026-12-01T22:59:01Z",
+      "category": "Energy"
+    },
+    {
+      "id": "ad16c450a3551df4ba3c",
+      "source": "verge",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his…",
+      "image": "",
+      "published_at": "2026-12-01T22:53:54Z",
+      "category": "Nvidia"
+    },
+    {
+      "id": "235e0c3b72592ea148fe",
+      "source": "ars",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg",
+      "published_at": "2026-12-01T22:51:08Z",
+      "category": "Tech"
+    },
+    {
+      "id": "793fa34bc545d83f16df",
+      "source": "verge",
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest…",
+      "image": "",
+      "published_at": "2026-12-01T22:30:58Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "38947f26f81a110f4e07",
+      "source": "wired",
+      "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
+      "url": "https://www.wired.com/story/best-google-pixel-phone/",
+      "summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
+      "image": "https://media.wired.com/photos/6a8f54c95dbdac47bfcee2f9/master/pass/Best-Pixel-Phones-.jpg",
+      "published_at": "2026-12-01T22:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "2c93e5aaad41f479f161",
+      "source": "verge",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change…",
+      "image": "",
+      "published_at": "2026-12-01T22:15:33Z",
+      "category": "AI"
+    },
+    {
+      "id": "84f1e4a295a66a976c21",
+      "source": "wired",
+      "title": "7 Best Android Phones of 2026, Tested and Reviewed",
+      "url": "https://www.wired.com/gallery/best-android-phones/",
+      "summary": "Shopping for a phone can be an ordeal. That’s why we’ve tested almost every Android phone—from the smartest to the cheapest—to find the ones worth your money.",
+      "image": "https://media.wired.com/photos/6aa9ffc8437d012462128810/master/pass/Google%20Pixel%2010a%20SOURCE%20Julian%20Chokkattu.jpg",
+      "published_at": "2026-12-01T22:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "ba155eff4ba44181b928",
+      "source": "verge",
+      "title": "Best Buy is selling physical movies in stores again",
+      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started…",
+      "image": "",
+      "published_at": "2026-12-01T21:33:49Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "1b83913b7d623f3b150f",
+      "source": "ars",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg",
+      "published_at": "2026-12-01T21:21:33Z",
+      "category": "Space"
+    },
+    {
+      "id": "efc3409d8c962e2b68e1",
+      "source": "ars",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg",
+      "published_at": "2026-12-01T21:10:04Z",
+      "category": "Tech"
+    },
+    {
+      "id": "50309da49dcce460b9fb",
+      "source": "verge",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal…",
+      "image": "",
+      "published_at": "2026-12-01T21:07:43Z",
+      "category": "AI"
+    },
+    {
+      "id": "aacd7cf0758613c8fe0d",
+      "source": "wired",
+      "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+      "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+      "summary": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
+      "image": "https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/master/pass/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg",
+      "published_at": "2026-12-01T21:05:19Z",
+      "category": "Science"
+    },
+    {
+      "id": "048b1eccc1349e15419b",
+      "source": "ars",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "summary": "Approach can also recycle material from ground-up concrete.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
+      "published_at": "2026-12-01T21:01:18Z",
+      "category": "Science"
+    },
+    {
+      "id": "49a3488cbe587434532c",
+      "source": "verge",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for…",
+      "image": "",
+      "published_at": "2026-12-01T20:45:10Z",
+      "category": "AI"
+    },
+    {
+      "id": "da10bcc0f0ad267a76da",
+      "source": "wired",
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
+      "published_at": "2026-12-01T20:42:45Z",
+      "category": "Science"
+    },
+    {
+      "id": "be7b6e7ac1bf8f8f4117",
+      "source": "verge",
+      "title": "Meta is launching a new app to help you find local events",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS…",
+      "image": "",
+      "published_at": "2026-12-01T20:18:03Z",
+      "category": "Apps"
+    },
+    {
+      "id": "24650fa930b4ff3e8963",
+      "source": "wired",
+      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+      "url": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
+      "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+      "image": "https://media.wired.com/photos/6b0c76e902df06f95ea961ec/master/pass/cyber%20monday%20deals.png",
+      "published_at": "2026-12-01T20:00:15Z",
+      "category": "Gear"
+    },
+    {
+      "id": "9860149b4f776561156b",
+      "source": "verge",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and…",
+      "image": "",
+      "published_at": "2026-12-01T19:39:34Z",
+      "category": "Deals"
+    },
+    {
+      "id": "8fecfb4747c315894e25",
+      "source": "ars",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+      "published_at": "2026-12-01T19:17:08Z",
+      "category": "AI"
+    },
+    {
+      "id": "b2a6242528ea995c7a7c",
+      "source": "ars",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "summary": "New features are rolling out on Android starting today.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg",
+      "published_at": "2026-12-01T19:00:41Z",
+      "category": "Google"
+    },
+    {
+      "id": "54c6749af6fa0cb6d659",
+      "source": "wired",
+      "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
+      "url": "https://www.wired.com/story/travel-tuesday-deals-2026/",
+      "summary": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
+      "image": "https://media.wired.com/photos/6b0f0e79be93fb371fbd9ce9/master/pass/Travel-Gear-Deals-You-Can-Still-Shop-for-Travel-Tuesday.jpg",
+      "published_at": "2026-12-01T18:45:02Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7c91c6ce5bd4f53322b4",
+      "source": "ars",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
+      "published_at": "2026-12-01T18:40:54Z",
+      "category": "Policy"
+    },
+    {
+      "id": "bd81136769b07c1709d2",
+      "source": "ars",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
+      "published_at": "2026-12-01T18:30:04Z",
+      "category": "Tech"
+    },
+    {
+      "id": "1597683d9eff59924276",
+      "source": "ars",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltronTOP-1152x648.jpg",
+      "published_at": "2026-12-01T18:07:21Z",
+      "category": "Culture"
+    },
+    {
+      "id": "5e09543c19a5a763a757",
+      "source": "wired",
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
+      "published_at": "2026-12-01T17:35:16Z",
+      "category": "Business"
+    },
+    {
+      "id": "b521852002deeafc5bc0",
+      "source": "ars",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sara_Brenner-1152x648.jpg",
+      "published_at": "2026-12-01T17:32:56Z",
+      "category": "Health"
+    },
+    {
+      "id": "b85aabc6e0c899e29f78",
+      "source": "wired",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
+      "published_at": "2026-12-01T16:08:37Z",
+      "category": "Culture"
+    },
+    {
+      "id": "5b28ce6c15bab21c4065",
+      "source": "ars",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
+      "published_at": "2026-12-01T15:14:44Z",
+      "category": "Science"
+    },
+    {
+      "id": "ef17d15c32481aa57159",
+      "source": "mit",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets…",
+      "image": "",
+      "published_at": "2026-12-01T15:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "5a36f05b6885fbeba512",
+      "source": "ars",
+      "title": "Earth just spent a full week above 2° C of warming for the first time",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "summary": "A warming planet crosses a troubling new temperature milestone.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
+      "published_at": "2026-12-01T14:15:12Z",
+      "category": "Science"
+    },
+    {
+      "id": "4fb03fd7b3f577ef0e09",
+      "source": "wired",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/master/pass/Cover%20-%20YouTube%20Recap.png",
+      "published_at": "2026-12-01T14:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "50bc3de189584953c429",
+      "source": "mit",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually…",
+      "image": "",
+      "published_at": "2026-12-01T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "9a47fdb9ff835fa440c5",
+      "source": "mit",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…",
+      "image": "",
+      "published_at": "2026-12-01T13:00:00Z",
+      "category": "Artificial intelligence"
+    },
     {
       "id": "f80b8bc463b3ca2c2ff3",
       "source": "verge",
@@ -117,7 +527,7 @@
       "source": "mit",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of…",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days…",
       "image": "",
       "published_at": "2026-12-01T10:25:16Z",
       "category": "Artificial intelligence"
@@ -207,7 +617,7 @@
       "source": "wired",
       "title": "Valvoline Coupons and Promo Codes for December 2026",
       "url": "https://www.wired.com/story/valvoline-coupons/",
-      "summary": "We've gathered all the top Valvoline coupons and promo codes for 2026, including deals on full synthetic oil changes and other essential maintenance.",
+      "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
       "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
       "published_at": "2026-12-01T06:00:00Z",
       "category": "Gear"
@@ -365,7 +775,7 @@
     {
       "id": "42411c10e52ee70c74db",
       "source": "ars",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
       "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
       "summary": "\"We made our accounting folks extremely ecstatic.\"",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
@@ -393,16 +803,6 @@
       "category": "AI"
     },
     {
-      "id": "51e18348449e8427c8ec",
-      "source": "wired",
-      "title": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-      "url": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
-      "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
-      "image": "https://media.wired.com/photos/6a823658a0ec4702efa7eaf3/master/pass/Review-(2026)--CookUnity-Prepared-Delivery-Meals.jpg",
-      "published_at": "2026-11-30T22:36:23Z",
-      "category": "Gear"
-    },
-    {
       "id": "a18a66211c300d2e1354",
       "source": "ars",
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -423,26 +823,6 @@
       "category": "AI"
     },
     {
-      "id": "f18d8e7ad166711f9389",
-      "source": "wired",
-      "title": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
-      "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-      "summary": "Apple’s cheapest MacBook is down to $599, and Microsoft’s 13.8-inch Surface Laptop is $470 off.",
-      "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg",
-      "published_at": "2026-11-30T22:04:09Z",
-      "category": "Gear"
-    },
-    {
-      "id": "f5ed9bde7057d368ff72",
-      "source": "wired",
-      "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
-      "url": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-      "summary": "From Kindles and Echo speakers to smart-home gadgets and Fire TV devices, these are the Amazon deals worth grabbing before Cyber Monday ends.",
-      "image": "https://media.wired.com/photos/6abd58106f8c64341c3fc8f7/master/pass/Best%20Early%20Amazon%20Device%20Deals%20092026%20top%20art%20SOURCE%20Amazon.jpg",
-      "published_at": "2026-11-30T21:38:56Z",
-      "category": "Gear"
-    },
-    {
       "id": "038930a114c2aa966f1e",
       "source": "verge",
       "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
@@ -453,16 +833,6 @@
       "category": "Black Friday"
     },
     {
-      "id": "d054fec4b4d7a881d3c4",
-      "source": "wired",
-      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-      "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
-      "summary": "I know you said you were done shopping, but hear me out.",
-      "image": "https://media.wired.com/photos/6b0de5684d4cb2cc6a49cb03/master/pass/Alo%E2%80%99s-Cyber-Monday-Sale-Is-Almost-Over.-Just-Thought-You-Should-Know..jpg",
-      "published_at": "2026-11-30T21:27:32Z",
-      "category": "Gear"
-    },
-    {
       "id": "00c6815a79948168036b",
       "source": "ars",
       "title": "Apple launches its first (RED) products in three years",
@@ -471,26 +841,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
       "published_at": "2026-11-30T21:27:12Z",
       "category": "Apple"
-    },
-    {
-      "id": "579f268632c2b02d0b96",
-      "source": "wired",
-      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
-      "url": "https://www.wired.com/gallery/best-standing-desks/",
-      "summary": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office.",
-      "image": "https://media.wired.com/photos/685f10e6472f227b69cc9560/master/pass/The%20Best%20Standing%20Desks.png",
-      "published_at": "2026-11-30T21:15:50Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1b41748f750bf2f517b9",
-      "source": "wired",
-      "title": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
-      "url": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
-      "summary": "Don’t snooze on these savings—Cyber Monday mattress deals are winding down.",
-      "image": "https://media.wired.com/photos/6b065b795e00c95c05adad67/master/pass/The-Best-Black-Friday-Mattress-Deals.jpg",
-      "published_at": "2026-11-30T21:02:11Z",
-      "category": "Gear"
     },
     {
       "id": "ed00d3a77d88ca2a8d5c",
@@ -543,16 +893,6 @@
       "category": "AI"
     },
     {
-      "id": "eaf574aa8c1fd2891faf",
-      "source": "wired",
-      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-      "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
-      "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-      "image": "https://media.wired.com/photos/6b0c76e902df06f95ea961ec/master/pass/cyber%20monday%20deals.png",
-      "published_at": "2026-11-30T19:51:31Z",
-      "category": "Gear"
-    },
-    {
       "id": "be198cffd9994fea69b4",
       "source": "ars",
       "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
@@ -573,16 +913,6 @@
       "category": "Policy"
     },
     {
-      "id": "9c010dc97467815fea29",
-      "source": "wired",
-      "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)",
-      "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
-      "summary": "Cyber Monday is winding down, but the Air, Neo, and Pro are all still on sale.",
-      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg",
-      "published_at": "2026-11-30T19:30:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "30dca6723657e69a219f",
       "source": "verge",
       "title": "My favorite Govee lamps are more than 30 percent off today",
@@ -601,26 +931,6 @@
       "image": "",
       "published_at": "2026-11-30T19:14:07Z",
       "category": "AI"
-    },
-    {
-      "id": "80f95b9441129514afef",
-      "source": "wired",
-      "title": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games",
-      "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
-      "summary": "We found discounts on toys and games we’ve played with and loved, from Magna-Tiles to the crowd-pleasing Herd Mentality.",
-      "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg",
-      "published_at": "2026-11-30T18:56:34Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9c2f8a8481fd3c545c83",
-      "source": "wired",
-      "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
-      "summary": "Some of the best prices have already disappeared. Here are the discounts on WIRED-tested Apple gear you can still grab.",
-      "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/master/pass/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg",
-      "published_at": "2026-11-30T18:30:00Z",
-      "category": "Gear"
     },
     {
       "id": "54b3098948a5b7636650",
@@ -653,16 +963,6 @@
       "category": "Culture"
     },
     {
-      "id": "6d9a3c0f4f3a14ff8833",
-      "source": "wired",
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-      "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
-      "published_at": "2026-11-30T18:02:03Z",
-      "category": "Security"
-    },
-    {
       "id": "f7e91ac80faf0245fe06",
       "source": "ars",
       "title": "Google announces expansion of SMS verification to unlock suspended accounts",
@@ -683,16 +983,6 @@
       "category": "AI"
     },
     {
-      "id": "fc264d733ed957792308",
-      "source": "wired",
-      "title": "Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
-      "summary": "Cyber Monday deals bring two of our favorite Sonos soundbars to their lowest prices yet.",
-      "image": "https://media.wired.com/photos/6b0789a23bd9d3dedf314ef2/master/pass/The-Best-Black-Friday-Sonos-Deals.jpg",
-      "published_at": "2026-11-30T16:41:11Z",
-      "category": "Gear"
-    },
-    {
       "id": "6d68eb6ffbc54b73fa40",
       "source": "mit",
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -711,36 +1001,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg",
       "published_at": "2026-11-30T16:31:39Z",
       "category": "Cars"
-    },
-    {
-      "id": "a555bcca0c46b52d59ac",
-      "source": "wired",
-      "title": "Best Cyber Monday AirPods Deals (2026): Last Call for up to $150 Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
-      "summary": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
-      "image": "https://media.wired.com/photos/6a6a501f4a743f1551e95445/master/pass/If-You%E2%80%99ve-Been-Waiting-to-Upgrade-Your-AirPods,-This-Is-Your-Chance.jpg",
-      "published_at": "2026-11-30T16:28:41Z",
-      "category": "Gear"
-    },
-    {
-      "id": "2d45c7f336e89600781d",
-      "source": "wired",
-      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
-      "url": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/",
-      "summary": "Whether you want a compact tablet for travel or more room for multitasking, here are the iPad discounts we’d check before calling it a night.",
-      "image": "https://media.wired.com/photos/6b013bd535cb0e2956884b15/master/pass/The-Best-Early-Black-Friday-iPad-Deals.jpg",
-      "published_at": "2026-11-30T16:14:53Z",
-      "category": "Gear"
-    },
-    {
-      "id": "66f1990eb3a02fac5365",
-      "source": "wired",
-      "title": "The Best Last-Minute Cyber Monday Streaming Deals (2026): Up to 62% Off",
-      "url": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026/",
-      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage of these last-minute deals.",
-      "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg",
-      "published_at": "2026-11-30T15:57:18Z",
-      "category": "Gear"
     },
     {
       "id": "f61d65259664896fa675",
@@ -863,16 +1123,6 @@
       "category": "Audio"
     },
     {
-      "id": "7c2ca0d3102d0ab52e2b",
-      "source": "verge",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of…",
-      "image": "",
-      "published_at": "2026-11-29T19:48:46Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "db8551c309502748a81c",
       "source": "ars",
       "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -881,96 +1131,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
       "published_at": "2026-11-29T18:23:27Z",
       "category": "Culture"
-    },
-    {
-      "id": "b7d80ac3b0ccb066b813",
-      "source": "verge",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too…",
-      "image": "",
-      "published_at": "2026-11-29T17:53:06Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "d5b48614991632e7af22",
-      "source": "verge",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational…",
-      "image": "",
-      "published_at": "2026-11-29T17:14:57Z",
-      "category": "Cameras"
-    },
-    {
-      "id": "6bfe916c63d051034801",
-      "source": "verge",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and…",
-      "image": "",
-      "published_at": "2026-11-29T17:12:12Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "95bfe5a296546e29fd96",
-      "source": "verge",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday /…",
-      "image": "",
-      "published_at": "2026-11-29T16:30:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "360c1fae236977e1eaa0",
-      "source": "verge",
-      "title": "Iran reportedly used Starlink in war with US",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\"…",
-      "image": "",
-      "published_at": "2026-11-29T16:07:29Z",
-      "category": "Elon Musk"
-    },
-    {
-      "id": "6f109def820c42d46bab",
-      "source": "verge",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories…",
-      "image": "",
-      "published_at": "2026-11-29T14:50:36Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "328388173a050e1c9373",
-      "source": "verge",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until…",
-      "image": "",
-      "published_at": "2026-11-29T14:15:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "c0b98facf32edd699bff",
-      "source": "verge",
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early…",
-      "image": "",
-      "published_at": "2026-11-29T00:29:18Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "7727e0db90e939a61f23",
-      "source": "verge",
-      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If…",
-      "image": "",
-      "published_at": "2026-11-28T21:15:00Z",
-      "category": "Black Friday"
     },
     {
       "id": "5946f05f0bf4e40b3c05",
@@ -1113,46 +1273,6 @@
       "category": "Tech"
     },
     {
-      "id": "9f25ec98ad2af5f0037c",
-      "source": "ars",
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg",
-      "published_at": "2026-11-25T18:38:29Z",
-      "category": "Biz & IT"
-    },
-    {
-      "id": "6ff9f01d04d0e600c846",
-      "source": "ars",
-      "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-      "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-      "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-1152x648.jpeg",
-      "published_at": "2026-11-25T18:22:38Z",
-      "category": "Policy"
-    },
-    {
-      "id": "f1ca436ee423ecdf149a",
-      "source": "ars",
-      "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-      "url": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-      "summary": "An independent browser engine arrives on Linux and macOS, and we've tried it.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ladybird_Browser_Rendering_Ladybird_Page_wide-1152x648-1795619607.png",
-      "published_at": "2026-11-25T17:33:30Z",
-      "category": "Tech"
-    },
-    {
-      "id": "1e53c370aa315d619265",
-      "source": "ars",
-      "title": "Etsy clarifies AI terms after seller backlash",
-      "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-      "summary": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2289651678-1152x648.jpg",
-      "published_at": "2026-11-25T17:12:57Z",
-      "category": "Policy"
-    },
-    {
       "id": "a1c5e0fd056ede029936",
       "source": "mit",
       "title": "How data centers are driving a US natural-gas boom",
@@ -1161,46 +1281,6 @@
       "image": "",
       "published_at": "2026-11-25T17:00:00Z",
       "category": "Climate change and energy"
-    },
-    {
-      "id": "16e6c3c8fbaa706a1ece",
-      "source": "ars",
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg",
-      "published_at": "2026-11-25T16:47:14Z",
-      "category": "AI"
-    },
-    {
-      "id": "a0db316f2b05b6464d36",
-      "source": "ars",
-      "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
-      "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
-      "summary": "Huawei didn’t try very hard to hide thefts of US trade secrets, DOJ says.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2306257922-1024x648.jpg",
-      "published_at": "2026-11-25T16:33:45Z",
-      "category": "Policy"
-    },
-    {
-      "id": "30a2813ad4883ba511bc",
-      "source": "ars",
-      "title": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl",
-      "url": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
-      "summary": "Prior modeling estimated the plume would cover hundreds of square miles.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
-      "published_at": "2026-11-25T15:35:17Z",
-      "category": "Health"
-    },
-    {
-      "id": "2b7e16d43d1136f59a46",
-      "source": "ars",
-      "title": "A familiar Iranian hacking group has found a new way to cause chaos",
-      "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/",
-      "summary": "France blames an Iranian cyber unit for sabotaging hundreds of supermarket freezers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/freezer-cleanup-1024x648.jpg",
-      "published_at": "2026-11-25T14:29:43Z",
-      "category": "Security"
     },
     {
       "id": "316838bda10ccd718319",
@@ -1213,16 +1293,6 @@
       "category": "The Download"
     },
     {
-      "id": "0d0b24a6ee0af1d00d0e",
-      "source": "ars",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg",
-      "published_at": "2026-11-25T12:00:28Z",
-      "category": "AI"
-    },
-    {
       "id": "a805294d81acfb9550a3",
       "source": "mit",
       "title": "AI is straining America’s open records systems",
@@ -1231,36 +1301,6 @@
       "image": "",
       "published_at": "2026-11-25T10:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "1a46a17a4ad3e66b90a4",
-      "source": "ars",
-      "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-      "url": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
-      "summary": "Perseverance is having trouble transmitting to Earth. Odyssey is rapidly burning through its waning fuel supply.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PIA26752-1152x648-1795552223.jpg",
-      "published_at": "2026-11-24T22:50:11Z",
-      "category": "Science"
-    },
-    {
-      "id": "03014751b97a18624f98",
-      "source": "ars",
-      "title": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
-      "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
-      "summary": "Internal memos reveal a “Code Red” overhaul and ambitious one-hour recovery goals.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Microsoft_CDOC_featured-1152x648.jpg",
-      "published_at": "2026-11-24T22:36:28Z",
-      "category": "Tech"
-    },
-    {
-      "id": "678ed2353421343cdfd2",
-      "source": "ars",
-      "title": "What's going on with the Riemann hypothesis?",
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg",
-      "published_at": "2026-11-24T20:34:53Z",
-      "category": "AI"
     },
     {
       "id": "49e3c3d9b9e98baf50cc",
@@ -1390,56 +1430,6 @@
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. This smell startup says its AI nose is as good as a human’s In a New Jersey…",
       "image": "",
       "published_at": "2026-11-18T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "fb4c4abdd173ee04f69e",
-      "source": "mit",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are…",
-      "image": "",
-      "published_at": "2026-11-18T10:20:30Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "d6b72d786599d404d0b1",
-      "source": "mit",
-      "title": "Roundtables: Inside the Quest for Cognitive Immortality",
-      "url": "https://www.technologyreview.com/2026/11/17/1148049/roundtables-inside-the-quest-for-cognitive-immortality/",
-      "summary": "Listen to the session or watch below In an effort to reach an elusive continuity of the self, some far-thinking technologists are working on ways to keep your brain going—even beyond death. Science editor Mary Beth…",
-      "image": "",
-      "published_at": "2026-11-17T18:46:47Z",
-      "category": "Biotechnology and health"
-    },
-    {
-      "id": "b443a43381855a938e12",
-      "source": "mit",
-      "title": "Hydropower hit record lows in the US Southwest this summer",
-      "url": "https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/",
-      "summary": "The US Southwest generated 28% less electricity via hydropower between April and August than the 10-year average, according to new data from the US Energy Information Administration. Most hydropower plants in the…",
-      "image": "",
-      "published_at": "2026-11-17T17:52:10Z",
-      "category": "Climate change and energy"
-    },
-    {
-      "id": "c8f1a51c15158535f0c1",
-      "source": "mit",
-      "title": "Research Reports",
-      "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "summary": "To access a report, click on the corresponding image below.",
-      "image": "",
-      "published_at": "2026-11-17T14:39:46Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "815a99f78a7f4aff59c6",
-      "source": "mit",
-      "title": "The Download: Jensen Huang’s open-source dilemma and cognitive immortality",
-      "url": "https://www.technologyreview.com/2026/11/17/1148679/the-download-jensen-huang-open-source-ai-cognitive-immortality/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The open-source movement wants Jensen Huang back A petition to reinstate…",
-      "image": "",
-      "published_at": "2026-11-17T13:10:00Z",
       "category": "The Download"
     }
   ]

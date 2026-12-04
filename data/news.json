@@ -1,37 +1,447 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T13:27:56Z",
+  "updated_at": "2026-12-04T08:24:18Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-03T13:27:55Z",
+      "last_success_at": "2026-12-04T08:24:18Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-03T13:27:56Z",
+      "last_success_at": "2026-12-04T08:24:18Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 30,
-      "last_success_at": "2026-12-03T13:27:56Z",
+      "count": 32,
+      "last_success_at": "2026-12-04T08:24:18Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-03T13:27:56Z",
+      "last_success_at": "2026-12-04T08:24:18Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "565f705cf73f69492324",
+      "source": "wired",
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "e9eadb48cdaa2b5aff30",
+      "source": "wired",
+      "title": "Surfshark Promo Codes: 87% Off | December 2026",
+      "url": "https://www.wired.com/story/surfshark-coupon/",
+      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a60394cde7e828bb0d2c",
+      "source": "wired",
+      "title": "Hoka Coupon Codes: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/hoka-coupon-code/",
+      "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
+      "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "1cdf363fd7cfe468ff36",
+      "source": "wired",
+      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "url": "https://www.wired.com/story/lenovo-coupon-code/",
+      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "b85c67f0c41fcf2beee1",
+      "source": "wired",
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "8cbe1cc874cc33c835b8",
+      "source": "wired",
+      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/vistaprint-coupon-code/",
+      "summary": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
+      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0205596f72f5659f56da",
+      "source": "wired",
+      "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+      "url": "https://www.wired.com/story/verizon-promo-code/",
+      "summary": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+      "image": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0e26c4a3b1452acc7f97",
+      "source": "wired",
+      "title": "Alo Discount Code: 20% Off December 2026",
+      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
+      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "052fdfde12ca374ebea7",
+      "source": "wired",
+      "title": "Adidas Promo Code | 60% Off | December 2026",
+      "url": "https://www.wired.com/story/adidas-promo-code/",
+      "summary": "Save 15% or 30% with Adidas promo codes, plus explore Adidas deals for 40% off trendy sneakers.",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "published_at": "2026-12-04T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "4b603715723ea3ef018d",
+      "source": "verge",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7…",
+      "image": "",
+      "published_at": "2026-12-04T00:06:25Z",
+      "category": "Autonomous Cars"
+    },
+    {
+      "id": "01b5891662c535d924c6",
+      "source": "verge",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
+      "image": "",
+      "published_at": "2026-12-03T23:15:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "ea00b8c35a8651ed96e0",
+      "source": "verge",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption…",
+      "image": "",
+      "published_at": "2026-12-03T22:59:14Z",
+      "category": "AI"
+    },
+    {
+      "id": "aee0daa364290de5ef84",
+      "source": "ars",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
+      "published_at": "2026-12-03T22:46:16Z",
+      "category": "Security"
+    },
+    {
+      "id": "e4cc47d2bbeacbfb085f",
+      "source": "ars",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
+      "published_at": "2026-12-03T22:27:30Z",
+      "category": "Health"
+    },
+    {
+      "id": "5ff02dc75eb032c589b6",
+      "source": "wired",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
+      "published_at": "2026-12-03T22:13:08Z",
+      "category": "Business"
+    },
+    {
+      "id": "90f0ea598db0f3228e8b",
+      "source": "verge",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about…",
+      "image": "",
+      "published_at": "2026-12-03T21:47:18Z",
+      "category": "News"
+    },
+    {
+      "id": "b531a20e4b966cfe8fd9",
+      "source": "ars",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+      "published_at": "2026-12-03T21:38:30Z",
+      "category": "AI"
+    },
+    {
+      "id": "1faf093ab66bf2cb0b92",
+      "source": "verge",
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable…",
+      "image": "",
+      "published_at": "2026-12-03T21:36:56Z",
+      "category": "Nvidia"
+    },
+    {
+      "id": "f64a64800e3df4be42af",
+      "source": "wired",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "image": "https://media.wired.com/photos/6b108f3f871d67668bb3f175/master/pass/Uncanny-Valley-Podcast-Jensen-Testifies-2307764934.jpg",
+      "published_at": "2026-12-03T21:35:43Z",
+      "category": "Business"
+    },
+    {
+      "id": "3166e1ff7c7ad856d956",
+      "source": "verge",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping…",
+      "image": "",
+      "published_at": "2026-12-03T21:33:10Z",
+      "category": "Creators"
+    },
+    {
+      "id": "fea5861ff6716536f84e",
+      "source": "verge",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy —…",
+      "image": "",
+      "published_at": "2026-12-03T21:28:07Z",
+      "category": "Black Friday"
+    },
+    {
+      "id": "85119904a4601f0a17c7",
+      "source": "ars",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+      "published_at": "2026-12-03T20:35:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "4c2978f561dc331cac45",
+      "source": "verge",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The…",
+      "image": "",
+      "published_at": "2026-12-03T20:22:46Z",
+      "category": "AI"
+    },
+    {
+      "id": "cc1eeb0c64158e13433b",
+      "source": "ars",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "summary": "Happy Rocky Day!",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
+      "published_at": "2026-12-03T20:22:32Z",
+      "category": "Space"
+    },
+    {
+      "id": "79bbdf10cb836b804fe9",
+      "source": "verge",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge…",
+      "image": "",
+      "published_at": "2026-12-03T20:13:23Z",
+      "category": "Deals"
+    },
+    {
+      "id": "8fa9a298a873640ab289",
+      "source": "ars",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg",
+      "published_at": "2026-12-03T20:01:42Z",
+      "category": "Google"
+    },
+    {
+      "id": "3a6ad5a94e78fc0b66e2",
+      "source": "ars",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
+      "published_at": "2026-12-03T19:50:34Z",
+      "category": "Tech"
+    },
+    {
+      "id": "3232c8802e0fed1990ba",
+      "source": "ars",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+      "published_at": "2026-12-03T19:28:02Z",
+      "category": "Biz & IT"
+    },
+    {
+      "id": "cabc3a4589bebeb30b37",
+      "source": "ars",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
+      "published_at": "2026-12-03T19:17:46Z",
+      "category": "Policy"
+    },
+    {
+      "id": "02663421e4eef5f33447",
+      "source": "wired",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+      "image": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
+      "published_at": "2026-12-03T19:07:46Z",
+      "category": "Security"
+    },
+    {
+      "id": "9860149b4f776561156b",
+      "source": "verge",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and…",
+      "image": "",
+      "published_at": "2026-12-03T18:42:42Z",
+      "category": "Deals"
+    },
+    {
+      "id": "e2eb7b5b8dab942279a4",
+      "source": "ars",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+      "published_at": "2026-12-03T18:39:06Z",
+      "category": "AI"
+    },
+    {
+      "id": "74f45a8177f699924c04",
+      "source": "wired",
+      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
+      "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
+      "summary": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
+      "image": "https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/master/pass/science_earth_temperature_threshold.jpg",
+      "published_at": "2026-12-03T17:43:34Z",
+      "category": "Science"
+    },
+    {
+      "id": "8b56a241631849951de0",
+      "source": "ars",
+      "title": "Ford issues massive recall after exhaust leaks kill two",
+      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
+      "published_at": "2026-12-03T15:00:02Z",
+      "category": "Cars"
+    },
+    {
+      "id": "d6f9969e0f00db50f371",
+      "source": "ars",
+      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "summary": "Flock is realizing that mass surveillance has a PR problem.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
+      "published_at": "2026-12-03T14:50:20Z",
+      "category": "Policy"
+    },
+    {
+      "id": "f7e396668e7411063612",
+      "source": "ars",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+      "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg",
+      "published_at": "2026-12-03T14:00:19Z",
+      "category": "Cars"
+    },
+    {
+      "id": "8f08a3f1856ca77ff6dd",
+      "source": "wired",
+      "title": "Motorola Signature 27 Review: Daring and Decadent",
+      "url": "https://www.wired.com/review/motorola-signature-27/",
+      "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+      "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg",
+      "published_at": "2026-12-03T14:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "2a818d33046ae95f5e43",
+      "source": "wired",
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG",
+      "published_at": "2026-12-03T14:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "3008fb4958fdc6ebb2e8",
+      "source": "wired",
+      "title": "Farts Are Taking Over the Internet",
+      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+      "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
+      "image": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg",
+      "published_at": "2026-12-03T14:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "7c965f2fc91b8e073c12",
+      "source": "mit",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A…",
+      "image": "",
+      "published_at": "2026-12-03T14:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "2a5c39f92c18e0c1aecf",
+      "source": "mit",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service…",
+      "image": "",
+      "published_at": "2026-12-03T14:00:00Z",
+      "category": "Artificial intelligence"
+    },
     {
       "id": "c9aea5c08609a0515dc5",
       "source": "mit",
@@ -343,16 +753,6 @@
       "category": "Culture"
     },
     {
-      "id": "f685198f8219d2e0aac8",
-      "source": "wired",
-      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-      "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-      "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.",
-      "image": "https://media.wired.com/photos/6b0f3f1670c3b5d2025e9aad/master/pass/Security_Federal%20Agents%20Waged%20a%20%E2%80%98Campaign%20of%20Terror%E2%80%99%20in%20Minnesota,%20State%20Report%20Finds_v1.jpg",
-      "published_at": "2026-12-02T21:48:35Z",
-      "category": "Security"
-    },
-    {
       "id": "90ad05a227ed24055274",
       "source": "ars",
       "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
@@ -381,26 +781,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg",
       "published_at": "2026-12-02T20:35:19Z",
       "category": "Policy"
-    },
-    {
-      "id": "a6f3e461001fa6ffbcc2",
-      "source": "wired",
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
-      "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
-      "published_at": "2026-12-02T19:38:13Z",
-      "category": "Business"
-    },
-    {
-      "id": "47a1dec9355385a15030",
-      "source": "wired",
-      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-      "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
-      "image": "https://media.wired.com/photos/6b1056d6ae82a2773d699478/master/pass/Flock-Safety-Layoffs-Culture-2225774709.jpg",
-      "published_at": "2026-12-02T19:33:33Z",
-      "category": "Business"
     },
     {
       "id": "d19577423808028a833e",
@@ -443,16 +823,6 @@
       "category": "Deals"
     },
     {
-      "id": "71054214d4e67cca8a63",
-      "source": "wired",
-      "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
-      "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
-      "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.",
-      "image": "https://media.wired.com/photos/6ae930d7e1fce5fdf7878b30/master/pass/Security_Leak%20Shows%20ICE%20Hired%20Dirty%20Cops_v1.jpg",
-      "published_at": "2026-12-02T17:52:13Z",
-      "category": "Security"
-    },
-    {
       "id": "a13caefe068d9fcdd0ed",
       "source": "ars",
       "title": "How new materials can beat copper for internal chip wiring",
@@ -473,26 +843,6 @@
       "category": "Climate change and energy"
     },
     {
-      "id": "c05c92bf12c24b8b9f7d",
-      "source": "wired",
-      "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
-      "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
-      "summary": "ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.",
-      "image": "https://media.wired.com/photos/6b0d843e3811f756b3926f51/master/pass/113026-Energy%20Department.jpg",
-      "published_at": "2026-12-02T17:00:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "377b1155a77b9337dec7",
-      "source": "wired",
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-      "image": "https://media.wired.com/photos/6b103afb386974474b215cab/master/pass/120226-EU%20Deepfake%20Porn.jpg",
-      "published_at": "2026-12-02T16:53:30Z",
-      "category": "Business"
-    },
-    {
       "id": "c2ae35db442a6aff639b",
       "source": "ars",
       "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
@@ -501,16 +851,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg",
       "published_at": "2026-12-02T16:32:33Z",
       "category": "Policy"
-    },
-    {
-      "id": "e90093505cb46aa1c3d9",
-      "source": "wired",
-      "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
-      "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
-      "summary": "Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.",
-      "image": "https://media.wired.com/photos/6b0fd7c8ced60132103f5657/master/pass/GettyImages-2199095375.jpg",
-      "published_at": "2026-12-02T14:45:08Z",
-      "category": "Science"
     },
     {
       "id": "97aeb7b947f99267234e",
@@ -553,66 +893,6 @@
       "category": "Features"
     },
     {
-      "id": "0ac5ca1b81949fbf19b3",
-      "source": "wired",
-      "title": "Creeps Are Using Open-Source Intelligence Tools to Stalk and Harass Their Dates",
-      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
-      "summary": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.",
-      "image": "https://media.wired.com/photos/6ada06ce178013c77a343a43/master/pass/Dating%20surveillance.jpg",
-      "published_at": "2026-12-02T12:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "3cb5d352f076f010db57",
-      "source": "wired",
-      "title": "Ember Mug 3 Review (2026): Bigger Than Ever",
-      "url": "https://www.wired.com/review/review-ember-mug-3/",
-      "summary": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
-      "image": "https://media.wired.com/photos/6b0f78e68abd1fceb9f0dba9/master/pass/Review--Ember-Mug-3.jpg",
-      "published_at": "2026-12-02T11:33:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "137513df032128a39190",
-      "source": "wired",
-      "title": "The Best Movies to See in Theaters Right Now",
-      "url": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
-      "summary": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
-      "image": "https://media.wired.com/photos/6b0dcf2823cacc4bf1ca7190/master/pass/Best-Movies-To-See-in-Theaters-Now-Culture-MCDSPMA_SP139.jpg",
-      "published_at": "2026-12-02T11:30:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "d4e2a407ea321f4052d7",
-      "source": "wired",
-      "title": "9 Great Video Games You Might Have Missed This Year",
-      "url": "https://www.wired.com/story/top-video-games-you-might-have-missed/",
-      "summary": "There’s more to life than GTA VI. Check out these overlooked gems released in 2026.",
-      "image": "https://media.wired.com/photos/6b0dd2fa34aae2ecf3e0ffd6/master/pass/Best-Missed-Games-Culture-04_Cairn_Misosoup.jpg",
-      "published_at": "2026-12-02T11:30:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "f8ecb76d2b009b667e00",
-      "source": "wired",
-      "title": "The 15 Best Books on Kindle+ Right Now",
-      "url": "https://www.wired.com/story/the-best-books-on-kindle-plus/",
-      "summary": "From prescient works of science fiction to fascinating explorations of the human body, these are the books worth adding to your digital library.",
-      "image": "https://media.wired.com/photos/6b0f053cb2dea59f7d9bac67/master/pass/Best-Books-on-Kindle-Culture-1241076429.jpg",
-      "published_at": "2026-12-02T11:30:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "8f9104120b89c905fb64",
-      "source": "wired",
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg",
-      "published_at": "2026-12-02T11:00:00Z",
-      "category": "The Big Story"
-    },
-    {
       "id": "3d01f604a9e5575fd9e0",
       "source": "verge",
       "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
@@ -631,36 +911,6 @@
       "image": "",
       "published_at": "2026-12-02T10:00:00Z",
       "category": "Roundtables"
-    },
-    {
-      "id": "f68ad0c39266083ecb55",
-      "source": "wired",
-      "title": "TurboTax Full Service Coupons This December 2026",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "published_at": "2026-12-02T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1a2d02470ad0f74408f5",
-      "source": "wired",
-      "title": "20% Off Brooks Promo Code | December 2026",
-      "url": "https://www.wired.com/story/brooks-promo-code/",
-      "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
-      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
-      "published_at": "2026-12-02T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "15ae9788e01f3210f8c3",
-      "source": "wired",
-      "title": "Office Depot Coupons: $20 Off December 2026",
-      "url": "https://www.wired.com/story/office-depot-promo-codes/",
-      "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
-      "image": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
-      "published_at": "2026-12-02T06:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "134f5669e650c919369e",
@@ -783,16 +1033,6 @@
       "category": "Apps"
     },
     {
-      "id": "9860149b4f776561156b",
-      "source": "verge",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and…",
-      "image": "",
-      "published_at": "2026-12-01T19:39:34Z",
-      "category": "Deals"
-    },
-    {
       "id": "8fecfb4747c315894e25",
       "source": "ars",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -871,16 +1111,6 @@
       "image": "",
       "published_at": "2026-12-01T15:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "5a36f05b6885fbeba512",
-      "source": "ars",
-      "title": "Earth just spent a full week above 2° C of warming for the first time",
-      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-      "summary": "A warming planet crosses a troubling new temperature milestone.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
-      "published_at": "2026-12-01T14:15:12Z",
-      "category": "Science"
     },
     {
       "id": "50bc3de189584953c429",
@@ -993,176 +1223,6 @@
       "category": "Black Friday"
     },
     {
-      "id": "cc768289d70882335034",
-      "source": "verge",
-      "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
-      "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario…",
-      "image": "",
-      "published_at": "2026-12-01T02:46:53Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "ad6799a2d6720110b083",
-      "source": "verge",
-      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
-      "summary": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and…",
-      "image": "",
-      "published_at": "2026-12-01T01:00:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "de82c1bb0d685396eca1",
-      "source": "verge",
-      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The…",
-      "image": "",
-      "published_at": "2026-12-01T00:44:30Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "42411c10e52ee70c74db",
-      "source": "ars",
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
-      "published_at": "2026-11-30T23:29:26Z",
-      "category": "Biz & IT"
-    },
-    {
-      "id": "f6e995579d342668d7ff",
-      "source": "verge",
-      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
-      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
-      "summary": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey…",
-      "image": "",
-      "published_at": "2026-11-30T23:10:39Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "b17c05b871a2ae8a5919",
-      "source": "verge",
-      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed…",
-      "image": "",
-      "published_at": "2026-11-30T23:06:28Z",
-      "category": "AI"
-    },
-    {
-      "id": "a18a66211c300d2e1354",
-      "source": "ars",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-      "published_at": "2026-11-30T22:19:21Z",
-      "category": "AI"
-    },
-    {
-      "id": "190bf4045e56966a0830",
-      "source": "ars",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-      "published_at": "2026-11-30T22:07:30Z",
-      "category": "AI"
-    },
-    {
-      "id": "038930a114c2aa966f1e",
-      "source": "verge",
-      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
-      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
-      "summary": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the…",
-      "image": "",
-      "published_at": "2026-11-30T21:30:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "00c6815a79948168036b",
-      "source": "ars",
-      "title": "Apple launches its first (RED) products in three years",
-      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "summary": "(RED) Apple products return for World AIDS day.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
-      "published_at": "2026-11-30T21:27:12Z",
-      "category": "Apple"
-    },
-    {
-      "id": "ed00d3a77d88ca2a8d5c",
-      "source": "verge",
-      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to…",
-      "image": "",
-      "published_at": "2026-11-30T20:38:00Z",
-      "category": "Cyber Monday"
-    },
-    {
-      "id": "7acacc86be80605c8268",
-      "source": "verge",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In…",
-      "image": "",
-      "published_at": "2026-11-30T20:32:52Z",
-      "category": "AI"
-    },
-    {
-      "id": "1b215c05e6ace88d9f10",
-      "source": "verge",
-      "title": "Get into vinyl for less with these Cyber Monday deals",
-      "url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
-      "summary": "Listening to records is a hands-on experience, and the deals on Cyber Monday make it a great time to start your vinyl journey. Sure, many audiophiles will espouse on how much better analog is than digital — while…",
-      "image": "",
-      "published_at": "2026-11-30T20:30:00Z",
-      "category": "Audio"
-    },
-    {
-      "id": "5167ef9e659ef1af9917",
-      "source": "ars",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-      "published_at": "2026-11-30T20:13:36Z",
-      "category": "AI"
-    },
-    {
-      "id": "be198cffd9994fea69b4",
-      "source": "ars",
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg",
-      "published_at": "2026-11-30T19:45:37Z",
-      "category": "Shopping"
-    },
-    {
-      "id": "616889a44bd6a52e947e",
-      "source": "ars",
-      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-      "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg",
-      "published_at": "2026-11-30T19:38:05Z",
-      "category": "Policy"
-    },
-    {
-      "id": "54b3098948a5b7636650",
-      "source": "ars",
-      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg",
-      "published_at": "2026-11-30T18:28:09Z",
-      "category": "Policy"
-    },
-    {
       "id": "327bb1cf62f4562868c4",
       "source": "mit",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
@@ -1173,36 +1233,6 @@
       "category": "Artificial intelligence"
     },
     {
-      "id": "941d2efa0d196c7068f6",
-      "source": "ars",
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg",
-      "published_at": "2026-11-30T18:18:28Z",
-      "category": "Culture"
-    },
-    {
-      "id": "f7e91ac80faf0245fe06",
-      "source": "ars",
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg",
-      "published_at": "2026-11-30T17:39:34Z",
-      "category": "Google"
-    },
-    {
-      "id": "96225ddb0fe0668d0a31",
-      "source": "ars",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-      "published_at": "2026-11-30T17:22:08Z",
-      "category": "AI"
-    },
-    {
       "id": "6d68eb6ffbc54b73fa40",
       "source": "mit",
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -1211,16 +1241,6 @@
       "image": "",
       "published_at": "2026-11-30T16:40:30Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "023b08267326847a2729",
-      "source": "ars",
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg",
-      "published_at": "2026-11-30T16:31:39Z",
-      "category": "Cars"
     },
     {
       "id": "de585c9dce9bcb747b0e",

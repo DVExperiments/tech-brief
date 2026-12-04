@@ -1,37 +1,277 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T08:24:18Z",
+  "updated_at": "2026-12-04T17:27:02Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-04T08:24:18Z",
+      "last_success_at": "2026-12-04T17:27:02Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-04T08:24:18Z",
+      "last_success_at": "2026-12-04T17:27:02Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 32,
-      "last_success_at": "2026-12-04T08:24:18Z",
+      "count": 34,
+      "last_success_at": "2026-12-04T17:27:02Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-04T08:24:18Z",
+      "last_success_at": "2026-12-04T17:27:02Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "6ab58a5bdd33c5d316ca",
+      "source": "ars",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
+      "published_at": "2026-12-04T17:10:18Z",
+      "category": "Science"
+    },
+    {
+      "id": "ead356bc49c4722f8127",
+      "source": "ars",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
+      "published_at": "2026-12-04T16:16:49Z",
+      "category": "Space"
+    },
+    {
+      "id": "902a770f37f85b4a7d75",
+      "source": "verge",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without…",
+      "image": "",
+      "published_at": "2026-12-04T16:00:12Z",
+      "category": "Apps"
+    },
+    {
+      "id": "b160f3b463229ac153d2",
+      "source": "verge",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a…",
+      "image": "",
+      "published_at": "2026-12-04T16:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "53f00c6eb232b5b9ec99",
+      "source": "wired",
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+      "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+      "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
+      "published_at": "2026-12-04T16:00:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "3488b1e1314f00ae0865",
+      "source": "wired",
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+      "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+      "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg",
+      "published_at": "2026-12-04T15:39:27Z",
+      "category": "Culture"
+    },
+    {
+      "id": "24d83a8454f41ab93ee1",
+      "source": "verge",
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it…",
+      "image": "",
+      "published_at": "2026-12-04T15:03:43Z",
+      "category": "Nvidia"
+    },
+    {
+      "id": "980d44dc513833f29c14",
+      "source": "verge",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel…",
+      "image": "",
+      "published_at": "2026-12-04T15:01:58Z",
+      "category": "Deals"
+    },
+    {
+      "id": "f9ac7296e50ddc2feddc",
+      "source": "ars",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+      "published_at": "2026-12-04T14:59:01Z",
+      "category": "Science"
+    },
+    {
+      "id": "407b638180f180b6eaca",
+      "source": "verge",
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly…",
+      "image": "",
+      "published_at": "2026-12-04T14:00:00Z",
+      "category": "Amazon"
+    },
+    {
+      "id": "67990f052ae4f241c1ca",
+      "source": "verge",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its…",
+      "image": "",
+      "published_at": "2026-12-04T13:57:34Z",
+      "category": "AI"
+    },
+    {
+      "id": "798bcf1db2504b073c04",
+      "source": "mit",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An…",
+      "image": "",
+      "published_at": "2026-12-04T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "3b33bb6d0f08727275e6",
+      "source": "verge",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest…",
+      "image": "",
+      "published_at": "2026-12-04T13:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "52da449a5f1e9ae3e04b",
+      "source": "ars",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "published_at": "2026-12-04T12:00:10Z",
+      "category": "Features"
+    },
+    {
+      "id": "9821b61b0cbcc7b7732d",
+      "source": "verge",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea…",
+      "image": "",
+      "published_at": "2026-12-04T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "ec88ae76297c6e39e6b5",
+      "source": "wired",
+      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+      "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
+      "published_at": "2026-12-04T12:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "9988c9366b4813a6abbb",
+      "source": "wired",
+      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+      "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+      "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+      "image": "https://media.wired.com/photos/6b11a42704aa8330ddc9317c/master/pass/What%E2%80%99s-the-Best-Alexa-Speaker-for-You-.jpg",
+      "published_at": "2026-12-04T11:36:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "91886149bdb09963e538",
+      "source": "verge",
+      "title": "Googlebooks now let you remap Caps Lock",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to…",
+      "image": "",
+      "published_at": "2026-12-04T11:02:49Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "0dc8e7cf37d4d6de46c6",
+      "source": "wired",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
+      "published_at": "2026-12-04T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "9d595a743620a0c4b96a",
+      "source": "wired",
+      "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+      "url": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+      "summary": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
+      "image": "https://media.wired.com/photos/6b11a7efa0e3fb143548f1fd/master/pass/Review--CMF-Speaker-S-and-Speaker-M.jpg",
+      "published_at": "2026-12-04T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "84da6d49bf7518974330",
+      "source": "wired",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
+      "published_at": "2026-12-04T10:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "17b65627fe445f92478b",
+      "source": "wired",
+      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+      "summary": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+      "image": "https://media.wired.com/photos/6b1069fc1d11b12ad5ea627b/master/pass/1902962146",
+      "published_at": "2026-12-04T10:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "0074ce658db26a4f14e8",
+      "source": "mit",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went…",
+      "image": "",
+      "published_at": "2026-12-04T10:00:00Z",
+      "category": "Biotechnology and health"
+    },
+    {
+      "id": "032c29e94adc4d9954f1",
+      "source": "mit",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this…",
+      "image": "",
+      "published_at": "2026-12-04T10:00:00Z",
+      "category": "Space"
+    },
     {
       "id": "565f705cf73f69492324",
       "source": "wired",
@@ -167,7 +407,7 @@
       "source": "ars",
       "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
       "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
       "published_at": "2026-12-03T22:27:30Z",
       "category": "Health"
@@ -613,66 +853,6 @@
       "category": "Gear"
     },
     {
-      "id": "421798814b3686cf3948",
-      "source": "wired",
-      "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
-      "url": "https://www.wired.com/story/steelseries-coupon-code/",
-      "summary": "Unlock exclusive discounts on SteelSeries' award-winning gaming headsets, keyboards, and accessories.",
-      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "88f3a212610ba169c6b4",
-      "source": "wired",
-      "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
-      "url": "https://www.wired.com/story/sony-promo-code/",
-      "summary": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9d5281de5fde520293c5",
-      "source": "wired",
-      "title": "Hostinger Promo Code: 85% Off for December 2026",
-      "url": "https://www.wired.com/story/hostinger-coupon-code/",
-      "summary": "Discover exclusive Hostinger promo codes, discounts, and deals on web hosting, cloud plans, and domain registration. Save big on your next Hostinger purchase today.",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "380980dac69af464d207",
-      "source": "wired",
-      "title": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
-      "url": "https://www.wired.com/story/vitamix-promo-code/",
-      "summary": "Score discounts on blenders, food processors, immersion blenders, and more with our selection of Vitamix coupons and deals.",
-      "image": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1ccb30360fcd38b1206e",
-      "source": "wired",
-      "title": "Top Tuft & Needle Promo Codes for December 2026",
-      "url": "https://www.wired.com/story/tuft-and-needle-promo-code/",
-      "summary": "Save 30% on best-selling mattresses with our top Tuft & Needle coupon codes.",
-      "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "4fa2b481b6048ff8e82b",
-      "source": "wired",
-      "title": "20% Off Samsung Promo Code | December 2026",
-      "url": "https://www.wired.com/story/samsung-promo-codes/",
-      "summary": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "706ea084892add5a5fd5",
       "source": "verge",
       "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
@@ -691,16 +871,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
       "published_at": "2026-12-03T00:54:35Z",
       "category": "Space"
-    },
-    {
-      "id": "08c0b93fb4d68d5b485b",
-      "source": "wired",
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-      "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
-      "published_at": "2026-12-03T00:00:00Z",
-      "category": "Science"
     },
     {
       "id": "60c0c83785716e8c047e",
@@ -731,16 +901,6 @@
       "image": "",
       "published_at": "2026-12-02T22:02:39Z",
       "category": "Apps"
-    },
-    {
-      "id": "2062828ef9e38d375d0e",
-      "source": "wired",
-      "title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
-      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-      "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
-      "image": "https://media.wired.com/photos/6b0f5d514e28cd426770a81e/master/pass/politics_nvidia_huang_us.jpg",
-      "published_at": "2026-12-02T22:00:00Z",
-      "category": "Politics"
     },
     {
       "id": "c04816ccd11bc741a605",
@@ -1013,26 +1173,6 @@
       "category": "Science"
     },
     {
-      "id": "49a3488cbe587434532c",
-      "source": "verge",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for…",
-      "image": "",
-      "published_at": "2026-12-01T20:45:10Z",
-      "category": "AI"
-    },
-    {
-      "id": "be7b6e7ac1bf8f8f4117",
-      "source": "verge",
-      "title": "Meta is launching a new app to help you find local events",
-      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-      "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS…",
-      "image": "",
-      "published_at": "2026-12-01T20:18:03Z",
-      "category": "Apps"
-    },
-    {
       "id": "8fecfb4747c315894e25",
       "source": "ars",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -1061,46 +1201,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
       "published_at": "2026-12-01T18:40:54Z",
       "category": "Policy"
-    },
-    {
-      "id": "bd81136769b07c1709d2",
-      "source": "ars",
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
-      "published_at": "2026-12-01T18:30:04Z",
-      "category": "Tech"
-    },
-    {
-      "id": "1597683d9eff59924276",
-      "source": "ars",
-      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltronTOP-1152x648.jpg",
-      "published_at": "2026-12-01T18:07:21Z",
-      "category": "Culture"
-    },
-    {
-      "id": "b521852002deeafc5bc0",
-      "source": "ars",
-      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sara_Brenner-1152x648.jpg",
-      "published_at": "2026-12-01T17:32:56Z",
-      "category": "Health"
-    },
-    {
-      "id": "5b28ce6c15bab21c4065",
-      "source": "ars",
-      "title": "Is accountability coming for Trump administration's war on science?",
-      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
-      "published_at": "2026-12-01T15:14:44Z",
-      "category": "Science"
     },
     {
       "id": "ef17d15c32481aa57159",
@@ -1133,16 +1233,6 @@
       "category": "Artificial intelligence"
     },
     {
-      "id": "f80b8bc463b3ca2c2ff3",
-      "source": "verge",
-      "title": "This car really sucks",
-      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
-      "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge…",
-      "image": "",
-      "published_at": "2026-12-01T12:00:00Z",
-      "category": "Electric Cars"
-    },
-    {
       "id": "026c71b7c89e4ff268b9",
       "source": "mit",
       "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -1153,26 +1243,6 @@
       "category": "Artificial intelligence"
     },
     {
-      "id": "815dac403d83289f82fa",
-      "source": "verge",
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time…",
-      "image": "",
-      "published_at": "2026-12-01T11:48:41Z",
-      "category": "AI"
-    },
-    {
-      "id": "f9786830e2dae59b0d82",
-      "source": "verge",
-      "title": "Is this working?",
-      "url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
-      "summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values…",
-      "image": "",
-      "published_at": "2026-12-01T11:00:02Z",
-      "category": "Features"
-    },
-    {
       "id": "a91a29a673bb1348955b",
       "source": "mit",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -1181,46 +1251,6 @@
       "image": "",
       "published_at": "2026-12-01T10:25:16Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "5f090d4ad423e1e8d802",
-      "source": "verge",
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps…",
-      "image": "",
-      "published_at": "2026-12-01T10:00:00Z",
-      "category": "Audio"
-    },
-    {
-      "id": "17f7d40e829738e82938",
-      "source": "verge",
-      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But…",
-      "image": "",
-      "published_at": "2026-12-01T06:08:37Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "eb52d7239d30b4616b01",
-      "source": "verge",
-      "title": "The best last-minute deals to grab for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be…",
-      "image": "",
-      "published_at": "2026-12-01T06:00:00Z",
-      "category": "Black Friday"
-    },
-    {
-      "id": "58c51e9a0f56fd520e1c",
-      "source": "verge",
-      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
-      "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers…",
-      "image": "",
-      "published_at": "2026-12-01T03:12:56Z",
-      "category": "Black Friday"
     },
     {
       "id": "327bb1cf62f4562868c4",
@@ -1421,16 +1451,6 @@
       "image": "",
       "published_at": "2026-11-20T18:15:15Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "5b332f13c1f3d3aee09c",
-      "source": "mit",
-      "title": "The Download: inside the quest to make our minds immortal",
-      "url": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to make minds…",
-      "image": "",
-      "published_at": "2026-11-20T13:10:00Z",
-      "category": "The Download"
     }
   ]
 }

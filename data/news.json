@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T00:12:52Z",
+  "updated_at": "2026-12-05T07:50:32Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T00:12:51Z",
+      "last_success_at": "2026-12-05T07:50:32Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T00:12:51Z",
+      "last_success_at": "2026-12-05T07:50:32Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-05T00:12:51Z",
+      "last_success_at": "2026-12-05T07:50:32Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T00:12:52Z",
+      "last_success_at": "2026-12-05T07:50:32Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "416632ed5ad9a7981737",
+      "source": "wired",
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "url": "https://www.wired.com/story/hungryroot-promo-code/",
+      "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+      "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
+      "published_at": "2026-12-05T06:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "fdc9a005d4b5d9793b88",
       "source": "verge",
@@ -999,16 +1009,6 @@
       "url": "https://www.wired.com/story/meta-quest-promo-code/",
       "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals.",
       "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "0dc87ccbbccc94f6d09a",
-      "source": "wired",
-      "title": "B&H Photo Promo Codes and Deals This December 2026",
-      "url": "https://www.wired.com/story/bh-photo-coupon/",
-      "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
       "published_at": "2026-12-03T06:00:00Z",
       "category": "Gear"
     },

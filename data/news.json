@@ -1,37 +1,147 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T07:50:32Z",
+  "updated_at": "2026-12-05T17:14:08Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T07:50:32Z",
+      "last_success_at": "2026-12-05T17:14:07Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T07:50:32Z",
+      "last_success_at": "2026-12-05T17:14:08Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-05T07:50:32Z",
+      "last_success_at": "2026-12-05T17:14:08Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T07:50:32Z",
+      "last_success_at": "2026-12-05T17:14:08Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "a328d3756e3f57524ca9",
+      "source": "verge",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as…",
+      "image": "",
+      "published_at": "2026-12-05T15:58:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "f3a067ef9782e8784741",
+      "source": "verge",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control…",
+      "image": "",
+      "published_at": "2026-12-05T15:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "b2ac9f361401e2babc1f",
+      "source": "verge",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which…",
+      "image": "",
+      "published_at": "2026-12-05T13:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "727dc1caf070483698a3",
+      "source": "verge",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer…",
+      "image": "",
+      "published_at": "2026-12-05T13:00:00Z",
+      "category": "Apps"
+    },
+    {
+      "id": "f5f519198d3a57062fce",
+      "source": "wired",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+      "published_at": "2026-12-05T13:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "0020f8d292cda2231512",
+      "source": "ars",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "published_at": "2026-12-05T12:00:40Z",
+      "category": "Policy"
+    },
+    {
+      "id": "affa9dde6f99e67e3a49",
+      "source": "wired",
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+      "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
+      "published_at": "2026-12-05T12:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "d10a8c1c72f89c5b2fe8",
+      "source": "wired",
+      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
+      "published_at": "2026-12-05T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a186da71435aeaa92ded",
+      "source": "wired",
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+      "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/master/pass/674416897",
+      "published_at": "2026-12-05T11:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "b614bbd3734bc62ad751",
+      "source": "wired",
+      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+      "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+      "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+      "image": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/master/pass/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
+      "published_at": "2026-12-05T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "035e9f65c1476617dbbd",
+      "source": "wired",
+      "title": "Somebody Made a Better Desktop App for Spotify",
+      "url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+      "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+      "image": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/master/pass/GettyImages-1246534061.jpg",
+      "published_at": "2026-12-05T10:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "416632ed5ad9a7981737",
       "source": "wired",
@@ -933,16 +1043,6 @@
       "category": "Gear"
     },
     {
-      "id": "8670f19b205eaa660fab",
-      "source": "wired",
-      "title": "The 8 Best TV Shows to Stream Right Now (December 2026)",
-      "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
-      "summary": "Ludwig, The Murder of JonBenét Ramsey, and Cunk on Cinema are just a few of the shows you should be watching right now.",
-      "image": "https://media.wired.com/photos/6b10899f70adc4e4b705c10b/master/pass/Show-Guide-Culture-Black-Mirror-Beyond-The-Sea.jpg",
-      "published_at": "2026-12-03T11:00:00Z",
-      "category": "Culture"
-    },
-    {
       "id": "62445ee1336d8b87aa4a",
       "source": "ars",
       "title": "Amazon just broke its own record for the largest launch contract in history",
@@ -953,16 +1053,6 @@
       "category": "Space"
     },
     {
-      "id": "5b50c04bb27735ac1098",
-      "source": "wired",
-      "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
-      "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
-      "summary": "Mike Benz pushed conspiracy theories that helped inspire DOGE to destroy USAID. Then the government hired him. The result? The release of files that have put people at risk all over the world.",
-      "image": "https://media.wired.com/photos/6b0de95e6288ff43dc95ad82/master/pass/113026-usaid-files.jpg",
-      "published_at": "2026-12-03T10:30:00Z",
-      "category": "Politics"
-    },
-    {
       "id": "1d828a82cd0ac8c33423",
       "source": "verge",
       "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
@@ -971,46 +1061,6 @@
       "image": "",
       "published_at": "2026-12-03T10:28:30Z",
       "category": "AI"
-    },
-    {
-      "id": "6e4c575641a10568c92f",
-      "source": "wired",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
-      "published_at": "2026-12-03T10:00:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "ae52ddaf656e42ae544f",
-      "source": "wired",
-      "title": "Bose Promo Code: 40% Off for December 2026",
-      "url": "https://www.wired.com/story/bose-coupon-code/",
-      "summary": "Get at least 40% off headphones, speakers, soundbars, and other audio products from Bose.",
-      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "b4153dfd8cdc12b69f2b",
-      "source": "wired",
-      "title": "20% Off Sephora Promo Code | December 2026",
-      "url": "https://www.wired.com/story/sephora-promo-code/",
-      "summary": "Earn more points on skincare purchases when you use our Sephora coupon.",
-      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d191891cce37a7031688",
-      "source": "wired",
-      "title": "Meta Quest Promo Codes and Coupons for December 2026",
-      "url": "https://www.wired.com/story/meta-quest-promo-code/",
-      "summary": "Experience cutting-edge VR and save up to 20% with coupons for the latest games, Meta Quest 3, Ray-Ban AI glasses, and more deals.",
-      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
-      "published_at": "2026-12-03T06:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "706ea084892add5a5fd5",
@@ -1083,16 +1133,6 @@
       "category": "Health"
     },
     {
-      "id": "610147ca78dff026b7b9",
-      "source": "verge",
-      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles…",
-      "image": "",
-      "published_at": "2026-12-02T21:00:00Z",
-      "category": "Deals"
-    },
-    {
       "id": "1211d8f0ad86f779c175",
       "source": "ars",
       "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
@@ -1111,36 +1151,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "published_at": "2026-12-02T19:21:36Z",
       "category": "AI"
-    },
-    {
-      "id": "26f716d3878b80f54396",
-      "source": "verge",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a…",
-      "image": "",
-      "published_at": "2026-12-02T19:01:43Z",
-      "category": "AI"
-    },
-    {
-      "id": "2282536830fb4279b0cb",
-      "source": "verge",
-      "title": "Xbox is cracking down on achievement stacking",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same…",
-      "image": "",
-      "published_at": "2026-12-02T19:00:00Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "9f0833d2b8a1cee0f3d4",
-      "source": "verge",
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of…",
-      "image": "",
-      "published_at": "2026-12-02T18:52:33Z",
-      "category": "Deals"
     },
     {
       "id": "a13caefe068d9fcdd0ed",
@@ -1170,16 +1180,6 @@
       "summary": "State spent years digging through Amazon's trash to prevent pollution.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg",
       "published_at": "2026-12-02T16:32:33Z",
-      "category": "Policy"
-    },
-    {
-      "id": "97aeb7b947f99267234e",
-      "source": "ars",
-      "title": "Professor says West Point fired him for challenging climate science censorship",
-      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/westpoint-1024x648.jpg",
-      "published_at": "2026-12-02T14:01:21Z",
       "category": "Policy"
     },
     {

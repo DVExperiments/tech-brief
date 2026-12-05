@@ -1,37 +1,97 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T17:14:08Z",
+  "updated_at": "2026-12-05T23:16:08Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T17:14:07Z",
+      "last_success_at": "2026-12-05T23:16:08Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T17:14:08Z",
+      "last_success_at": "2026-12-05T23:16:08Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-05T17:14:08Z",
+      "last_success_at": "2026-12-05T23:16:08Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T17:14:08Z",
+      "last_success_at": "2026-12-05T23:16:08Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "447beb8064340e3753e8",
+      "source": "verge",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ…",
+      "image": "",
+      "published_at": "2026-12-05T22:46:47Z",
+      "category": "AI"
+    },
+    {
+      "id": "457663361a5609565f0b",
+      "source": "verge",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send…",
+      "image": "",
+      "published_at": "2026-12-05T20:55:57Z",
+      "category": "Apps"
+    },
+    {
+      "id": "a584bc5f82fc63b9e175",
+      "source": "verge",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout…",
+      "image": "",
+      "published_at": "2026-12-05T20:33:04Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "468dd3ac75b2fb216662",
+      "source": "ars",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+      "published_at": "2026-12-05T20:24:32Z",
+      "category": "Space"
+    },
+    {
+      "id": "c2b54e5d45aef7c50b56",
+      "source": "verge",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current…",
+      "image": "",
+      "published_at": "2026-12-05T19:49:32Z",
+      "category": "AI"
+    },
+    {
+      "id": "d1cc66fcffdb11e77f86",
+      "source": "verge",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm…",
+      "image": "",
+      "published_at": "2026-12-05T16:00:00Z",
+      "category": "Entertainment"
+    },
     {
       "id": "a328d3756e3f57524ca9",
       "source": "verge",
@@ -85,7 +145,7 @@
     {
       "id": "0020f8d292cda2231512",
       "source": "ars",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
@@ -1053,26 +1113,6 @@
       "category": "Space"
     },
     {
-      "id": "1d828a82cd0ac8c33423",
-      "source": "verge",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving…",
-      "image": "",
-      "published_at": "2026-12-03T10:28:30Z",
-      "category": "AI"
-    },
-    {
-      "id": "706ea084892add5a5fd5",
-      "source": "verge",
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise…",
-      "image": "",
-      "published_at": "2026-12-03T02:27:25Z",
-      "category": "Nvidia"
-    },
-    {
       "id": "cd326aa3d35d0d72eb5e",
       "source": "ars",
       "title": "Here's what we know about China's recent test of a space weapon",
@@ -1081,36 +1121,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
       "published_at": "2026-12-03T00:54:35Z",
       "category": "Space"
-    },
-    {
-      "id": "60c0c83785716e8c047e",
-      "source": "verge",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says…",
-      "image": "",
-      "published_at": "2026-12-02T23:27:44Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "bd323b3a464a0e2e4091",
-      "source": "verge",
-      "title": "The iPhone Duo might have more hinge issues",
-      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users…",
-      "image": "",
-      "published_at": "2026-12-02T23:04:30Z",
-      "category": "Apple"
-    },
-    {
-      "id": "c8002b8c2d22bd7c1726",
-      "source": "verge",
-      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured…",
-      "image": "",
-      "published_at": "2026-12-02T22:02:39Z",
-      "category": "Apps"
     },
     {
       "id": "c04816ccd11bc741a605",
@@ -1171,16 +1181,6 @@
       "image": "",
       "published_at": "2026-12-02T17:01:00Z",
       "category": "Climate change and energy"
-    },
-    {
-      "id": "c2ae35db442a6aff639b",
-      "source": "ars",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg",
-      "published_at": "2026-12-02T16:32:33Z",
-      "category": "Policy"
     },
     {
       "id": "17fda7befd248e599d0f",

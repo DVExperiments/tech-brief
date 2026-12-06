@@ -1,37 +1,107 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T23:16:08Z",
+  "updated_at": "2026-12-06T13:31:30Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T23:16:08Z",
+      "last_success_at": "2026-12-06T13:31:30Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T23:16:08Z",
+      "last_success_at": "2026-12-06T13:31:30Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-05T23:16:08Z",
+      "last_success_at": "2026-12-06T13:31:30Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-05T23:16:08Z",
+      "last_success_at": "2026-12-06T13:31:30Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "1300c8bed2c70b332116",
+      "source": "verge",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The…",
+      "image": "",
+      "published_at": "2026-12-06T13:00:00Z",
+      "category": "Column"
+    },
+    {
+      "id": "bdd7226524c2bf6180d6",
+      "source": "ars",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "published_at": "2026-12-06T12:15:42Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "8c6d79fc1f5dd9e860bc",
+      "source": "wired",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+      "published_at": "2026-12-06T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "11ab780fa5fa0f980015",
+      "source": "wired",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "url": "https://www.wired.com/gallery/the-best-space-heaters/",
+      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "image": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/master/pass/The-Best-Space-Heaters-for-Portable-Warmth.jpg",
+      "published_at": "2026-12-06T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "ef9e6558fb9be3e1a885",
+      "source": "wired",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "url": "https://www.wired.com/review/akai-mpc-sample/",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "image": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
+      "published_at": "2026-12-06T11:05:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "1373a97d6873dffdb151",
+      "source": "wired",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "image": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/master/pass/Mapping-ISM-cr.NASA-Lede.jpg",
+      "published_at": "2026-12-06T10:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "b0040863fce79b23d47c",
+      "source": "wired",
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "image": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/master/pass/Climate-Desk-Science-Home-Depot-Thumbnail.jpg",
+      "published_at": "2026-12-06T10:00:00Z",
+      "category": "Science"
+    },
     {
       "id": "447beb8064340e3753e8",
       "source": "verge",
@@ -1033,16 +1103,6 @@
       "category": "The Download"
     },
     {
-      "id": "45260ef84c120616fffb",
-      "source": "wired",
-      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
-      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
-      "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-      "image": "https://media.wired.com/photos/6ae49deb5cf673ee98624b17/master/pass/Deal%20Post%20Early%20BFCM%20Mattress%20deals%20102026%20top%20art%20SOURCE%20Helix.jpg",
-      "published_at": "2026-12-03T12:30:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "6639b7f991efe232078a",
       "source": "ars",
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
@@ -1051,56 +1111,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
       "published_at": "2026-12-03T12:15:38Z",
       "category": "Tech"
-    },
-    {
-      "id": "10119e6bffc5e7b46676",
-      "source": "wired",
-      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
-      "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
-      "summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
-      "image": "https://media.wired.com/photos/6b10cc8f359a454ea35ebc7f/master/pass/Review--Peloton-Tread+-Vision.jpg",
-      "published_at": "2026-12-03T12:02:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "496a5be8136bcd792828",
-      "source": "verge",
-      "title": "2026 showed that Windows cannot be Xbox",
-      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
-      "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\"…",
-      "image": "",
-      "published_at": "2026-12-03T12:00:00Z",
-      "category": "Column"
-    },
-    {
-      "id": "9604341eb988f4e5a838",
-      "source": "wired",
-      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
-      "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
-      "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
-      "image": "https://media.wired.com/photos/6b10934d578785c4b9df6d4a/master/pass/ROG%20Xbox%20Ally%20X20%20Bundle%20SOURCE%20Asus.jpg",
-      "published_at": "2026-12-03T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1151d289cd7a3f371c9f",
-      "source": "wired",
-      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-      "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
-      "published_at": "2026-12-03T12:00:00Z",
-      "category": "Security"
-    },
-    {
-      "id": "7d3d0e2b1546ab78ad67",
-      "source": "wired",
-      "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
-      "url": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
-      "summary": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
-      "image": "https://media.wired.com/photos/6b10b4cbb13083be21219643/master/pass/Leave-Your-Friends-Fighting-Over-These-White-Elephant-Gifts.jpg",
-      "published_at": "2026-12-03T11:34:00Z",
-      "category": "Gear"
     },
     {
       "id": "62445ee1336d8b87aa4a",
@@ -1161,16 +1171,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
       "published_at": "2026-12-02T19:21:36Z",
       "category": "AI"
-    },
-    {
-      "id": "a13caefe068d9fcdd0ed",
-      "source": "ars",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
-      "published_at": "2026-12-02T17:05:18Z",
-      "category": "Science"
     },
     {
       "id": "01b7dcb8195e6ce05680",

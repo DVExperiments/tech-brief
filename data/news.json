@@ -1,37 +1,87 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T13:31:30Z",
+  "updated_at": "2026-12-06T21:30:07Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T13:31:30Z",
+      "last_success_at": "2026-12-06T21:30:07Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T13:31:30Z",
+      "last_success_at": "2026-12-06T21:30:07Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-06T13:31:30Z",
+      "last_success_at": "2026-12-06T21:30:07Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T13:31:30Z",
+      "last_success_at": "2026-12-06T21:30:07Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "b1102f3d6c5b6bac311b",
+      "source": "verge",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own…",
+      "image": "",
+      "published_at": "2026-12-06T19:11:59Z",
+      "category": "AI"
+    },
+    {
+      "id": "8b95d75c1d479213c7c0",
+      "source": "verge",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over…",
+      "image": "",
+      "published_at": "2026-12-06T18:25:27Z",
+      "category": "News"
+    },
+    {
+      "id": "6645e9772b983c306663",
+      "source": "ars",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
+      "published_at": "2026-12-06T17:29:12Z",
+      "category": "Culture"
+    },
+    {
+      "id": "338db2f994ae5694c8a2",
+      "source": "verge",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty…",
+      "image": "",
+      "published_at": "2026-12-06T16:21:15Z",
+      "category": "AI"
+    },
+    {
+      "id": "52f8584331858ae063a1",
+      "source": "verge",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and…",
+      "image": "",
+      "published_at": "2026-12-06T14:00:00Z",
+      "category": "Gadgets"
+    },
     {
       "id": "1300c8bed2c70b332116",
       "source": "verge",
@@ -883,16 +933,6 @@
       "category": "Creators"
     },
     {
-      "id": "fea5861ff6716536f84e",
-      "source": "verge",
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
-      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy —…",
-      "image": "",
-      "published_at": "2026-12-03T21:28:07Z",
-      "category": "Black Friday"
-    },
-    {
       "id": "85119904a4601f0a17c7",
       "source": "ars",
       "title": "Two intact royal tombs discovered in Guatemalan jungle",
@@ -903,16 +943,6 @@
       "category": "Science"
     },
     {
-      "id": "4c2978f561dc331cac45",
-      "source": "verge",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The…",
-      "image": "",
-      "published_at": "2026-12-03T20:22:46Z",
-      "category": "AI"
-    },
-    {
       "id": "cc1eeb0c64158e13433b",
       "source": "ars",
       "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
@@ -921,16 +951,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
       "published_at": "2026-12-03T20:22:32Z",
       "category": "Space"
-    },
-    {
-      "id": "79bbdf10cb836b804fe9",
-      "source": "verge",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge…",
-      "image": "",
-      "published_at": "2026-12-03T20:13:23Z",
-      "category": "Deals"
     },
     {
       "id": "8fa9a298a873640ab289",
@@ -981,16 +1001,6 @@
       "image": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
       "published_at": "2026-12-03T19:07:46Z",
       "category": "Security"
-    },
-    {
-      "id": "9860149b4f776561156b",
-      "source": "verge",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and…",
-      "image": "",
-      "published_at": "2026-12-03T18:42:42Z",
-      "category": "Deals"
     },
     {
       "id": "e2eb7b5b8dab942279a4",
@@ -1161,16 +1171,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg",
       "published_at": "2026-12-02T20:35:19Z",
       "category": "Policy"
-    },
-    {
-      "id": "d19577423808028a833e",
-      "source": "ars",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "published_at": "2026-12-02T19:21:36Z",
-      "category": "AI"
     },
     {
       "id": "01b7dcb8195e6ce05680",

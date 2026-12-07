@@ -1,37 +1,187 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T02:53:53Z",
+  "updated_at": "2026-12-07T13:28:33Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-07T02:53:53Z",
+      "last_success_at": "2026-12-07T13:28:33Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-07T02:53:53Z",
+      "last_success_at": "2026-12-07T13:28:33Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-07T02:53:53Z",
+      "count": 32,
+      "last_success_at": "2026-12-07T13:28:33Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-07T02:53:53Z",
+      "last_success_at": "2026-12-07T13:28:33Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "69f599cdc6e5a94f071e",
+      "source": "ars",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+      "published_at": "2026-12-07T13:20:40Z",
+      "category": "Cars"
+    },
+    {
+      "id": "53926e0dce695c446693",
+      "source": "verge",
+      "title": "2026 was the make-or-break year for foldable phones",
+      "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
+      "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our…",
+      "image": "",
+      "published_at": "2026-12-07T13:00:00Z",
+      "category": "Apple"
+    },
+    {
+      "id": "3167e3b9a989f725151e",
+      "source": "verge",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about…",
+      "image": "",
+      "published_at": "2026-12-07T12:30:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "dd8c5887872a970346ff",
+      "source": "ars",
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg",
+      "published_at": "2026-12-07T12:18:49Z",
+      "category": "Culture"
+    },
+    {
+      "id": "7b7e07d1eafee4368c57",
+      "source": "verge",
+      "title": "Tesla and SpaceX give up on their mega merger",
+      "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+      "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that…",
+      "image": "",
+      "published_at": "2026-12-07T12:14:03Z",
+      "category": "Business"
+    },
+    {
+      "id": "c329e622d2de5af2b139",
+      "source": "verge",
+      "title": "The biggest game of the year is made up of the tiniest details",
+      "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
+      "summary": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and…",
+      "image": "",
+      "published_at": "2026-12-07T12:00:00Z",
+      "category": "Analysis"
+    },
+    {
+      "id": "570dbf7b36605d4d933a",
+      "source": "wired",
+      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
+      "image": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg",
+      "published_at": "2026-12-07T12:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "3d90cebd704630e2ec81",
+      "source": "wired",
+      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "summary": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
+      "image": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
+      "published_at": "2026-12-07T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "87c8836a8342a6cd2627",
+      "source": "wired",
+      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+      "summary": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
+      "image": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg",
+      "published_at": "2026-12-07T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "3a5a28b8c3ac33de9539",
+      "source": "mit",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,”…",
+      "image": "",
+      "published_at": "2026-12-07T11:21:08Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "9691a8f3bcd9b6568212",
+      "source": "wired",
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
+      "image": "https://media.wired.com/photos/6b161987351dff3df30c7a21/master/pass/WIRED-jensen-elena-lacey.jpg",
+      "published_at": "2026-12-07T11:00:00Z",
+      "category": "The Big Story"
+    },
+    {
+      "id": "1e9994ba5b0090f3eac9",
+      "source": "wired",
+      "title": "The Best Portable CD Players (2026)",
+      "url": "https://www.wired.com/story/best-portable-cd-player/",
+      "summary": "Because it’s never been a better time to go analog.",
+      "image": "https://media.wired.com/photos/6b134ffd556b0d91ff1b8718/master/pass/The-Best-Portable-CD-Players.jpg",
+      "published_at": "2026-12-07T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "dda3e1253d6012ce5b19",
+      "source": "wired",
+      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+      "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+      "summary": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
+      "image": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg",
+      "published_at": "2026-12-07T11:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "9f480c2965af90b10ae2",
+      "source": "wired",
+      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
+      "url": "https://www.wired.com/story/the-best-organic-mattresses/",
+      "summary": "These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable.",
+      "image": "https://media.wired.com/photos/6a6d33f7640d970a7cb35f75/master/pass/The-Best-Organic-Mattresses.jpg",
+      "published_at": "2026-12-07T10:38:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "78ab2d8f27e1b57b1637",
+      "source": "verge",
+      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+      "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+      "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets…",
+      "image": "",
+      "published_at": "2026-12-07T09:00:02Z",
+      "category": "Entertainment"
+    },
     {
       "id": "684f53337c36ad0aa111",
       "source": "verge",
@@ -833,36 +983,6 @@
       "category": "Gear"
     },
     {
-      "id": "4b603715723ea3ef018d",
-      "source": "verge",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7…",
-      "image": "",
-      "published_at": "2026-12-04T00:06:25Z",
-      "category": "Autonomous Cars"
-    },
-    {
-      "id": "01b5891662c535d924c6",
-      "source": "verge",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
-      "image": "",
-      "published_at": "2026-12-03T23:15:00Z",
-      "category": "AI"
-    },
-    {
-      "id": "ea00b8c35a8651ed96e0",
-      "source": "verge",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption…",
-      "image": "",
-      "published_at": "2026-12-03T22:59:14Z",
-      "category": "AI"
-    },
-    {
       "id": "aee0daa364290de5ef84",
       "source": "ars",
       "title": "The NSA's six steps to prepare for post-quantum cryptography",
@@ -883,26 +1003,6 @@
       "category": "Health"
     },
     {
-      "id": "5ff02dc75eb032c589b6",
-      "source": "wired",
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
-      "published_at": "2026-12-03T22:13:08Z",
-      "category": "Business"
-    },
-    {
-      "id": "90f0ea598db0f3228e8b",
-      "source": "verge",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about…",
-      "image": "",
-      "published_at": "2026-12-03T21:47:18Z",
-      "category": "News"
-    },
-    {
       "id": "b531a20e4b966cfe8fd9",
       "source": "ars",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
@@ -911,26 +1011,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
       "published_at": "2026-12-03T21:38:30Z",
       "category": "AI"
-    },
-    {
-      "id": "1faf093ab66bf2cb0b92",
-      "source": "verge",
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable…",
-      "image": "",
-      "published_at": "2026-12-03T21:36:56Z",
-      "category": "Nvidia"
-    },
-    {
-      "id": "f64a64800e3df4be42af",
-      "source": "wired",
-      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
-      "image": "https://media.wired.com/photos/6b108f3f871d67668bb3f175/master/pass/Uncanny-Valley-Podcast-Jensen-Testifies-2307764934.jpg",
-      "published_at": "2026-12-03T21:35:43Z",
-      "category": "Business"
     },
     {
       "id": "85119904a4601f0a17c7",
@@ -993,16 +1073,6 @@
       "category": "Policy"
     },
     {
-      "id": "02663421e4eef5f33447",
-      "source": "wired",
-      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
-      "summary": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
-      "image": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
-      "published_at": "2026-12-03T19:07:46Z",
-      "category": "Security"
-    },
-    {
       "id": "e2eb7b5b8dab942279a4",
       "source": "ars",
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
@@ -1011,16 +1081,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
       "published_at": "2026-12-03T18:39:06Z",
       "category": "AI"
-    },
-    {
-      "id": "74f45a8177f699924c04",
-      "source": "wired",
-      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
-      "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
-      "summary": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
-      "image": "https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/master/pass/science_earth_temperature_threshold.jpg",
-      "published_at": "2026-12-03T17:43:34Z",
-      "category": "Science"
     },
     {
       "id": "8b56a241631849951de0",
@@ -1051,36 +1111,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg",
       "published_at": "2026-12-03T14:00:19Z",
       "category": "Cars"
-    },
-    {
-      "id": "8f08a3f1856ca77ff6dd",
-      "source": "wired",
-      "title": "Motorola Signature 27 Review: Daring and Decadent",
-      "url": "https://www.wired.com/review/motorola-signature-27/",
-      "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-      "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "2a818d33046ae95f5e43",
-      "source": "wired",
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-      "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "3008fb4958fdc6ebb2e8",
-      "source": "wired",
-      "title": "Farts Are Taking Over the Internet",
-      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
-      "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-      "image": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "Culture"
     },
     {
       "id": "7c965f2fc91b8e073c12",
@@ -1151,26 +1181,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/caineTOP-1152x648-1796162488.jpg",
       "published_at": "2026-12-02T21:59:12Z",
       "category": "Culture"
-    },
-    {
-      "id": "90ad05a227ed24055274",
-      "source": "ars",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/boom-1024x648.jpg",
-      "published_at": "2026-12-02T21:41:40Z",
-      "category": "Health"
-    },
-    {
-      "id": "1211d8f0ad86f779c175",
-      "source": "ars",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2266901963-1024x648.jpg",
-      "published_at": "2026-12-02T20:35:19Z",
-      "category": "Policy"
     },
     {
       "id": "01b7dcb8195e6ce05680",
@@ -1421,26 +1431,6 @@
       "image": "",
       "published_at": "2026-11-23T17:36:08Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "9490e3608d42280b1df9",
-      "source": "mit",
-      "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-      "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from…",
-      "image": "",
-      "published_at": "2026-11-23T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "a915a5c83ec45c6cd7da",
-      "source": "mit",
-      "title": "Why using rocks for carbon removal could eventually reduce crop growth",
-      "url": "https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/",
-      "summary": "Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline…",
-      "image": "",
-      "published_at": "2026-11-23T11:00:00Z",
-      "category": "Climate change and energy"
     }
   ]
 }

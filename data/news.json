@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:30:07Z",
+  "updated_at": "2026-12-07T02:53:53Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T21:30:07Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T21:30:07Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-06T21:30:07Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-06T21:30:07Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "684f53337c36ad0aa111",
+      "source": "verge",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The…",
+      "image": "",
+      "published_at": "2026-12-07T01:05:21Z",
+      "category": "Creators"
+    },
     {
       "id": "b1102f3d6c5b6bac311b",
       "source": "verge",
@@ -921,16 +931,6 @@
       "image": "https://media.wired.com/photos/6b108f3f871d67668bb3f175/master/pass/Uncanny-Valley-Podcast-Jensen-Testifies-2307764934.jpg",
       "published_at": "2026-12-03T21:35:43Z",
       "category": "Business"
-    },
-    {
-      "id": "3166e1ff7c7ad856d956",
-      "source": "verge",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping…",
-      "image": "",
-      "published_at": "2026-12-03T21:33:10Z",
-      "category": "Creators"
     },
     {
       "id": "85119904a4601f0a17c7",

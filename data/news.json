@@ -1,37 +1,387 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T03:11:45Z",
+  "updated_at": "2026-12-08T14:28:24Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T03:11:45Z",
+      "last_success_at": "2026-12-08T14:28:24Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T03:11:45Z",
+      "last_success_at": "2026-12-08T14:28:24Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-08T03:11:45Z",
+      "last_success_at": "2026-12-08T14:28:24Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T03:11:45Z",
+      "last_success_at": "2026-12-08T14:28:24Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "b1c0e01073f2662da10e",
+      "source": "ars",
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "url": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "summary": "These have a few neat tricks, but none are worth the price of admission.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header-1152x648.jpg",
+      "published_at": "2026-12-08T14:12:55Z",
+      "category": "Reviews"
+    },
+    {
+      "id": "94bed440d5e4e6a5e582",
+      "source": "ars",
+      "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+      "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+      "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2-1152x648.jpg",
+      "published_at": "2026-12-08T14:00:17Z",
+      "category": "Cars"
+    },
+    {
+      "id": "f921802e5e74496dc86c",
+      "source": "verge",
+      "title": "Roblox’s AI game-making tool is rolling out in the US",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players aged nine or older who have had their age verified will be eligible to…",
+      "image": "",
+      "published_at": "2026-12-08T14:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "7ddb9d45f05343f80ec7",
+      "source": "verge",
+      "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+      "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+      "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in…",
+      "image": "",
+      "published_at": "2026-12-08T14:00:00Z",
+      "category": "Apple"
+    },
+    {
+      "id": "43dae67db2278875e633",
+      "source": "verge",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If…",
+      "image": "",
+      "published_at": "2026-12-08T13:35:49Z",
+      "category": "AI"
+    },
+    {
+      "id": "670fd794f8c55f96154f",
+      "source": "mit",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with…",
+      "image": "",
+      "published_at": "2026-12-08T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "a946cb11ca8095b2967a",
+      "source": "verge",
+      "title": "The year the techlash came to city council",
+      "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+      "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera…",
+      "image": "",
+      "published_at": "2026-12-08T13:00:00Z",
+      "category": "Policy"
+    },
+    {
+      "id": "fe8da7bddca42c722822",
+      "source": "wired",
+      "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+      "url": "https://www.wired.com/review/commodore-callback-8020/",
+      "summary": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
+      "image": "https://media.wired.com/photos/6b16eb2127e52645a8d96b29/master/pass/DSC_0590.jpg",
+      "published_at": "2026-12-08T13:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f1a00bdc24f37b6d04e8",
+      "source": "verge",
+      "title": "Laptops in 2026 are all about the haves and the have-nots",
+      "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+      "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other…",
+      "image": "",
+      "published_at": "2026-12-08T12:00:00Z",
+      "category": "Android"
+    },
+    {
+      "id": "3247484aa742311c4bac",
+      "source": "verge",
+      "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
+      "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+      "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's…",
+      "image": "",
+      "published_at": "2026-12-08T12:00:00Z",
+      "category": "Instagram"
+    },
+    {
+      "id": "ac053edeeea3bad4b0cd",
+      "source": "wired",
+      "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
+      "url": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
+      "summary": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
+      "image": "https://media.wired.com/photos/6b17f08998b03b48c9201bc1/master/pass/120826_MrBeast-Captivity.jpg",
+      "published_at": "2026-12-08T12:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "1d3b0d5d626e7f6491a9",
+      "source": "wired",
+      "title": "The Best Laptop Backpacks for Work, Travel, and More (2026)",
+      "url": "https://www.wired.com/story/best-laptop-backpacks/",
+      "summary": "The wrong bag can aggravate you every single day. These WIRED-tested picks get comfort, capacity, and organization just right.",
+      "image": "https://media.wired.com/photos/6a9b6e21074e05014033d571/master/pass/The-Best-Laptop-Backpacks-I%E2%80%99ve-Tested-for-Work,-Travel,-and-Everyday-Life.jpg",
+      "published_at": "2026-12-08T11:45:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a6ffe03cb5da997899ac",
+      "source": "verge",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal…",
+      "image": "",
+      "published_at": "2026-12-08T11:35:34Z",
+      "category": "AI"
+    },
+    {
+      "id": "29af9fad316380d43812",
+      "source": "wired",
+      "title": "Hinge’s CEO Wants You to Get Offline",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+      "summary": "Jackie Jantos runs one of few dating apps still in growth mode. In this week’s Big Interview, she breaks down the dating recession, the shortcomings of AI, and why finding love should be hard work.",
+      "image": "https://media.wired.com/photos/6b1360011a8bb8dfb13e5b52/master/pass/Big-Interview-UV-Solo-Jackie-Jantos.jpg",
+      "published_at": "2026-12-08T11:30:00Z",
+      "category": "The Big Story"
+    },
+    {
+      "id": "c787239fb29fa2ee1640",
+      "source": "wired",
+      "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+      "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "summary": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
+      "image": "https://media.wired.com/photos/6b171badd24c4762c5cab3c0/master/pass/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1.jpg",
+      "published_at": "2026-12-08T11:30:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "f76764f8d274beb76943",
+      "source": "wired",
+      "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
+      "url": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
+      "summary": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
+      "image": "https://media.wired.com/photos/6b176c39beef23d29880dde6/master/pass/Review--Yoto-Player-and-Yoto-Mini-(4th-Gen).jpg",
+      "published_at": "2026-12-08T11:00:00Z",
+      "category": "Gear / Reviews"
+    },
+    {
+      "id": "3f48c4d06d89256437df",
+      "source": "wired",
+      "title": "The Data Center Industry Promises It’s Going to Do Better",
+      "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "summary": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
+      "image": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg",
+      "published_at": "2026-12-08T11:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "97a194d3a74667223695",
+      "source": "wired",
+      "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+      "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+      "summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
+      "image": "https://media.wired.com/photos/6b16f75852995c4e19779136/master/pass/First-Prediction-Market-Insider-Trading-Trial-Business-2308159837.jpg",
+      "published_at": "2026-12-08T10:30:00Z",
+      "category": "Business / Regulation"
+    },
+    {
+      "id": "f55d3ec4f6e3a423cd8c",
+      "source": "mit",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has…",
+      "image": "",
+      "published_at": "2026-12-08T09:40:15Z",
+      "category": "Humans and technology"
+    },
+    {
+      "id": "23ed9d13279585123efe",
+      "source": "wired",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "published_at": "2026-12-08T08:53:06Z",
+      "category": "Business"
+    },
+    {
+      "id": "56a2e4d6a03304104069",
+      "source": "wired",
+      "title": "Wayfair Coupons: Up to 80% Off December 2026",
+      "url": "https://www.wired.com/story/wayfair-promo-code/",
+      "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+      "image": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0d2d73a69d1b8f0456ad",
+      "source": "wired",
+      "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+      "url": "https://www.wired.com/story/nordvpn-coupon/",
+      "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "62dbba02251e08ab8e30",
+      "source": "wired",
+      "title": "50% Off DoorDash Promo Code | December 2026",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "summary": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+      "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "dcfaddb031a777b29327",
+      "source": "wired",
+      "title": "Paramount+ Coupon Codes and Deals for 2026",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "4156a1c45a1890b513cd",
+      "source": "wired",
+      "title": "Peacock Promo Codes: 40% Off December 2026",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0260110bde917509701a",
+      "source": "wired",
+      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "url": "https://www.wired.com/story/ulta-coupon/",
+      "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "6d9851e55144c10884cd",
+      "source": "wired",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "519ba6421b3f2608dbdb",
+      "source": "wired",
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "url": "https://www.wired.com/story/nike-promo-code/",
+      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "551c7c70d08fa6150abf",
+      "source": "wired",
+      "title": "LG Promo Code: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/lg-promo-code/",
+      "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+      "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f567793312fcf248c3b0",
+      "source": "wired",
+      "title": "Dell Coupon Codes: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+      "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "4b426cf7a03849354e86",
+      "source": "wired",
+      "title": "Chewy Promo Codes: 50% Off December 2026",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "summary": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a955aeeaf7b6e6f17608",
+      "source": "wired",
+      "title": "AT&T Promo Codes: $50 Off This December 2026",
+      "url": "https://www.wired.com/story/att-promo-code/",
+      "summary": "Whether you’re looking to upgrade your internet or get the latest phone, we’ve got you covered with our selection of AT&T coupons and deals.",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0c9eeb31e65ce64a9d61",
+      "source": "wired",
+      "title": "Newegg Promo Codes and Coupons for December 2026",
+      "url": "https://www.wired.com/story/newegg-promo-code/",
+      "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
+      "image": "https://media.wired.com/photos/66ea077039cb65abef27cd6f/master/pass/WIRED-Coupons-9.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "da7c921cdba559f7759b",
+      "source": "wired",
+      "title": "Squarespace Promo Codes: 50% Off in December 2026",
+      "url": "https://www.wired.com/story/squarespace-promo-code/",
+      "summary": "Get 20% off your next website, 10% off with exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.",
+      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f73f2ebb0d0db44aaa2a",
+      "source": "wired",
+      "title": "Dyson Promo Codes: 25% Off in December 2026",
+      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
+      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
+      "published_at": "2026-12-08T06:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "5d48ff9e5930f6ac1321",
       "source": "ars",
@@ -543,46 +893,6 @@
       "category": "Gear"
     },
     {
-      "id": "11ab780fa5fa0f980015",
-      "source": "wired",
-      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-      "url": "https://www.wired.com/gallery/the-best-space-heaters/",
-      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
-      "image": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/master/pass/The-Best-Space-Heaters-for-Portable-Warmth.jpg",
-      "published_at": "2026-12-06T11:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ef9e6558fb9be3e1a885",
-      "source": "wired",
-      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-      "url": "https://www.wired.com/review/akai-mpc-sample/",
-      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
-      "image": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg",
-      "published_at": "2026-12-06T11:05:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1373a97d6873dffdb151",
-      "source": "wired",
-      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
-      "image": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/master/pass/Mapping-ISM-cr.NASA-Lede.jpg",
-      "published_at": "2026-12-06T10:30:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "b0040863fce79b23d47c",
-      "source": "wired",
-      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
-      "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
-      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
-      "image": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/master/pass/Climate-Desk-Science-Home-Depot-Thumbnail.jpg",
-      "published_at": "2026-12-06T10:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "447beb8064340e3753e8",
       "source": "verge",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -673,26 +983,6 @@
       "category": "Entertainment"
     },
     {
-      "id": "727dc1caf070483698a3",
-      "source": "verge",
-      "title": "A great new app for saving almost anything",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer…",
-      "image": "",
-      "published_at": "2026-12-05T13:00:00Z",
-      "category": "Apps"
-    },
-    {
-      "id": "f5f519198d3a57062fce",
-      "source": "wired",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-      "published_at": "2026-12-05T13:00:00Z",
-      "category": "Security"
-    },
-    {
       "id": "0020f8d292cda2231512",
       "source": "ars",
       "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -701,96 +991,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
       "published_at": "2026-12-05T12:00:40Z",
       "category": "Policy"
-    },
-    {
-      "id": "affa9dde6f99e67e3a49",
-      "source": "wired",
-      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-      "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-      "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
-      "published_at": "2026-12-05T12:00:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "d10a8c1c72f89c5b2fe8",
-      "source": "wired",
-      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-      "image": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/master/pass/Pump%20and%20tubes.png",
-      "published_at": "2026-12-05T11:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "a186da71435aeaa92ded",
-      "source": "wired",
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
-      "image": "https://media.wired.com/photos/6b13106cf0d8fad8b2a11a31/master/pass/674416897",
-      "published_at": "2026-12-05T11:00:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "b614bbd3734bc62ad751",
-      "source": "wired",
-      "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-      "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-      "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-      "image": "https://media.wired.com/photos/6abe14fb3a4c3fd22e420eef/master/pass/Page%20turn%20buttons%20with%20Kindle%20case%20SOURCE%20Julian%20Chokkattu.jpg",
-      "published_at": "2026-12-05T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "035e9f65c1476617dbbd",
-      "source": "wired",
-      "title": "Somebody Made a Better Desktop App for Spotify",
-      "url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-      "summary": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-      "image": "https://media.wired.com/photos/6b12c985b0a64506f8dee148/master/pass/GettyImages-1246534061.jpg",
-      "published_at": "2026-12-05T10:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "416632ed5ad9a7981737",
-      "source": "wired",
-      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-      "url": "https://www.wired.com/story/hungryroot-promo-code/",
-      "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
-      "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png",
-      "published_at": "2026-12-05T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "fdc9a005d4b5d9793b88",
-      "source": "verge",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home…",
-      "image": "",
-      "published_at": "2026-12-04T23:32:35Z",
-      "category": "News"
-    },
-    {
-      "id": "faf105a7908e241adab5",
-      "source": "verge",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders…",
-      "image": "",
-      "published_at": "2026-12-04T22:57:28Z",
-      "category": "Chips"
-    },
-    {
-      "id": "d3511dfe9d4f06b20c37",
-      "source": "verge",
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party…",
-      "image": "",
-      "published_at": "2026-12-04T22:57:14Z",
-      "category": "Elon Musk"
     },
     {
       "id": "0ffa70acc2e92f8daf3e",
@@ -811,16 +1011,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
       "published_at": "2026-12-04T22:14:15Z",
       "category": "Policy"
-    },
-    {
-      "id": "367cbf81b561210bceb0",
-      "source": "verge",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District…",
-      "image": "",
-      "published_at": "2026-12-04T21:42:36Z",
-      "category": "NASA"
     },
     {
       "id": "6a29047fdae465815f9a",
@@ -863,26 +1053,6 @@
       "category": "Health"
     },
     {
-      "id": "808eb21cc8414f2aece6",
-      "source": "verge",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on…",
-      "image": "",
-      "published_at": "2026-12-04T19:27:07Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "45e0e8e19c08f0286fbf",
-      "source": "verge",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the…",
-      "image": "",
-      "published_at": "2026-12-04T18:45:03Z",
-      "category": "AI"
-    },
-    {
       "id": "518feeda98c4acbfb101",
       "source": "ars",
       "title": "The European Space Agency is seeking its own human spaceflight program",
@@ -923,26 +1093,6 @@
       "category": "Space"
     },
     {
-      "id": "53f00c6eb232b5b9ec99",
-      "source": "wired",
-      "title": "Jensen Huang’s Testimony Was an Embarrassment",
-      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-      "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-      "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg",
-      "published_at": "2026-12-04T16:00:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "3488b1e1314f00ae0865",
-      "source": "wired",
-      "title": "Uncrustables Is the Nvidia of Snacks",
-      "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-      "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
-      "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg",
-      "published_at": "2026-12-04T15:39:27Z",
-      "category": "Culture"
-    },
-    {
       "id": "f9ac7296e50ddc2feddc",
       "source": "ars",
       "title": "An unprecedented El Niño is making a bad climate situation worse",
@@ -973,66 +1123,6 @@
       "category": "Features"
     },
     {
-      "id": "ec88ae76297c6e39e6b5",
-      "source": "wired",
-      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
-      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
-      "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
-      "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg",
-      "published_at": "2026-12-04T12:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "9988c9366b4813a6abbb",
-      "source": "wired",
-      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-      "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-      "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
-      "image": "https://media.wired.com/photos/6b11a42704aa8330ddc9317c/master/pass/What%E2%80%99s-the-Best-Alexa-Speaker-for-You-.jpg",
-      "published_at": "2026-12-04T11:36:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "0dc8e7cf37d4d6de46c6",
-      "source": "wired",
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
-      "published_at": "2026-12-04T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9d595a743620a0c4b96a",
-      "source": "wired",
-      "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
-      "url": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
-      "summary": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
-      "image": "https://media.wired.com/photos/6b11a7efa0e3fb143548f1fd/master/pass/Review--CMF-Speaker-S-and-Speaker-M.jpg",
-      "published_at": "2026-12-04T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "84da6d49bf7518974330",
-      "source": "wired",
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
-      "published_at": "2026-12-04T10:30:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "17b65627fe445f92478b",
-      "source": "wired",
-      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-      "summary": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-      "image": "https://media.wired.com/photos/6b1069fc1d11b12ad5ea627b/master/pass/1902962146",
-      "published_at": "2026-12-04T10:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "0074ce658db26a4f14e8",
       "source": "mit",
       "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -1051,56 +1141,6 @@
       "image": "",
       "published_at": "2026-12-04T10:00:00Z",
       "category": "Space"
-    },
-    {
-      "id": "565f705cf73f69492324",
-      "source": "wired",
-      "title": "Disney Plus Discount Codes: 52% Off December 2026",
-      "url": "https://www.wired.com/story/disney-plus-discounts/",
-      "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-      "published_at": "2026-12-04T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "e9eadb48cdaa2b5aff30",
-      "source": "wired",
-      "title": "Surfshark Promo Codes: 87% Off | December 2026",
-      "url": "https://www.wired.com/story/surfshark-coupon/",
-      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg",
-      "published_at": "2026-12-04T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "a60394cde7e828bb0d2c",
-      "source": "wired",
-      "title": "Hoka Coupon Codes: 30% Off in December 2026",
-      "url": "https://www.wired.com/story/hoka-coupon-code/",
-      "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-      "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
-      "published_at": "2026-12-04T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1cdf363fd7cfe468ff36",
-      "source": "wired",
-      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "url": "https://www.wired.com/story/lenovo-coupon-code/",
-      "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
-      "published_at": "2026-12-04T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "b85c67f0c41fcf2beee1",
-      "source": "wired",
-      "title": "30% Off Canon Promo Codes | December 2026",
-      "url": "https://www.wired.com/story/canon-promo-code/",
-      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-      "published_at": "2026-12-04T06:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "aee0daa364290de5ef84",
@@ -1151,26 +1191,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
       "published_at": "2026-12-03T20:22:32Z",
       "category": "Space"
-    },
-    {
-      "id": "8fa9a298a873640ab289",
-      "source": "ars",
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-      "summary": "Google is addressing several notable pain points in its new laptop OS.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg",
-      "published_at": "2026-12-03T20:01:42Z",
-      "category": "Google"
-    },
-    {
-      "id": "3a6ad5a94e78fc0b66e2",
-      "source": "ars",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-      "published_at": "2026-12-03T19:50:34Z",
-      "category": "Tech"
     },
     {
       "id": "7c965f2fc91b8e073c12",
@@ -1421,26 +1441,6 @@
       "image": "",
       "published_at": "2026-11-24T15:15:16Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "57c1affa35e545adb617",
-      "source": "mit",
-      "title": "The Download: AI’s gas power boom and a consciousness reality check",
-      "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants One of the…",
-      "image": "",
-      "published_at": "2026-11-24T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "57e3f25232f1d60fb48d",
-      "source": "mit",
-      "title": "Data centers are getting their own natural gas power plants",
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead…",
-      "image": "",
-      "published_at": "2026-11-24T11:00:00Z",
-      "category": "Climate change and energy"
     }
   ]
 }

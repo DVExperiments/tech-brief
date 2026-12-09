@@ -1,37 +1,317 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T14:28:24Z",
+  "updated_at": "2026-12-09T00:59:26Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T14:28:24Z",
+      "last_success_at": "2026-12-09T00:59:25Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T14:28:24Z",
+      "last_success_at": "2026-12-09T00:59:25Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-08T14:28:24Z",
+      "count": 34,
+      "last_success_at": "2026-12-09T00:59:26Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-08T14:28:24Z",
+      "last_success_at": "2026-12-09T00:59:26Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "6b814426d94f2e25dd77",
+      "source": "ars",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
+      "published_at": "2026-12-08T23:27:28Z",
+      "category": "Health"
+    },
+    {
+      "id": "5129477321d8a1dd0fb9",
+      "source": "ars",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
+      "published_at": "2026-12-08T23:09:00Z",
+      "category": "Tech"
+    },
+    {
+      "id": "0c0b44459e8899c71554",
+      "source": "verge",
+      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe…",
+      "image": "",
+      "published_at": "2026-12-08T22:37:20Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "8e7716b209d6f21640e6",
+      "source": "verge",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of…",
+      "image": "",
+      "published_at": "2026-12-08T21:31:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "bd43d5d6df2a17be1742",
+      "source": "verge",
+      "title": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the…",
+      "image": "",
+      "published_at": "2026-12-08T21:25:51Z",
+      "category": "Apple"
+    },
+    {
+      "id": "9abf783d10ea7b4bd681",
+      "source": "verge",
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st…",
+      "image": "",
+      "published_at": "2026-12-08T20:34:50Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "45f121a85579097b457e",
+      "source": "verge",
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme…",
+      "image": "",
+      "published_at": "2026-12-08T20:31:25Z",
+      "category": "Apple"
+    },
+    {
+      "id": "c558aa77a351e631ce26",
+      "source": "ars",
+      "title": "US government loosens block on wind power approvals",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "summary": "The recent infrastructure law may be driving the approvals.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
+      "published_at": "2026-12-08T20:14:43Z",
+      "category": "Science"
+    },
+    {
+      "id": "446f1c7da3be7966a264",
+      "source": "ars",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
+      "published_at": "2026-12-08T20:04:38Z",
+      "category": "Policy"
+    },
+    {
+      "id": "68362cc5b4475da17cfd",
+      "source": "ars",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
+      "published_at": "2026-12-08T19:53:50Z",
+      "category": "AI"
+    },
+    {
+      "id": "f3fcc402fd8bc657aed5",
+      "source": "ars",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "published_at": "2026-12-08T19:44:47Z",
+      "category": "AI"
+    },
+    {
+      "id": "2d793d8cb410940348a1",
+      "source": "verge",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The…",
+      "image": "",
+      "published_at": "2026-12-08T19:40:46Z",
+      "category": "AI"
+    },
+    {
+      "id": "9f01b30212db9ba8090b",
+      "source": "verge",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition…",
+      "image": "",
+      "published_at": "2026-12-08T19:23:46Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "b4886cf39a79061f4767",
+      "source": "ars",
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
+      "published_at": "2026-12-08T19:22:29Z",
+      "category": "AI"
+    },
+    {
+      "id": "55863ef962d4a6d39eb1",
+      "source": "verge",
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US…",
+      "image": "",
+      "published_at": "2026-12-08T18:46:52Z",
+      "category": "Energy"
+    },
+    {
+      "id": "6b248468cc8ca2b15b03",
+      "source": "verge",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be…",
+      "image": "",
+      "published_at": "2026-12-08T18:21:20Z",
+      "category": "AI"
+    },
+    {
+      "id": "c169a9825e1d9b9f25bf",
+      "source": "verge",
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox…",
+      "image": "",
+      "published_at": "2026-12-08T18:14:38Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "4186601591b8b4d35800",
+      "source": "ars",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+      "published_at": "2026-12-08T17:53:05Z",
+      "category": "AI"
+    },
+    {
+      "id": "7ffed5d53fca07dc6411",
+      "source": "ars",
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg",
+      "published_at": "2026-12-08T17:42:47Z",
+      "category": "Culture"
+    },
+    {
+      "id": "099fc2cf12d067a881d8",
+      "source": "ars",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+      "published_at": "2026-12-08T17:23:27Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "b3f667f7a8a4ecaa8fef",
+      "source": "ars",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "published_at": "2026-12-08T17:14:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "438244b2ca9adfb40766",
+      "source": "wired",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+      "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
+      "published_at": "2026-12-08T17:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "32828bfdaf0ef1f3e093",
+      "source": "mit",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created…",
+      "image": "",
+      "published_at": "2026-12-08T17:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "e260b6236e68f46c8c18",
+      "source": "ars",
+      "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+      "url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg",
+      "published_at": "2026-12-08T16:52:35Z",
+      "category": "Science"
+    },
+    {
+      "id": "db28b0ccb0f9a411a4bf",
+      "source": "mit",
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "summary": "",
+      "image": "",
+      "published_at": "2026-12-08T15:54:39Z",
+      "category": ""
+    },
+    {
+      "id": "f860c5d4931558147b5c",
+      "source": "ars",
+      "title": "The EV market isn't getting a fair shake in America",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+      "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/02/2021-Ford-Mustang-Mach-E-5-1152x648.jpg",
+      "published_at": "2026-12-08T15:00:12Z",
+      "category": "Cars"
+    },
+    {
+      "id": "a91d6383e9578c420c6d",
+      "source": "ars",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "published_at": "2026-12-08T14:30:39Z",
+      "category": "AI"
+    },
+    {
+      "id": "4466df4fff28caee58d2",
+      "source": "wired",
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+      "url": "https://www.wired.com/story/best-college-laptops/",
+      "summary": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
+      "image": "https://media.wired.com/photos/6a2884080d6aa02c6a8ce0e6/master/pass/The-Best-Laptops-for-College-Students.jpg",
+      "published_at": "2026-12-08T14:30:00Z",
+      "category": "Gear"
+    },
     {
       "id": "b1c0e01073f2662da10e",
       "source": "ars",
@@ -210,7 +490,7 @@
       "summary": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
       "image": "https://media.wired.com/photos/6b16f75852995c4e19779136/master/pass/First-Prediction-Market-Insider-Trading-Trial-Business-2308159837.jpg",
       "published_at": "2026-12-08T10:30:00Z",
-      "category": "Business / Regulation"
+      "category": "Business"
     },
     {
       "id": "f55d3ec4f6e3a423cd8c",
@@ -447,7 +727,7 @@
       "source": "ars",
       "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
       "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
       "published_at": "2026-12-07T22:07:54Z",
       "category": "Health"
@@ -601,16 +881,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg",
       "published_at": "2026-12-07T17:17:43Z",
       "category": "Cars"
-    },
-    {
-      "id": "a91d6383e9578c420c6d",
-      "source": "ars",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "published_at": "2026-12-07T16:00:39Z",
-      "category": "AI"
     },
     {
       "id": "9a5438e7099856cb796f",
@@ -783,16 +1053,6 @@
       "category": "Security"
     },
     {
-      "id": "9f480c2965af90b10ae2",
-      "source": "wired",
-      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
-      "url": "https://www.wired.com/story/the-best-organic-mattresses/",
-      "summary": "These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable.",
-      "image": "https://media.wired.com/photos/6a6d33f7640d970a7cb35f75/master/pass/The-Best-Organic-Mattresses.jpg",
-      "published_at": "2026-12-07T10:38:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "78ab2d8f27e1b57b1637",
       "source": "verge",
       "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
@@ -853,26 +1113,6 @@
       "category": "AI"
     },
     {
-      "id": "52f8584331858ae063a1",
-      "source": "verge",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and…",
-      "image": "",
-      "published_at": "2026-12-06T14:00:00Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "1300c8bed2c70b332116",
-      "source": "verge",
-      "title": "There are too many yearly app recaps",
-      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The…",
-      "image": "",
-      "published_at": "2026-12-06T13:00:00Z",
-      "category": "Column"
-    },
-    {
       "id": "bdd7226524c2bf6180d6",
       "source": "ars",
       "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
@@ -883,46 +1123,6 @@
       "category": "Gaming"
     },
     {
-      "id": "8c6d79fc1f5dd9e860bc",
-      "source": "wired",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-      "published_at": "2026-12-06T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "447beb8064340e3753e8",
-      "source": "verge",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ…",
-      "image": "",
-      "published_at": "2026-12-05T22:46:47Z",
-      "category": "AI"
-    },
-    {
-      "id": "457663361a5609565f0b",
-      "source": "verge",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send…",
-      "image": "",
-      "published_at": "2026-12-05T20:55:57Z",
-      "category": "Apps"
-    },
-    {
-      "id": "a584bc5f82fc63b9e175",
-      "source": "verge",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout…",
-      "image": "",
-      "published_at": "2026-12-05T20:33:04Z",
-      "category": "Entertainment"
-    },
-    {
       "id": "468dd3ac75b2fb216662",
       "source": "ars",
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -931,56 +1131,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
       "published_at": "2026-12-05T20:24:32Z",
       "category": "Space"
-    },
-    {
-      "id": "c2b54e5d45aef7c50b56",
-      "source": "verge",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current…",
-      "image": "",
-      "published_at": "2026-12-05T19:49:32Z",
-      "category": "AI"
-    },
-    {
-      "id": "d1cc66fcffdb11e77f86",
-      "source": "verge",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm…",
-      "image": "",
-      "published_at": "2026-12-05T16:00:00Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "a328d3756e3f57524ca9",
-      "source": "verge",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as…",
-      "image": "",
-      "published_at": "2026-12-05T15:58:00Z",
-      "category": "Deals"
-    },
-    {
-      "id": "f3a067ef9782e8784741",
-      "source": "verge",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control…",
-      "image": "",
-      "published_at": "2026-12-05T15:00:00Z",
-      "category": "AI"
-    },
-    {
-      "id": "b2ac9f361401e2babc1f",
-      "source": "verge",
-      "title": "Solitaire is having a moment",
-      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which…",
-      "image": "",
-      "published_at": "2026-12-05T13:00:00Z",
-      "category": "Entertainment"
     },
     {
       "id": "0020f8d292cda2231512",
@@ -1033,76 +1183,6 @@
       "category": "AI"
     },
     {
-      "id": "74d72756579d118dd751",
-      "source": "ars",
-      "title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
-      "published_at": "2026-12-04T20:09:20Z",
-      "category": "Google"
-    },
-    {
-      "id": "621b404ade706623b90d",
-      "source": "ars",
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-      "published_at": "2026-12-04T19:39:23Z",
-      "category": "Health"
-    },
-    {
-      "id": "518feeda98c4acbfb101",
-      "source": "ars",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
-      "published_at": "2026-12-04T18:27:06Z",
-      "category": "Space"
-    },
-    {
-      "id": "840576deb49aa8586b6e",
-      "source": "ars",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-      "published_at": "2026-12-04T17:37:42Z",
-      "category": "Science"
-    },
-    {
-      "id": "6ab58a5bdd33c5d316ca",
-      "source": "ars",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
-      "published_at": "2026-12-04T17:10:18Z",
-      "category": "Science"
-    },
-    {
-      "id": "ead356bc49c4722f8127",
-      "source": "ars",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
-      "published_at": "2026-12-04T16:16:49Z",
-      "category": "Space"
-    },
-    {
-      "id": "f9ac7296e50ddc2feddc",
-      "source": "ars",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
-      "published_at": "2026-12-04T14:59:01Z",
-      "category": "Science"
-    },
-    {
       "id": "798bcf1db2504b073c04",
       "source": "mit",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -1111,16 +1191,6 @@
       "image": "",
       "published_at": "2026-12-04T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "52da449a5f1e9ae3e04b",
-      "source": "ars",
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "summary": "Help yourself to prizes by helping us raise money for good causes.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
-      "published_at": "2026-12-04T12:00:10Z",
-      "category": "Features"
     },
     {
       "id": "0074ce658db26a4f14e8",
@@ -1140,56 +1210,6 @@
       "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this…",
       "image": "",
       "published_at": "2026-12-04T10:00:00Z",
-      "category": "Space"
-    },
-    {
-      "id": "aee0daa364290de5ef84",
-      "source": "ars",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
-      "published_at": "2026-12-03T22:46:16Z",
-      "category": "Security"
-    },
-    {
-      "id": "e4cc47d2bbeacbfb085f",
-      "source": "ars",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
-      "published_at": "2026-12-03T22:27:30Z",
-      "category": "Health"
-    },
-    {
-      "id": "b531a20e4b966cfe8fd9",
-      "source": "ars",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
-      "published_at": "2026-12-03T21:38:30Z",
-      "category": "AI"
-    },
-    {
-      "id": "85119904a4601f0a17c7",
-      "source": "ars",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
-      "published_at": "2026-12-03T20:35:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "cc1eeb0c64158e13433b",
-      "source": "ars",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
-      "summary": "Happy Rocky Day!",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg",
-      "published_at": "2026-12-03T20:22:32Z",
       "category": "Space"
     },
     {
@@ -1430,16 +1450,6 @@
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer…",
       "image": "",
       "published_at": "2026-11-25T10:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "49e3c3d9b9e98baf50cc",
-      "source": "mit",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the…",
-      "image": "",
-      "published_at": "2026-11-24T15:15:16Z",
       "category": "Artificial intelligence"
     }
   ]

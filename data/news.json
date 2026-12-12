@@ -1,37 +1,357 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T03:23:21Z",
+  "updated_at": "2026-12-12T18:57:40Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T03:23:20Z",
+      "last_success_at": "2026-12-12T18:57:40Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T03:23:21Z",
+      "last_success_at": "2026-12-12T18:57:40Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T03:23:21Z",
+      "last_success_at": "2026-12-12T18:57:40Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T03:23:21Z",
+      "last_success_at": "2026-12-12T18:57:40Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "8a7580cac62a10b8462c",
+      "source": "verge",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid…",
+      "image": "",
+      "published_at": "2026-12-12T18:00:00Z",
+      "category": "Buying Guides"
+    },
+    {
+      "id": "2c827bf6d05620769140",
+      "source": "verge",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…",
+      "image": "",
+      "published_at": "2026-12-12T17:24:57Z",
+      "category": "AI"
+    },
+    {
+      "id": "4f649fb37fa7f9b05a14",
+      "source": "verge",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have…",
+      "image": "",
+      "published_at": "2026-12-12T17:20:14Z",
+      "category": "Crypto"
+    },
+    {
+      "id": "7e40497e89ed3547d4d7",
+      "source": "verge",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion…",
+      "image": "",
+      "published_at": "2026-12-12T16:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "4a6e0e8feb3dcacbc7f6",
+      "source": "verge",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the…",
+      "image": "",
+      "published_at": "2026-12-12T15:00:00Z",
+      "category": "Decoder"
+    },
+    {
+      "id": "d00a78d7f4076987a184",
+      "source": "verge",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…",
+      "image": "",
+      "published_at": "2026-12-12T14:00:00Z",
+      "category": "Design"
+    },
+    {
+      "id": "2f553a503c32e5a85bda",
+      "source": "verge",
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.)…",
+      "image": "",
+      "published_at": "2026-12-12T13:00:00Z",
+      "category": "Apps"
+    },
+    {
+      "id": "06e044eca6bfd8f4d544",
+      "source": "wired",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
+      "published_at": "2026-12-12T13:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "dd13a67206eb69ca7a90",
+      "source": "ars",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
+      "published_at": "2026-12-12T12:11:14Z",
+      "category": "Space"
+    },
+    {
+      "id": "4bba3f5798b003682ae8",
+      "source": "verge",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel…",
+      "image": "",
+      "published_at": "2026-12-12T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "fa345d193310b5aecb4a",
+      "source": "wired",
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+      "image": "https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/master/pass/trappist.jpg",
+      "published_at": "2026-12-12T12:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "ad51bb630759e905b154",
+      "source": "wired",
+      "title": "The Arctic Gets a Failing Report Card for 2026",
+      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+      "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+      "image": "https://media.wired.com/photos/6b1a63147618cd7046ba42b2/master/pass/GettyImages-1288858789.jpg",
+      "published_at": "2026-12-12T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "023ea7151a0e197a14d4",
+      "source": "wired",
+      "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+      "url": "https://www.wired.com/story/gifts-for-book-lovers/",
+      "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+      "image": "https://media.wired.com/photos/6b1c5006ed0a34c06bb348b8/master/pass/The-Best-Gifts-for-Book-Lovers,-According-to-an-Avid-Reader.jpg",
+      "published_at": "2026-12-12T11:04:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f44354a9734c633989a1",
+      "source": "ars",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "summary": "95,000 pages: A transcription odyssey.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
+      "published_at": "2026-12-12T11:00:57Z",
+      "category": "Culture"
+    },
+    {
+      "id": "10a200b4cc8e3c446c91",
+      "source": "wired",
+      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+      "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+      "image": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg",
+      "published_at": "2026-12-12T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0c35b4444347b57c5193",
+      "source": "wired",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
+      "published_at": "2026-12-12T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "195a3ff89573b33c6ef5",
+      "source": "wired",
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "url": "https://www.wired.com/story/uber-eats-promo-code/",
+      "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+      "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "2f328cf41beeca8ce08a",
+      "source": "wired",
+      "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+      "url": "https://www.wired.com/story/adorama-promo-code/",
+      "summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+      "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "ce0dff19154d54a78674",
+      "source": "wired",
+      "title": "Staples Promo Codes 40% Off in December 2026",
+      "url": "https://www.wired.com/story/staples-promo-codes/",
+      "summary": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
+      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "2e106afe278d15a2e22f",
+      "source": "wired",
+      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
+      "url": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
+      "summary": "Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.",
+      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "abfb78cb779acd179ec3",
+      "source": "wired",
+      "title": "Booking.com Promo Codes: 20% Off | December 2026",
+      "url": "https://www.wired.com/story/booking-com-promo-code/",
+      "summary": "Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.",
+      "image": "https://media.wired.com/photos/66ea0770a11625d8759598b4/master/pass/WIRED-Coupons-8.jpg",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "9a69fa5eaa6953c8204b",
+      "source": "wired",
+      "title": "Anker Solix Discount Code: 5% Off",
+      "url": "https://www.wired.com/story/anker-solix-discount-code/",
+      "summary": "Maximizing your savings on Anker Solix power stations, solar panels, and expansion batteries with validated promo codes, bundle offers, and seasonal sales.",
+      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "84ea26cc6a309e5eef70",
+      "source": "wired",
+      "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
+      "url": "https://www.wired.com/story/lowes-promo-code/",
+      "summary": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
+      "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "5eb6aeb10e2eaaad29f8",
+      "source": "wired",
+      "title": "Reebok Discount Code: 15% Off: December 2026",
+      "url": "https://www.wired.com/story/reebok-discount-code/",
+      "summary": "Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "3f8a9a59bcb5be18762f",
+      "source": "wired",
+      "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
+      "url": "https://www.wired.com/story/we-vibe-discount-code/",
+      "summary": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
+      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "57beb9aeaf27a532d5ca",
+      "source": "wired",
+      "title": "Castlery Promo Codes: $600 Off for December 2026",
+      "url": "https://www.wired.com/story/castlery-promo-code/",
+      "summary": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
+      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a07babc3363ed6be2aad",
+      "source": "wired",
+      "title": "Home Chef Promo Codes for December 2026",
+      "url": "https://www.wired.com/story/home-chef-promo-code/",
+      "summary": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
+      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "d563d2e0443194294d8b",
+      "source": "wired",
+      "title": "Ancestry Coupons│50% Off│December 2026",
+      "url": "https://www.wired.com/story/ancestry-coupon-codes/",
+      "summary": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
+      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0bce2bf761934644ff18",
+      "source": "wired",
+      "title": "Herman Miller Promo Codes: 40% Off December 2026",
+      "url": "https://www.wired.com/story/herman-miller-promo-code/",
+      "summary": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
+      "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "15227bf1e59bb9066f0d",
+      "source": "wired",
+      "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
+      "url": "https://www.wired.com/story/walgreens-photo-coupon/",
+      "summary": "Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and…",
+      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a4ac4edd2a7e583cac98",
+      "source": "wired",
+      "title": "50% Off Blue Apron Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/blue-apron-coupon/",
+      "summary": "Browse chef-curated meal plans, plus get $25 off with an exclusive Blue Apron coupon code, plus 50% off your first 2 orders, and more top coupons on WIRED.",
+      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "dc2a6ca65994b34affc4",
+      "source": "wired",
+      "title": "iRobot Promo Code: 15% Off",
+      "url": "https://www.wired.com/story/irobot-promo-code/",
+      "summary": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
+      "image": "https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png",
+      "published_at": "2026-12-12T06:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "4a8a7a8bfce1fc156ea1",
       "source": "verge",
@@ -463,116 +783,6 @@
       "category": "Gear"
     },
     {
-      "id": "b931e37581e33caecfd1",
-      "source": "wired",
-      "title": "Acer Promo Codes: 40% Off",
-      "url": "https://www.wired.com/story/acer-promo-code/",
-      "summary": "From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.",
-      "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "820571838b378a333783",
-      "source": "wired",
-      "title": "Logitech Promo Codes and Deals: Up to $100 Off",
-      "url": "https://www.wired.com/story/logitech-promo-code/",
-      "summary": "Score up to $100 off refurbished premium products, free shipping on orders of $29+, and more at Logitech.",
-      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "152bfdfdd8bc11aa7f2d",
-      "source": "wired",
-      "title": "PlayStation Discount Code: 15% Off | December 2026",
-      "url": "https://www.wired.com/story/playstation-discount-code/",
-      "summary": "Want to stretch your gaming budget? Learn how to unlock massive savings on PS5 games, DualSense controllers, and PlayStation Plus memberships using gift cards and exclusive promotional codes.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ddc146c3b30fd82f2cc6",
-      "source": "wired",
-      "title": "L.L.Bean Promo Codes and Coupons: 75% Off",
-      "url": "https://www.wired.com/story/ll-bean-promo-code/",
-      "summary": "Find the best L.L.Bean promo codes and coupons for 10% off your first order, major sale discounts, free shipping on $75+, and extra savings for select groups.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "6d49cc6cb1b5d27b4402",
-      "source": "wired",
-      "title": "Western Digital Promo Code: 15% Off",
-      "url": "https://www.wired.com/story/western-digital-promo-code/",
-      "summary": "Get 15% off your first order at Western Digital when you register your email.",
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7bff4d4c8708fc33b389",
-      "source": "wired",
-      "title": "Maytag Promo Codes: 15% Off Appliances",
-      "url": "https://www.wired.com/story/maytag-promo-code/",
-      "summary": "Upgrade your home for less with these verified Maytag discount codes, military savings, and limited-time closeout offers on washers, dryers, and more.",
-      "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d3f5b9f97161415e9a7b",
-      "source": "wired",
-      "title": "Fanatics Promo Code: 10% Off",
-      "url": "https://www.wired.com/story/fanatics-promo-code/",
-      "summary": "Gear up for the season with verified Fanatics coupons, free shipping codes, and student or military discounts on jerseys, hats, and team gear.",
-      "image": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "8605f964b812db0f71eb",
-      "source": "wired",
-      "title": "Womanizer Coupons: Save 15% in December 2026",
-      "url": "https://www.wired.com/story/womanizer-coupon/",
-      "summary": "Save on the Womanizer Duo Premium and more with our latest Womanizer discount codes.",
-      "image": "https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "37472d3f80ddf718811d",
-      "source": "wired",
-      "title": "ExpressVPN Coupons: 80% Off",
-      "url": "https://www.wired.com/story/expressvpn-coupons/",
-      "summary": "Learn how to get the best value from your ExpressVPN subscription plans, whether you need a flexible 1-month plan or want to lock in up to 61% savings on multi-year deals.",
-      "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7b0221a9fadb2cde20c4",
-      "source": "wired",
-      "title": "Ring Promo Code: 50% Off",
-      "url": "https://www.wired.com/story/ring-promo-code/",
-      "summary": "Discover how to save on Ring cameras, doorbells, outdoor cameras, and more.",
-      "image": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9bcba346c8817500ac51",
-      "source": "wired",
-      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-      "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
-      "summary": "The single biggest video game ever took home the industry’s top prize. What a shock.",
-      "image": "https://media.wired.com/photos/6b1af86eff50343663da9a2c/master/pass/GTA-GOTY-Culture-Jason_and_Lucia_01.jpg",
-      "published_at": "2026-12-11T04:42:52Z",
-      "category": "Culture"
-    },
-    {
       "id": "19c40a124401c58378ce",
       "source": "verge",
       "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
@@ -611,26 +821,6 @@
       "image": "",
       "published_at": "2026-12-11T00:30:00Z",
       "category": "Entertainment"
-    },
-    {
-      "id": "0dcf1bca3647dd952c8f",
-      "source": "wired",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
-      "published_at": "2026-12-11T00:00:13Z",
-      "category": "Business"
-    },
-    {
-      "id": "91540e32b6148ed084de",
-      "source": "wired",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg",
-      "published_at": "2026-12-10T23:21:20Z",
-      "category": "Politics"
     },
     {
       "id": "05a0a14b07a52b5b12dc",
@@ -693,16 +883,6 @@
       "category": "Biz & IT"
     },
     {
-      "id": "def9214061cce687dc20",
-      "source": "wired",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
-      "published_at": "2026-12-10T20:31:32Z",
-      "category": "Business"
-    },
-    {
       "id": "9148e4eee9a3de6fdc86",
       "source": "verge",
       "title": "The FCC has failed to whack DJI’s latest mole",
@@ -711,16 +891,6 @@
       "image": "",
       "published_at": "2026-12-10T20:00:01Z",
       "category": "Drones"
-    },
-    {
-      "id": "01ea1ee84a6f2df5dfcf",
-      "source": "wired",
-      "title": "Is Nvidia Too Big to Fail?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-      "image": "https://media.wired.com/photos/6b19f380219cec4e676ef772/master/pass/Uncanny-Valley-Jensen-Huang-Testifies-Business.jpg",
-      "published_at": "2026-12-10T19:58:19Z",
-      "category": "Business"
     },
     {
       "id": "dbdb58828d491be9e50c",
@@ -761,16 +931,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg",
       "published_at": "2026-12-10T18:41:42Z",
       "category": "Culture"
-    },
-    {
-      "id": "b1020bab2338d28159e4",
-      "source": "wired",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg",
-      "published_at": "2026-12-10T18:38:50Z",
-      "category": "Business"
     },
     {
       "id": "9b7dfbc98dfdc904519e",
@@ -863,16 +1023,6 @@
       "category": "Books"
     },
     {
-      "id": "0c2f6ca4ac516aea614e",
-      "source": "verge",
-      "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
-      "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
-      "summary": "The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn’t really tease at what makes it special. Under its main mouse buttons are haptics actuators that…",
-      "image": "",
-      "published_at": "2026-12-10T15:58:54Z",
-      "category": "Deals"
-    },
-    {
       "id": "68b99fc69176651ca566",
       "source": "ars",
       "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
@@ -881,16 +1031,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1-1152x648.webp",
       "published_at": "2026-12-10T15:15:14Z",
       "category": "Science"
-    },
-    {
-      "id": "11f9beb55eab639f37d7",
-      "source": "verge",
-      "title": "The Verge’s 2026 holiday gift guide for travelers",
-      "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
-      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends…",
-      "image": "",
-      "published_at": "2026-12-10T15:00:00Z",
-      "category": "Gadgets"
     },
     {
       "id": "9146a524a3ffc2541a03",
@@ -903,26 +1043,6 @@
       "category": "Space"
     },
     {
-      "id": "716afc0c5f65fd067551",
-      "source": "wired",
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
-      "published_at": "2026-12-10T14:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "11fa8287405a14970bf5",
-      "source": "wired",
-      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
-      "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-      "summary": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
-      "image": "https://media.wired.com/photos/6b1a5bbde9d2425f19bf23bf/master/pass/DSC_0666.jpg",
-      "published_at": "2026-12-10T14:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "af964e40c99bfa7124f3",
       "source": "mit",
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -931,46 +1051,6 @@
       "image": "",
       "published_at": "2026-12-10T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "53f863803c9002608eb9",
-      "source": "wired",
-      "title": "The Best Last-Minute Gifts You Can Get Delivered",
-      "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-      "summary": "When two-day shipping doesn’t cut it, you can order WIRED-approved gifts (not just food!) from Uber Eats.",
-      "image": "https://media.wired.com/photos/6b1a08ea27253c89750fa99e/master/pass/The-Best-Last-Minute-Gifts-You-Can-Get-Delivered-in-Hours,-Not-Days.jpg",
-      "published_at": "2026-12-10T12:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7e01c545c4bd5bdd94cd",
-      "source": "wired",
-      "title": "Meta Muse Charm Review: Spectacularly Pointless",
-      "url": "https://www.wired.com/review/meta-muse-charm/",
-      "summary": "Send this expensive Tamagotchi dupe directly to the garbage bin. With its limited functionality and unreliable answers, the Charm sucks.",
-      "image": "https://media.wired.com/photos/6b1a5e603bdc48e0a2c3e1bc/master/pass/01_Muse-Charm-goes-everywhere-you-go_Carousel-02.jpg",
-      "published_at": "2026-12-10T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "a2a84374d76240e1d5a1",
-      "source": "wired",
-      "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
-      "url": "https://www.wired.com/story/the-best-lightweight-laptops/",
-      "summary": "These five laptops weigh roughly 2 pounds without compromising build quality or performance.",
-      "image": "https://media.wired.com/photos/6b19bc24de92e6632c2da88a/master/pass/The-Best-Lightweight-Laptops-to-Take-a-Load-Off.jpg",
-      "published_at": "2026-12-10T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "a1c8b0a9a887745b11b6",
-      "source": "wired",
-      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
-      "url": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
-      "summary": "Because “as many reps as possible” is their love language.",
-      "image": "https://media.wired.com/photos/6aff478ef2cbbbfa7d0cf0fa/master/pass/The-Best-Gifts-for-Gym-Bros-Who-Never-Skip-Leg-Day.jpg",
-      "published_at": "2026-12-10T11:35:00Z",
-      "category": "Gear"
     },
     {
       "id": "8e0c2cf5af6ca0db19cc",
@@ -993,26 +1073,6 @@
       "category": "Roundtables"
     },
     {
-      "id": "76614199659a1d8651cf",
-      "source": "verge",
-      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement…",
-      "image": "",
-      "published_at": "2026-12-10T00:45:02Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "8b2a83dfcaf47afa3a68",
-      "source": "verge",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users'…",
-      "image": "",
-      "published_at": "2026-12-09T23:19:04Z",
-      "category": "AI"
-    },
-    {
       "id": "83c38187ea89dd1dd1d6",
       "source": "ars",
       "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
@@ -1031,16 +1091,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png",
       "published_at": "2026-12-09T22:18:23Z",
       "category": "Tech"
-    },
-    {
-      "id": "4504e5ae45d577f07597",
-      "source": "verge",
-      "title": "Dune: Part Three ends the trilogy in breathtaking form",
-      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune…",
-      "image": "",
-      "published_at": "2026-12-09T22:00:00Z",
-      "category": "Books"
     },
     {
       "id": "006fe0d349faa9e6d16a",
@@ -1073,16 +1123,6 @@
       "category": "AI"
     },
     {
-      "id": "d3f59b8933d9a842f0e1",
-      "source": "verge",
-      "title": "Just how shady is Trump’s Nvidia stock?",
-      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in…",
-      "image": "",
-      "published_at": "2026-12-09T21:00:00Z",
-      "category": "Analysis"
-    },
-    {
       "id": "266b3f0f53fc8f73b1a1",
       "source": "ars",
       "title": "Google will spin up quantum computer at MIT in 2028",
@@ -1093,16 +1133,6 @@
       "category": "Google"
     },
     {
-      "id": "ec0f2e4caf55f9680cad",
-      "source": "verge",
-      "title": "The Verge’s 2026 gift guide for dads",
-      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find…",
-      "image": "",
-      "published_at": "2026-12-09T20:30:00Z",
-      "category": "Gadgets"
-    },
-    {
       "id": "0ad880ea94701968f846",
       "source": "ars",
       "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
@@ -1111,16 +1141,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg",
       "published_at": "2026-12-09T20:25:04Z",
       "category": "Policy"
-    },
-    {
-      "id": "2828d15fe6839a39937c",
-      "source": "verge",
-      "title": "Here are the shipping deadlines to send your holiday gifts on time",
-      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-      "summary": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or…",
-      "image": "",
-      "published_at": "2026-12-09T20:00:00Z",
-      "category": "Deals"
     },
     {
       "id": "45a13477235a2eec9756",
@@ -1161,26 +1181,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/microfilm-strip-1152x648.jpg",
       "published_at": "2026-12-09T17:57:19Z",
       "category": "Tech"
-    },
-    {
-      "id": "d699b8e25ed6a0e13169",
-      "source": "ars",
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "summary": "Review calls emissions an “indisputable danger to human health.”",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg",
-      "published_at": "2026-12-09T15:13:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "2d4516f7d43e951150c3",
-      "source": "ars",
-      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-      "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837-1152x648.jpg",
-      "published_at": "2026-12-09T14:58:49Z",
-      "category": "Policy"
     },
     {
       "id": "ca84da4ccbe2c2bac3ff",

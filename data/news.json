@@ -1,37 +1,167 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T07:58:19Z",
+  "updated_at": "2026-12-13T23:48:59Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T07:58:19Z",
+      "last_success_at": "2026-12-13T23:48:58Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T07:58:19Z",
+      "last_success_at": "2026-12-13T23:48:59Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T07:58:19Z",
+      "last_success_at": "2026-12-13T23:48:59Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T07:58:19Z",
+      "last_success_at": "2026-12-13T23:48:59Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "a070b4d58ffcb0cc6eb5",
+      "source": "verge",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI…",
+      "image": "",
+      "published_at": "2026-12-13T19:43:13Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "8bb23796c5df6a5366f3",
+      "source": "verge",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
+      "image": "",
+      "published_at": "2026-12-13T15:34:23Z",
+      "category": "Deals"
+    },
+    {
+      "id": "c92b8f13d71ecffcb98b",
+      "source": "verge",
+      "title": "My favorite albums of 2026",
+      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend…",
+      "image": "",
+      "published_at": "2026-12-13T15:30:00Z",
+      "category": "Column"
+    },
+    {
+      "id": "f26d9bd0ff9707f99374",
+      "source": "verge",
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their…",
+      "image": "",
+      "published_at": "2026-12-13T15:28:44Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "d1330bf90f6e0701aa0a",
+      "source": "verge",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete…",
+      "image": "",
+      "published_at": "2026-12-13T15:00:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "429b29a6d49240041511",
+      "source": "verge",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a…",
+      "image": "",
+      "published_at": "2026-12-13T14:00:00Z",
+      "category": "Camera Reviews"
+    },
+    {
+      "id": "86e939be6c9509d51df2",
+      "source": "verge",
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our…",
+      "image": "",
+      "published_at": "2026-12-13T13:00:00Z",
+      "category": "Column"
+    },
+    {
+      "id": "87445666d3f74735906b",
+      "source": "ars",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
+      "published_at": "2026-12-13T12:05:14Z",
+      "category": "Science"
+    },
+    {
+      "id": "a9a8630bb1472dccb348",
+      "source": "wired",
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "image": "https://media.wired.com/photos/6b1c7c578b9c6b8f1b91ea78/master/pass/Review--Rocco-Essential-Fridge.jpg",
+      "published_at": "2026-12-13T12:04:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a584c3178765b8d0c51f",
+      "source": "wired",
+      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+      "image": "https://media.wired.com/photos/6b1ae21bd1aff5e4ba11da98/master/pass/culture_white_people_black_threads.jpg",
+      "published_at": "2026-12-13T12:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "977fb6889d381c8c7650",
+      "source": "wired",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+      "published_at": "2026-12-13T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "03eb096736c92e71a486",
+      "source": "wired",
+      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+      "image": "https://media.wired.com/photos/6b1c514f482bc7fa53c74737/master/pass/Dyson-Gifting-Sale--Save-Hundreds-on-Our-Favorite-Vacuums-and-Hair-Tools.jpg",
+      "published_at": "2026-12-13T10:45:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "c423571893d3cdf1cca4",
+      "source": "wired",
+      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+      "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+      "image": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/master/pass/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+      "published_at": "2026-12-13T10:00:00Z",
+      "category": "Science"
+    },
     {
       "id": "afd6cedf324b07dd5ebd",
       "source": "verge",
@@ -743,56 +873,6 @@
       "category": "Gear"
     },
     {
-      "id": "dbcf6f5a5d7582252015",
-      "source": "wired",
-      "title": "Lego Promo Code | 20% Off December 2026",
-      "url": "https://www.wired.com/story/lego-promo-code/",
-      "summary": "Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.",
-      "image": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "6bb46fc3c7ef169a6716",
-      "source": "wired",
-      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
-      "url": "https://www.wired.com/story/hydrow-discount-code/",
-      "summary": "Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "2f961f30dbd0c57cda53",
-      "source": "wired",
-      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
-      "url": "https://www.wired.com/story/hellofresh-coupon/",
-      "summary": "Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.",
-      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "78a6f7e4fd859e145c2a",
-      "source": "wired",
-      "title": "Birdfy Discount Codes: 15% Off Sitewide",
-      "url": "https://www.wired.com/story/birdfy-discount-code/",
-      "summary": "Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.",
-      "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d267f4627cacea911e83",
-      "source": "wired",
-      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
-      "url": "https://www.wired.com/story/airdoctor-coupon-code/",
-      "summary": "Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.",
-      "image": "https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "19c40a124401c58378ce",
       "source": "verge",
       "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
@@ -913,16 +993,6 @@
       "category": "AI"
     },
     {
-      "id": "dd83cbe16bb26dc4c11e",
-      "source": "verge",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher…",
-      "image": "",
-      "published_at": "2026-12-10T19:29:32Z",
-      "category": "AI"
-    },
-    {
       "id": "d1a52e003177074b900d",
       "source": "ars",
       "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
@@ -943,46 +1013,6 @@
       "category": "Culture"
     },
     {
-      "id": "9b7dfbc98dfdc904519e",
-      "source": "verge",
-      "title": "The Verge’s 2026 holiday gift guide for moms",
-      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-      "summary": "Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your…",
-      "image": "",
-      "published_at": "2026-12-10T18:00:00Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "227b437441b0cd218f62",
-      "source": "verge",
-      "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-      "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-      "summary": "Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now…",
-      "image": "",
-      "published_at": "2026-12-10T17:55:08Z",
-      "category": "Deals"
-    },
-    {
-      "id": "122cdcf409994b7758fe",
-      "source": "verge",
-      "title": "Cryptography for normies",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government…",
-      "image": "",
-      "published_at": "2026-12-10T17:37:01Z",
-      "category": "AI"
-    },
-    {
-      "id": "34e4d80b2128020d6b0d",
-      "source": "verge",
-      "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-      "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-      "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off)…",
-      "image": "",
-      "published_at": "2026-12-10T17:30:00Z",
-      "category": "Deals"
-    },
-    {
       "id": "fbb54f7ddf8afa2afa67",
       "source": "ars",
       "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
@@ -991,26 +1021,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
       "published_at": "2026-12-10T17:25:57Z",
       "category": "AI"
-    },
-    {
-      "id": "ca18e8a72faec8f687e1",
-      "source": "verge",
-      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During…",
-      "image": "",
-      "published_at": "2026-12-10T17:01:08Z",
-      "category": "News"
-    },
-    {
-      "id": "bd9c26c52c32696981d6",
-      "source": "verge",
-      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode…",
-      "image": "",
-      "published_at": "2026-12-10T16:50:15Z",
-      "category": "Apple"
     },
     {
       "id": "db956ba25cc17912dd34",
@@ -1171,16 +1181,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
       "published_at": "2026-12-09T19:11:57Z",
       "category": "Science"
-    },
-    {
-      "id": "c5a8b3d9d5d24e6b237e",
-      "source": "ars",
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/microfilm-strip-1152x648.jpg",
-      "published_at": "2026-12-09T17:57:19Z",
-      "category": "Tech"
     },
     {
       "id": "ca84da4ccbe2c2bac3ff",

@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T18:57:40Z",
+  "updated_at": "2026-12-13T07:58:19Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T18:57:40Z",
+      "last_success_at": "2026-12-13T07:58:19Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T18:57:40Z",
+      "last_success_at": "2026-12-13T07:58:19Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T18:57:40Z",
+      "last_success_at": "2026-12-13T07:58:19Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-12T18:57:40Z",
+      "last_success_at": "2026-12-13T07:58:19Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "afd6cedf324b07dd5ebd",
+      "source": "verge",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…",
+      "image": "",
+      "published_at": "2026-12-12T19:13:02Z",
+      "category": "AI"
+    },
     {
       "id": "8a7580cac62a10b8462c",
       "source": "verge",
@@ -1011,16 +1021,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-6-of-30-1152x648.jpg",
       "published_at": "2026-12-10T16:19:39Z",
       "category": "Cars"
-    },
-    {
-      "id": "d18f2641d160e3ab0c1b",
-      "source": "verge",
-      "title": "YouTube’s new hub is all about books",
-      "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs…",
-      "image": "",
-      "published_at": "2026-12-10T16:00:00Z",
-      "category": "Books"
     },
     {
       "id": "68b99fc69176651ca566",

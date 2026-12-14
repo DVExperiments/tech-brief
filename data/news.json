@@ -1,37 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T23:48:59Z",
+  "updated_at": "2026-12-14T14:08:00Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T23:48:58Z",
+      "last_success_at": "2026-12-14T14:07:59Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T23:48:59Z",
+      "last_success_at": "2026-12-14T14:08:00Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 36,
-      "last_success_at": "2026-12-13T23:48:59Z",
+      "count": 35,
+      "last_success_at": "2026-12-14T14:08:00Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-13T23:48:59Z",
+      "last_success_at": "2026-12-14T14:08:00Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "3b54983752a59888693d",
+      "source": "mit",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug…",
+      "image": "",
+      "published_at": "2026-12-14T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "def25b9eca80734d0a64",
+      "source": "ars",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
+      "published_at": "2026-12-14T12:00:59Z",
+      "category": "AI"
+    },
+    {
+      "id": "0a9f97bd5beb3757eca5",
+      "source": "verge",
+      "title": "The best games of 2026",
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly…",
+      "image": "",
+      "published_at": "2026-12-14T12:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "7c348647b63f0f45d9f3",
+      "source": "wired",
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/pass/111226-magatard-forbidden-studios-memes.jpg",
+      "published_at": "2026-12-14T12:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "6c49057d771e9f48279d",
+      "source": "wired",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg",
+      "published_at": "2026-12-14T11:30:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "463c2c42084d7a3d905c",
+      "source": "wired",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/master/pass/JensenFeature-1214-v7.jpg",
+      "published_at": "2026-12-14T11:00:00Z",
+      "category": "The Big Story"
+    },
+    {
+      "id": "2188668365aa50307a13",
+      "source": "wired",
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+      "image": "https://media.wired.com/photos/6b1c6f4ddf5f05bb23b1ece9/master/pass/Oakywood%E2%80%99s-Gorgeous-Office-Accessories-Are-on-Sale.jpg",
+      "published_at": "2026-12-14T10:45:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0a4529de7c489ab9a9b8",
+      "source": "verge",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for…",
+      "image": "",
+      "published_at": "2026-12-14T10:36:50Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "0ced7e9df6fa4abb007a",
+      "source": "wired",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+      "image": "https://media.wired.com/photos/6b1c6f0e053783f18a68be8c/master/pass/Security_Scoop-Police-TechGiantAxonIsTestingSurveillance.gif",
+      "published_at": "2026-12-14T10:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "df563c82dfd76c7c273c",
+      "source": "mit",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster…",
+      "image": "",
+      "published_at": "2026-12-14T10:00:00Z",
+      "category": "Artificial intelligence"
+    },
     {
       "id": "a070b4d58ffcb0cc6eb5",
       "source": "verge",
@@ -783,16 +883,6 @@
       "category": "The Download"
     },
     {
-      "id": "078a01ccd55a378260ab",
-      "source": "wired",
-      "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
-      "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
-      "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-      "image": "https://media.wired.com/photos/6b19cfe4b6f3bcdfc9362de7/master/pass/THC-Gummy-Ban-Culture-1508332910.jpg",
-      "published_at": "2026-12-11T12:00:00Z",
-      "category": "Culture"
-    },
-    {
       "id": "c7a389b8bbe6a860d784",
       "source": "ars",
       "title": "The passport data of world leaders was exposed by flaws in border systems",
@@ -801,26 +891,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
       "published_at": "2026-12-11T11:00:59Z",
       "category": "Security"
-    },
-    {
-      "id": "3dc3a34e3950a1f2e865",
-      "source": "wired",
-      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
-      "url": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
-      "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
-      "image": "https://media.wired.com/photos/6b12f3ec1b7b568cd5ab6123/master/pass/120426-BYD%20Defender%20Copy.jpg",
-      "published_at": "2026-12-11T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "3ed88de04205933862c9",
-      "source": "wired",
-      "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
-      "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
-      "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
-      "image": "https://media.wired.com/photos/6b1b3ee7d182bc16143e2576/master/pass/Billy-McFarland-Interview-Culture-1065155540.jpg",
-      "published_at": "2026-12-11T10:00:00Z",
-      "category": "Culture"
     },
     {
       "id": "f987f12d810f2ccb41e4",
@@ -851,26 +921,6 @@
       "image": "",
       "published_at": "2026-12-11T09:07:13Z",
       "category": "AI"
-    },
-    {
-      "id": "c542879b2326928390a3",
-      "source": "wired",
-      "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
-      "url": "https://www.wired.com/story/priceline-promo-code/",
-      "summary": "Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.",
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ee62ca3cc42d97979aa6",
-      "source": "wired",
-      "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
-      "url": "https://www.wired.com/story/hotels-com-coupon/",
-      "summary": "Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!",
-      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
-      "published_at": "2026-12-11T06:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "19c40a124401c58378ce",
@@ -953,16 +1003,6 @@
       "category": "Deals"
     },
     {
-      "id": "83a371cb958f1b92ec76",
-      "source": "verge",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee…",
-      "image": "",
-      "published_at": "2026-12-10T21:28:16Z",
-      "category": "AI"
-    },
-    {
       "id": "5f3fa28c1485987a311d",
       "source": "ars",
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -971,16 +1011,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
       "published_at": "2026-12-10T21:02:53Z",
       "category": "Biz & IT"
-    },
-    {
-      "id": "9148e4eee9a3de6fdc86",
-      "source": "verge",
-      "title": "The FCC has failed to whack DJI’s latest mole",
-      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-      "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P…",
-      "image": "",
-      "published_at": "2026-12-10T20:00:01Z",
-      "category": "Drones"
     },
     {
       "id": "dbdb58828d491be9e50c",
@@ -1171,16 +1201,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
       "published_at": "2026-12-09T19:24:38Z",
       "category": "Biz & IT"
-    },
-    {
-      "id": "7196d5982d7a81b48bee",
-      "source": "ars",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
-      "published_at": "2026-12-09T19:11:57Z",
-      "category": "Science"
     },
     {
       "id": "ca84da4ccbe2c2bac3ff",
@@ -1440,36 +1460,6 @@
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is…",
       "image": "",
       "published_at": "2026-11-30T16:40:30Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "de585c9dce9bcb747b0e",
-      "source": "mit",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new…",
-      "image": "",
-      "published_at": "2026-11-30T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "c6d56a178656c82c8db1",
-      "source": "mit",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a…",
-      "image": "",
-      "published_at": "2026-11-30T13:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "2da34fad3cc70926d0ed",
-      "source": "mit",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The…",
-      "image": "",
-      "published_at": "2026-11-30T10:00:00Z",
       "category": "Artificial intelligence"
     }
   ]

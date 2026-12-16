@@ -1,37 +1,177 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:01:25Z",
+  "updated_at": "2026-12-16T23:03:55Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-16T16:01:24Z",
+      "last_success_at": "2026-12-16T23:03:54Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-16T16:01:24Z",
+      "last_success_at": "2026-12-16T23:03:54Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 34,
-      "last_success_at": "2026-12-16T16:01:25Z",
+      "count": 33,
+      "last_success_at": "2026-12-16T23:03:55Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-16T16:01:25Z",
+      "last_success_at": "2026-12-16T23:03:55Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "414a7b5c4a3498cc24b3",
+      "source": "wired",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+      "published_at": "2026-12-16T20:45:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "8592605f9bcf5aeae824",
+      "source": "verge",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus…",
+      "image": "",
+      "published_at": "2026-12-16T20:30:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "f95d192d23cda07fb8c7",
+      "source": "verge",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to…",
+      "image": "",
+      "published_at": "2026-12-16T20:21:56Z",
+      "category": "Apple"
+    },
+    {
+      "id": "4f798d2bd7e8834350c8",
+      "source": "verge",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…",
+      "image": "",
+      "published_at": "2026-12-16T20:06:29Z",
+      "category": "Amazon"
+    },
+    {
+      "id": "b8149cff4a26fe69ec12",
+      "source": "ars",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+      "published_at": "2026-12-16T19:46:55Z",
+      "category": "Tech"
+    },
+    {
+      "id": "4b40253aacc510a7fec3",
+      "source": "verge",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same…",
+      "image": "",
+      "published_at": "2026-12-16T19:45:40Z",
+      "category": "Comics"
+    },
+    {
+      "id": "46e312f67bfb0c16c934",
+      "source": "ars",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+      "published_at": "2026-12-16T18:47:34Z",
+      "category": "AI"
+    },
+    {
+      "id": "410fcfcbcf29a7a4dc63",
+      "source": "verge",
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console…",
+      "image": "",
+      "published_at": "2026-12-16T18:31:40Z",
+      "category": "Buying Guides"
+    },
+    {
+      "id": "a8e4df9bbea0caff5460",
+      "source": "verge",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like…",
+      "image": "",
+      "published_at": "2026-12-16T18:30:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "77c51e1671209a0ce445",
+      "source": "verge",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education…",
+      "image": "",
+      "published_at": "2026-12-16T18:20:59Z",
+      "category": "AI"
+    },
+    {
+      "id": "57fc60ee619aba13ebb3",
+      "source": "verge",
+      "title": "Even Apple can’t make ‘health age’ a good idea",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last…",
+      "image": "",
+      "published_at": "2026-12-16T18:00:00Z",
+      "category": "Column"
+    },
+    {
+      "id": "ea48dd796b23f8561bcb",
+      "source": "ars",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "published_at": "2026-12-16T17:49:10Z",
+      "category": "AI"
+    },
+    {
+      "id": "2a00a762b1926fd46487",
+      "source": "verge",
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are…",
+      "image": "",
+      "published_at": "2026-12-16T17:26:06Z",
+      "category": "Deals"
+    },
+    {
+      "id": "460115369ba54de6428f",
+      "source": "verge",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
+      "image": "",
+      "published_at": "2026-12-16T16:33:19Z",
+      "category": "AI"
+    },
     {
       "id": "e0e6f8113a4837ad2d50",
       "source": "verge",
@@ -227,7 +367,7 @@
       "source": "wired",
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
       "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
       "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
       "published_at": "2026-12-16T11:45:00Z",
       "category": "Business"
@@ -295,9 +435,9 @@
     {
       "id": "0219cea66e297e2969da",
       "source": "wired",
-      "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
       "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
-      "summary": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
+      "summary": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
       "image": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg",
       "published_at": "2026-12-16T10:30:00Z",
       "category": "Politics / Politics News"
@@ -773,16 +913,6 @@
       "category": "Science / Physics and Math"
     },
     {
-      "id": "f3d61d8c755924be5307",
-      "source": "wired",
-      "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-      "url": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-      "summary": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-      "image": "https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg",
-      "published_at": "2026-12-15T10:45:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "f732940b1eabdc1a50b8",
       "source": "mit",
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -923,26 +1053,6 @@
       "category": "AI"
     },
     {
-      "id": "052411e844d253d89cf8",
-      "source": "verge",
-      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon…",
-      "image": "",
-      "published_at": "2026-12-14T18:17:55Z",
-      "category": "Deals"
-    },
-    {
-      "id": "8e2ef9a8ce973cf166cb",
-      "source": "verge",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "summary": ", two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them…",
-      "image": "",
-      "published_at": "2026-12-14T18:16:12Z",
-      "category": "AI"
-    },
-    {
       "id": "472cf79259e9cc7f5a70",
       "source": "mit",
       "title": "We might be easier to clone than we think",
@@ -961,16 +1071,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
       "published_at": "2026-12-14T17:55:56Z",
       "category": "Gaming"
-    },
-    {
-      "id": "2a5b51cd850fbf3c8fd2",
-      "source": "verge",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new…",
-      "image": "",
-      "published_at": "2026-12-14T17:37:01Z",
-      "category": "AI"
     },
     {
       "id": "97f9a43d5ae02560a53b",
@@ -1000,16 +1100,6 @@
       "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
       "published_at": "2026-12-14T17:00:04Z",
-      "category": "AI"
-    },
-    {
-      "id": "2167b099dfb42528ed41",
-      "source": "verge",
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
-      "image": "",
-      "published_at": "2026-12-14T17:00:00Z",
       "category": "AI"
     },
     {
@@ -1053,26 +1143,6 @@
       "category": "AI"
     },
     {
-      "id": "0a9f97bd5beb3757eca5",
-      "source": "verge",
-      "title": "The best games of 2026",
-      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly…",
-      "image": "",
-      "published_at": "2026-12-14T12:00:00Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "0a4529de7c489ab9a9b8",
-      "source": "verge",
-      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for…",
-      "image": "",
-      "published_at": "2026-12-14T10:36:50Z",
-      "category": "Entertainment"
-    },
-    {
       "id": "df563c82dfd76c7c273c",
       "source": "mit",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -1081,46 +1151,6 @@
       "image": "",
       "published_at": "2026-12-14T10:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "a070b4d58ffcb0cc6eb5",
-      "source": "verge",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI…",
-      "image": "",
-      "published_at": "2026-12-13T19:43:13Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "8bb23796c5df6a5366f3",
-      "source": "verge",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
-      "image": "",
-      "published_at": "2026-12-13T15:34:23Z",
-      "category": "Deals"
-    },
-    {
-      "id": "c92b8f13d71ecffcb98b",
-      "source": "verge",
-      "title": "My favorite albums of 2026",
-      "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend…",
-      "image": "",
-      "published_at": "2026-12-13T15:30:00Z",
-      "category": "Column"
-    },
-    {
-      "id": "f26d9bd0ff9707f99374",
-      "source": "verge",
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their…",
-      "image": "",
-      "published_at": "2026-12-13T15:28:44Z",
-      "category": "Gaming"
     },
     {
       "id": "87445666d3f74735906b",
@@ -1181,36 +1211,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
       "published_at": "2026-12-11T21:21:37Z",
       "category": "Biz & IT"
-    },
-    {
-      "id": "9f8a79d2b6b7ba6fc4d4",
-      "source": "ars",
-      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-      "summary": "Voyager 1 is now more than one light-day from Earth.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
-      "published_at": "2026-12-11T20:07:30Z",
-      "category": "Space"
-    },
-    {
-      "id": "c46145604a572f4726b3",
-      "source": "ars",
-      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg",
-      "published_at": "2026-12-11T19:49:32Z",
-      "category": "Health"
-    },
-    {
-      "id": "4097d0b7195a51a0ed12",
-      "source": "ars",
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Prime-Air-MK30-drone-dropping-package-1152x648.jpg",
-      "published_at": "2026-12-11T19:25:36Z",
-      "category": "Features"
     },
     {
       "id": "96a56e7992d25b52ac8d",
@@ -1441,16 +1441,6 @@
       "image": "",
       "published_at": "2026-12-03T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "01b7dcb8195e6ce05680",
-      "source": "mit",
-      "title": "How renewables can work together for cheaper power",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun…",
-      "image": "",
-      "published_at": "2026-12-02T17:01:00Z",
-      "category": "Climate change and energy"
     }
   ]
 }

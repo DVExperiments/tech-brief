@@ -1,37 +1,277 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T10:01:00Z",
+  "updated_at": "2026-12-17T16:36:12Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T10:00:59Z",
+      "last_success_at": "2026-12-17T16:36:12Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T10:00:59Z",
+      "last_success_at": "2026-12-17T16:36:12Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-17T10:01:00Z",
+      "last_success_at": "2026-12-17T16:36:12Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T10:01:00Z",
+      "last_success_at": "2026-12-17T16:36:12Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "0394f8745f6f77870ba6",
+      "source": "verge",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness…",
+      "image": "",
+      "published_at": "2026-12-17T16:32:31Z",
+      "category": "Deals"
+    },
+    {
+      "id": "7d40999692f0f5fa4474",
+      "source": "verge",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option…",
+      "image": "",
+      "published_at": "2026-12-17T15:50:56Z",
+      "category": "Apple"
+    },
+    {
+      "id": "330dd4b77840e77bb1a0",
+      "source": "verge",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone…",
+      "image": "",
+      "published_at": "2026-12-17T15:41:55Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "35d63c0fea5de0e3b89f",
+      "source": "verge",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now…",
+      "image": "",
+      "published_at": "2026-12-17T15:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "d848ace40a21af1fcb05",
+      "source": "verge",
+      "title": "GTA VI had the biggest game launch in US history",
+      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had…",
+      "image": "",
+      "published_at": "2026-12-17T14:54:28Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "fa58a875b800dfef262b",
+      "source": "ars",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
+      "published_at": "2026-12-17T14:10:45Z",
+      "category": "Tech"
+    },
+    {
+      "id": "701ff86e6c68b9b968af",
+      "source": "verge",
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different…",
+      "image": "",
+      "published_at": "2026-12-17T14:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "5670533f0edcc36c288d",
+      "source": "verge",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As…",
+      "image": "",
+      "published_at": "2026-12-17T13:30:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "cf315dec85669e242fbb",
+      "source": "wired",
+      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+      "image": "https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg",
+      "published_at": "2026-12-17T13:10:27Z",
+      "category": "Business"
+    },
+    {
+      "id": "13ae458a9a17c3efafe4",
+      "source": "mit",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for…",
+      "image": "",
+      "published_at": "2026-12-17T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "8ef53ad868a4cc599835",
+      "source": "verge",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it…",
+      "image": "",
+      "published_at": "2026-12-17T13:07:21Z",
+      "category": "Creators"
+    },
+    {
+      "id": "5962ce2ec3aa0998d095",
+      "source": "ars",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
+      "published_at": "2026-12-17T13:00:01Z",
+      "category": "Science"
+    },
+    {
+      "id": "6b76aa4379e3d06d72fb",
+      "source": "verge",
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders…",
+      "image": "",
+      "published_at": "2026-12-17T13:00:00Z",
+      "category": "Report"
+    },
+    {
+      "id": "6c549d61d57e8c935cb5",
+      "source": "ars",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
+      "published_at": "2026-12-17T12:15:24Z",
+      "category": "Space"
+    },
+    {
+      "id": "edf110d18d0bea65c5ef",
+      "source": "ars",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+      "published_at": "2026-12-17T12:00:05Z",
+      "category": "AI"
+    },
+    {
+      "id": "b23d5594b6dc753dd0e9",
+      "source": "verge",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a…",
+      "image": "",
+      "published_at": "2026-12-17T12:00:00Z",
+      "category": "Electric Cars"
+    },
+    {
+      "id": "95af18ab1d0b9918469e",
+      "source": "wired",
+      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
+      "image": "https://media.wired.com/photos/6b22f484fd22d297b5a17116/master/pass/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg",
+      "published_at": "2026-12-17T12:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "093806f1841a6e2f4fda",
+      "source": "wired",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
+      "published_at": "2026-12-17T11:45:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "a31c440357f3390c9483",
+      "source": "wired",
+      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+      "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
+      "image": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg",
+      "published_at": "2026-12-17T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "ee1b6a462cb8942deb62",
+      "source": "wired",
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
+      "image": "https://media.wired.com/photos/6b22da2fe1d46fefaa27054a/master/pass/Dell-XPS-13-vs.-MacBook-Air--More-Similar-Than-You-Might-Think.jpg",
+      "published_at": "2026-12-17T11:15:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "69fa675011308984dab8",
+      "source": "wired",
+      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
+      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
+      "image": "https://media.wired.com/photos/6b184c57aa20b95254e31068/master/pass/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg",
+      "published_at": "2026-12-17T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "fd21c35eab4c9440aabf",
+      "source": "mit",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s…",
+      "image": "",
+      "published_at": "2026-12-17T11:00:00Z",
+      "category": "Climate change and energy"
+    },
+    {
+      "id": "e183e872b70441c68bad",
+      "source": "wired",
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
+      "published_at": "2026-12-17T10:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "151604ec4bfe3d330cbe",
+      "source": "mit",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom…",
+      "image": "",
+      "published_at": "2026-12-17T09:40:09Z",
+      "category": "Artificial intelligence"
+    },
     {
       "id": "6d9851e55144c10884cd",
       "source": "wired",
@@ -683,16 +923,6 @@
       "category": "Deals"
     },
     {
-      "id": "046c75e4ef79626d7226",
-      "source": "wired",
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "image": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg",
-      "published_at": "2026-12-15T20:01:22Z",
-      "category": "Security"
-    },
-    {
       "id": "6f48e6f3a14500684194",
       "source": "ars",
       "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
@@ -723,46 +953,6 @@
       "category": "News"
     },
     {
-      "id": "448be9136425b63ecdaf",
-      "source": "verge",
-      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-      "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The…",
-      "image": "",
-      "published_at": "2026-12-15T19:04:36Z",
-      "category": "Deals"
-    },
-    {
-      "id": "c0a85bf51bde9f3c7656",
-      "source": "wired",
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "image": "https://media.wired.com/photos/6b217c170c302c1372c0878b/master/pass/GettyImages-2275272770.jpg",
-      "published_at": "2026-12-15T19:03:50Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d255b0ca5c3de6b29568",
-      "source": "verge",
-      "title": "Of course the Avengers sat down with Kai Cenat",
-      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per…",
-      "image": "",
-      "published_at": "2026-12-15T19:00:00Z",
-      "category": "Creators"
-    },
-    {
-      "id": "afad36258230a49b3550",
-      "source": "verge",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from…",
-      "image": "",
-      "published_at": "2026-12-15T19:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "11925e8986996fcd3236",
       "source": "ars",
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
@@ -770,16 +960,6 @@
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
       "published_at": "2026-12-15T18:49:20Z",
-      "category": "AI"
-    },
-    {
-      "id": "e243fe56222aab84de1a",
-      "source": "verge",
-      "title": "Muse AI now has a Windows app",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the…",
-      "image": "",
-      "published_at": "2026-12-15T18:46:25Z",
       "category": "AI"
     },
     {
@@ -803,16 +983,6 @@
       "category": "Policy"
     },
     {
-      "id": "5a434fd93a4c5eb10ce2",
-      "source": "wired",
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-      "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
-      "published_at": "2026-12-15T17:24:20Z",
-      "category": "Security"
-    },
-    {
       "id": "2e1bb5b4fcf3229dc094",
       "source": "ars",
       "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
@@ -820,26 +990,6 @@
       "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
       "published_at": "2026-12-15T17:03:32Z",
-      "category": "Science"
-    },
-    {
-      "id": "be6c45757216e3888145",
-      "source": "wired",
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
-      "published_at": "2026-12-15T16:42:22Z",
-      "category": "The Big Story"
-    },
-    {
-      "id": "ccfac801b003c765d3dc",
-      "source": "wired",
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "image": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif",
-      "published_at": "2026-12-15T16:00:00Z",
       "category": "Science"
     },
     {
@@ -893,26 +1043,6 @@
       "category": "The Download"
     },
     {
-      "id": "0d8898804ccfd0706d19",
-      "source": "wired",
-      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "url": "https://www.wired.com/story/gifts-for-friends/",
-      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "image": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg",
-      "published_at": "2026-12-15T12:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "3b9b3a613955b42a659c",
-      "source": "wired",
-      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "url": "https://www.wired.com/story/best-wireless-earbuds/",
-      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "image": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
-      "published_at": "2026-12-15T12:02:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "f732940b1eabdc1a50b8",
       "source": "mit",
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -921,26 +1051,6 @@
       "image": "",
       "published_at": "2026-12-15T08:24:23Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "ebaeca11ff917769d099",
-      "source": "verge",
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed…",
-      "image": "",
-      "published_at": "2026-12-14T23:29:12Z",
-      "category": "News"
-    },
-    {
-      "id": "cc7cf4f811199a391028",
-      "source": "verge",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took…",
-      "image": "",
-      "published_at": "2026-12-14T22:00:00Z",
-      "category": "Autonomous Cars"
     },
     {
       "id": "3a61e4ee11f52ab85be3",
@@ -983,16 +1093,6 @@
       "category": "Culture"
     },
     {
-      "id": "4271b81658a194ceebca",
-      "source": "verge",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health…",
-      "image": "",
-      "published_at": "2026-12-14T20:48:44Z",
-      "category": "Analysis"
-    },
-    {
       "id": "0ca70df43cadda5fd81a",
       "source": "ars",
       "title": "The looming shortage of astronaut transportation is no longer theoretical",
@@ -1021,36 +1121,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg",
       "published_at": "2026-12-14T19:42:07Z",
       "category": "Cars"
-    },
-    {
-      "id": "8640e2cc4699369a67a7",
-      "source": "verge",
-      "title": "One label is about to change how you shop online",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them…",
-      "image": "",
-      "published_at": "2026-12-14T19:41:50Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "6755b1df05463d8a16ef",
-      "source": "verge",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface…",
-      "image": "",
-      "published_at": "2026-12-14T19:00:00Z",
-      "category": "AI"
-    },
-    {
-      "id": "3edc9cb18175617b98fb",
-      "source": "verge",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple…",
-      "image": "",
-      "published_at": "2026-12-14T18:32:19Z",
-      "category": "AI"
     },
     {
       "id": "472cf79259e9cc7f5a70",
@@ -1171,46 +1241,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
       "published_at": "2026-12-12T12:11:14Z",
       "category": "Space"
-    },
-    {
-      "id": "f44354a9734c633989a1",
-      "source": "ars",
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "summary": "95,000 pages: A transcription odyssey.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
-      "published_at": "2026-12-12T11:00:57Z",
-      "category": "Culture"
-    },
-    {
-      "id": "04e599182724081c815e",
-      "source": "ars",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
-      "published_at": "2026-12-11T22:44:19Z",
-      "category": "Health"
-    },
-    {
-      "id": "695dbd821725b6da1fa0",
-      "source": "ars",
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
-      "published_at": "2026-12-11T22:24:07Z",
-      "category": "Tech"
-    },
-    {
-      "id": "2846952eb4b7ce89485f",
-      "source": "ars",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
-      "published_at": "2026-12-11T21:21:37Z",
-      "category": "Biz & IT"
     },
     {
       "id": "96a56e7992d25b52ac8d",
@@ -1411,36 +1441,6 @@
       "image": "",
       "published_at": "2026-12-04T10:00:00Z",
       "category": "Space"
-    },
-    {
-      "id": "7c965f2fc91b8e073c12",
-      "source": "mit",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A…",
-      "image": "",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "2a5c39f92c18e0c1aecf",
-      "source": "mit",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service…",
-      "image": "",
-      "published_at": "2026-12-03T14:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "c9aea5c08609a0515dc5",
-      "source": "mit",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A…",
-      "image": "",
-      "published_at": "2026-12-03T13:10:00Z",
-      "category": "The Download"
     }
   ]
 }

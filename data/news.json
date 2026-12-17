@@ -1,37 +1,207 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:36:12Z",
+  "updated_at": "2026-12-17T20:48:27Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T16:36:12Z",
+      "last_success_at": "2026-12-17T20:48:26Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T16:36:12Z",
+      "last_success_at": "2026-12-17T20:48:26Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-17T16:36:12Z",
+      "count": 34,
+      "last_success_at": "2026-12-17T20:48:27Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T16:36:12Z",
+      "last_success_at": "2026-12-17T20:48:27Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "83f32b8ab0e001cce9ef",
+      "source": "verge",
+      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent…",
+      "image": "",
+      "published_at": "2026-12-17T20:15:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "f867806e9d4f79cd429a",
+      "source": "ars",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+      "published_at": "2026-12-17T19:51:27Z",
+      "category": "Tech"
+    },
+    {
+      "id": "9c8e586e148507342254",
+      "source": "wired",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
+      "published_at": "2026-12-17T19:36:49Z",
+      "category": "Politics / Politics News"
+    },
+    {
+      "id": "bc16e23335c3bacd26a5",
+      "source": "ars",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+      "published_at": "2026-12-17T19:18:22Z",
+      "category": "AI"
+    },
+    {
+      "id": "ae5b99f351842032ce94",
+      "source": "verge",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the…",
+      "image": "",
+      "published_at": "2026-12-17T19:15:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "9fef07f3ea597a2b363c",
+      "source": "wired",
+      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+      "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
+      "published_at": "2026-12-17T19:02:36Z",
+      "category": "Gear"
+    },
+    {
+      "id": "35300c92f9176c50900c",
+      "source": "verge",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover…",
+      "image": "",
+      "published_at": "2026-12-17T18:53:08Z",
+      "category": "AI"
+    },
+    {
+      "id": "485d317986385af4910e",
+      "source": "ars",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+      "published_at": "2026-12-17T18:46:25Z",
+      "category": "Policy"
+    },
+    {
+      "id": "53a70de16caaec475a9a",
+      "source": "wired",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
+      "published_at": "2026-12-17T18:42:51Z",
+      "category": "Business"
+    },
+    {
+      "id": "814e034fd72c01f1d20b",
+      "source": "mit",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an…",
+      "image": "",
+      "published_at": "2026-12-17T18:30:17Z",
+      "category": "Biotechnology and health"
+    },
+    {
+      "id": "087d282bb20c3b1b821a",
+      "source": "wired",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg",
+      "published_at": "2026-12-17T18:16:09Z",
+      "category": "Business"
+    },
+    {
+      "id": "d1eac6bb9da448649598",
+      "source": "verge",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app…",
+      "image": "",
+      "published_at": "2026-12-17T18:12:25Z",
+      "category": "AI"
+    },
+    {
+      "id": "8bb23796c5df6a5366f3",
+      "source": "verge",
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
+      "image": "",
+      "published_at": "2026-12-17T18:12:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "3d2535a4ea253866bccd",
+      "source": "ars",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
+      "published_at": "2026-12-17T17:57:09Z",
+      "category": "Reviews"
+    },
+    {
+      "id": "2d90200b76fad35b42a8",
+      "source": "ars",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
+      "published_at": "2026-12-17T17:03:13Z",
+      "category": "Cars"
+    },
+    {
+      "id": "62d5682485e8d8868e70",
+      "source": "wired",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+      "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
+      "published_at": "2026-12-17T17:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "3cc6470841522170a563",
+      "source": "ars",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
+      "published_at": "2026-12-17T16:51:38Z",
+      "category": "Policy"
+    },
     {
       "id": "0394f8745f6f77870ba6",
       "source": "verge",
@@ -205,9 +375,9 @@
     {
       "id": "093806f1841a6e2f4fda",
       "source": "wired",
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
       "published_at": "2026-12-17T11:45:00Z",
       "category": "Culture"
@@ -823,56 +993,6 @@
       "category": "Gear"
     },
     {
-      "id": "f567793312fcf248c3b0",
-      "source": "wired",
-      "title": "Dell Coupon Codes: 20% Off for December 2026",
-      "url": "https://www.wired.com/story/dell-coupon-code/",
-      "summary": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
-      "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "0e26c4a3b1452acc7f97",
-      "source": "wired",
-      "title": "Alo Discount Code: 20% Off December 2026",
-      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
-      "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
-      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "c749844ced8a49ec7069",
-      "source": "wired",
-      "title": "Groupon Promo Codes: 60% Off in December 2026",
-      "url": "https://www.wired.com/story/groupon-promo-code/",
-      "summary": "Unlock up to 60% off, 40% off packages, and 20% off with top Groupon coupon codes. Explore coupons to save extra on travel getaways, holiday gifts, spa days, and event tickets.",
-      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d9003daea344d6b1605e",
-      "source": "wired",
-      "title": "eBay Coupons: 20% Off in December 2026",
-      "url": "https://www.wired.com/story/ebay-coupon-code/",
-      "summary": "Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.",
-      "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "f73f2ebb0d0db44aaa2a",
-      "source": "wired",
-      "title": "Dyson Promo Codes: 25% Off in December 2026",
-      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
-      "summary": "Get 25% off with a Dyson coupon code, plus save up to $600 with discounts on vacuums, $150 off Airwraps, and more.",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "82370890c2572253dce5",
       "source": "verge",
       "title": "Sky blue is the future of LG’s RGB LED TVs",
@@ -893,36 +1013,6 @@
       "category": "Health"
     },
     {
-      "id": "f1f0bfa061c0cb9b6589",
-      "source": "verge",
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can…",
-      "image": "",
-      "published_at": "2026-12-15T21:45:14Z",
-      "category": "AI"
-    },
-    {
-      "id": "698679aa729bd554b472",
-      "source": "verge",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include…",
-      "image": "",
-      "published_at": "2026-12-15T21:09:49Z",
-      "category": "AI"
-    },
-    {
-      "id": "8b05705660afbcbe4e9b",
-      "source": "verge",
-      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to…",
-      "image": "",
-      "published_at": "2026-12-15T20:30:00Z",
-      "category": "Deals"
-    },
-    {
       "id": "6f48e6f3a14500684194",
       "source": "ars",
       "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
@@ -931,26 +1021,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
       "published_at": "2026-12-15T19:44:38Z",
       "category": "Health"
-    },
-    {
-      "id": "587a4d0d0e0ecb24bef5",
-      "source": "verge",
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The…",
-      "image": "",
-      "published_at": "2026-12-15T19:33:05Z",
-      "category": "Deals"
-    },
-    {
-      "id": "dec8c1954618d9de017b",
-      "source": "verge",
-      "title": "Bluesky gets an edit button",
-      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can…",
-      "image": "",
-      "published_at": "2026-12-15T19:15:36Z",
-      "category": "News"
     },
     {
       "id": "11925e8986996fcd3236",
@@ -1163,36 +1233,6 @@
       "category": "Science"
     },
     {
-      "id": "73cd62d7110643a08319",
-      "source": "ars",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-      "published_at": "2026-12-14T17:00:04Z",
-      "category": "AI"
-    },
-    {
-      "id": "bd3313e0b7cdf586c63c",
-      "source": "ars",
-      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp",
-      "published_at": "2026-12-14T15:38:29Z",
-      "category": "Science"
-    },
-    {
-      "id": "769ca3742b636481e588",
-      "source": "ars",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-      "summary": "\"We look forward to working with NASA.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-1152x648.jpg",
-      "published_at": "2026-12-14T14:59:03Z",
-      "category": "Space"
-    },
-    {
       "id": "3b54983752a59888693d",
       "source": "mit",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -1203,16 +1243,6 @@
       "category": "The Download"
     },
     {
-      "id": "def25b9eca80734d0a64",
-      "source": "ars",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-      "published_at": "2026-12-14T12:00:59Z",
-      "category": "AI"
-    },
-    {
       "id": "df563c82dfd76c7c273c",
       "source": "mit",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -1221,26 +1251,6 @@
       "image": "",
       "published_at": "2026-12-14T10:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "87445666d3f74735906b",
-      "source": "ars",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
-      "published_at": "2026-12-13T12:05:14Z",
-      "category": "Science"
-    },
-    {
-      "id": "dd13a67206eb69ca7a90",
-      "source": "ars",
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
-      "published_at": "2026-12-12T12:11:14Z",
-      "category": "Space"
     },
     {
       "id": "96a56e7992d25b52ac8d",

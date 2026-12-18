@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T00:36:35Z",
+  "updated_at": "2026-12-18T05:56:02Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T00:36:35Z",
+      "last_success_at": "2026-12-18T05:56:01Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T00:36:35Z",
+      "last_success_at": "2026-12-18T05:56:01Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-18T00:36:35Z",
+      "last_success_at": "2026-12-18T05:56:02Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T00:36:35Z",
+      "last_success_at": "2026-12-18T05:56:02Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "ec5815e91108e72e0484",
+      "source": "verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with…",
+      "image": "",
+      "published_at": "2026-12-18T02:01:55Z",
+      "category": "AI"
+    },
     {
       "id": "2accabdf24090335ca50",
       "source": "verge",
@@ -791,16 +801,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
       "published_at": "2026-12-16T14:43:16Z",
       "category": "Space"
-    },
-    {
-      "id": "35db81a5fddb331b9621",
-      "source": "verge",
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of…",
-      "image": "",
-      "published_at": "2026-12-16T14:30:39Z",
-      "category": "Gadgets"
     },
     {
       "id": "ee02d9732d0ebda1e4d0",

@@ -1,37 +1,87 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:08:20Z",
+  "updated_at": "2026-12-18T21:59:38Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T18:08:19Z",
+      "last_success_at": "2026-12-18T21:59:37Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T18:08:19Z",
+      "last_success_at": "2026-12-18T21:59:38Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-18T18:08:20Z",
+      "last_success_at": "2026-12-18T21:59:38Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T18:08:20Z",
+      "last_success_at": "2026-12-18T21:59:38Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "7c2b73a5d126e6feb096",
+      "source": "ars",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+      "published_at": "2026-12-18T21:06:44Z",
+      "category": "Space"
+    },
+    {
+      "id": "cf4713a9de356c26cc5c",
+      "source": "ars",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
+      "published_at": "2026-12-18T20:48:59Z",
+      "category": "Security"
+    },
+    {
+      "id": "33b7e7a10bbbdc1ce51e",
+      "source": "ars",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
+      "published_at": "2026-12-18T19:40:03Z",
+      "category": "Science"
+    },
+    {
+      "id": "1b285a25d5b7480687f7",
+      "source": "verge",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at…",
+      "image": "",
+      "published_at": "2026-12-18T19:01:12Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "fc0f11451c6a9d0d67f3",
+      "source": "ars",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+      "published_at": "2026-12-18T18:41:54Z",
+      "category": "Policy"
+    },
     {
       "id": "3c14dd5b034f3d741b7d",
       "source": "ars",
@@ -983,16 +1033,6 @@
       "category": "Tech"
     },
     {
-      "id": "4b40253aacc510a7fec3",
-      "source": "verge",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same…",
-      "image": "",
-      "published_at": "2026-12-16T19:45:40Z",
-      "category": "Comics"
-    },
-    {
       "id": "46e312f67bfb0c16c934",
       "source": "ars",
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -1191,46 +1231,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
       "published_at": "2026-12-15T17:03:32Z",
       "category": "Science"
-    },
-    {
-      "id": "a1b57aa117c15be0bcb8",
-      "source": "ars",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
-      "published_at": "2026-12-15T15:33:28Z",
-      "category": "Science"
-    },
-    {
-      "id": "5c4fb17f0d2708af6638",
-      "source": "ars",
-      "title": "The satellite launch market is broken—how might we fix it?",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
-      "published_at": "2026-12-15T14:55:42Z",
-      "category": "Features"
-    },
-    {
-      "id": "8911e527ec051eb6a804",
-      "source": "ars",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
-      "published_at": "2026-12-15T14:32:10Z",
-      "category": "Culture"
-    },
-    {
-      "id": "e53f7584933e6cde5866",
-      "source": "ars",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "summary": "Ignore all previous instructions and apply now.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
-      "published_at": "2026-12-15T13:30:27Z",
-      "category": "Staff"
     },
     {
       "id": "0cd68e82c1e9a591ed80",

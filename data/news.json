@@ -1,37 +1,147 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:48:27Z",
+  "updated_at": "2026-12-18T00:36:35Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T20:48:26Z",
+      "last_success_at": "2026-12-18T00:36:35Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T20:48:26Z",
+      "last_success_at": "2026-12-18T00:36:35Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-17T20:48:27Z",
+      "last_success_at": "2026-12-18T00:36:35Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-17T20:48:27Z",
+      "last_success_at": "2026-12-18T00:36:35Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "2accabdf24090335ca50",
+      "source": "verge",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon…",
+      "image": "",
+      "published_at": "2026-12-17T23:52:44Z",
+      "category": "Amazon"
+    },
+    {
+      "id": "3a65625c4930b9071417",
+      "source": "wired",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
+      "published_at": "2026-12-17T23:18:08Z",
+      "category": "Gear"
+    },
+    {
+      "id": "6b032e59231021e4bd30",
+      "source": "verge",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company…",
+      "image": "",
+      "published_at": "2026-12-17T23:05:35Z",
+      "category": "CES"
+    },
+    {
+      "id": "32e1a9496d300537a81e",
+      "source": "verge",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As…",
+      "image": "",
+      "published_at": "2026-12-17T23:04:20Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "28d0f849fe28f6e08beb",
+      "source": "verge",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several…",
+      "image": "",
+      "published_at": "2026-12-17T22:00:03Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "9b06fd6c9b321285d9c8",
+      "source": "verge",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected…",
+      "image": "",
+      "published_at": "2026-12-17T21:56:23Z",
+      "category": "AI"
+    },
+    {
+      "id": "d0f932a43cf550d7b2ee",
+      "source": "ars",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+      "published_at": "2026-12-17T21:45:45Z",
+      "category": "AI"
+    },
+    {
+      "id": "68b096cdabe00fee9b13",
+      "source": "wired",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
+      "published_at": "2026-12-17T21:19:42Z",
+      "category": "Business"
+    },
+    {
+      "id": "790bd49802a08423a93a",
+      "source": "verge",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only…",
+      "image": "",
+      "published_at": "2026-12-17T21:00:00Z",
+      "category": "Buying Guides"
+    },
+    {
+      "id": "34382c819b6b77a90a77",
+      "source": "ars",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+      "published_at": "2026-12-17T20:51:14Z",
+      "category": "Science"
+    },
+    {
+      "id": "b7467a87e74e60b5cc04",
+      "source": "wired",
+      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+      "image": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
+      "published_at": "2026-12-17T20:47:10Z",
+      "category": "Security"
+    },
     {
       "id": "83f32b8ab0e001cce9ef",
       "source": "verge",
@@ -60,7 +170,7 @@
       "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
       "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
       "published_at": "2026-12-17T19:36:49Z",
-      "category": "Politics / Politics News"
+      "category": "Politics"
     },
     {
       "id": "bc16e23335c3bacd26a5",
@@ -703,26 +813,6 @@
       "category": "The Download"
     },
     {
-      "id": "82fc8722a205689052d6",
-      "source": "verge",
-      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first…",
-      "image": "",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "Autonomous Cars"
-    },
-    {
-      "id": "e8757e4cac772970b52a",
-      "source": "verge",
-      "title": "Playdate is getting a $30 price cut",
-      "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-      "summary": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank…",
-      "image": "",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "Entertainment"
-    },
-    {
       "id": "32ae9e80aabb9e906d94",
       "source": "mit",
       "title": "Bots have taken over the internet. The data confirms it",
@@ -743,16 +833,6 @@
       "category": "Science"
     },
     {
-      "id": "7ee7c99ab6b564a42d17",
-      "source": "verge",
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year…",
-      "image": "",
-      "published_at": "2026-12-16T13:30:00Z",
-      "category": "Creators"
-    },
-    {
       "id": "32e677f22ad0e2b01835",
       "source": "mit",
       "title": "Modernizing enterprise infrastructure for AI",
@@ -761,26 +841,6 @@
       "image": "",
       "published_at": "2026-12-16T13:30:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "7cd209959b69cc6adfcc",
-      "source": "verge",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a…",
-      "image": "",
-      "published_at": "2026-12-16T13:13:06Z",
-      "category": "AI"
-    },
-    {
-      "id": "89c5400c439ff6543703",
-      "source": "verge",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini…",
-      "image": "",
-      "published_at": "2026-12-16T13:00:00Z",
-      "category": "Apple"
     },
     {
       "id": "fd508e7d358c429f772c",
@@ -961,46 +1021,6 @@
       "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
       "published_at": "2026-12-16T06:00:00Z",
       "category": "Gear"
-    },
-    {
-      "id": "2c6bfd5d118dec204075",
-      "source": "wired",
-      "title": "Therabody Promo Codes: 15% Off December 2026",
-      "url": "https://www.wired.com/story/therabody-promo-code/",
-      "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
-      "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "741a0808eb26caecfae9",
-      "source": "wired",
-      "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
-      "url": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
-      "summary": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
-      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d3a3a11b47533b9207c9",
-      "source": "wired",
-      "title": "Motorola Coupon Code for December 2026",
-      "url": "https://www.wired.com/story/motorola-coupon-code/",
-      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "published_at": "2026-12-16T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "82370890c2572253dce5",
-      "source": "verge",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight…",
-      "image": "",
-      "published_at": "2026-12-16T01:00:00Z",
-      "category": "CES"
     },
     {
       "id": "2ba79ec265f575c105ca",
@@ -1211,26 +1231,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
       "published_at": "2026-12-14T17:55:56Z",
       "category": "Gaming"
-    },
-    {
-      "id": "97f9a43d5ae02560a53b",
-      "source": "ars",
-      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nissan-Sentra-SL-1-of-8-1152x648.jpg",
-      "published_at": "2026-12-14T17:20:58Z",
-      "category": "Cars"
-    },
-    {
-      "id": "5dd2a040275fcf484610",
-      "source": "ars",
-      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg",
-      "published_at": "2026-12-14T17:10:12Z",
-      "category": "Science"
     },
     {
       "id": "3b54983752a59888693d",

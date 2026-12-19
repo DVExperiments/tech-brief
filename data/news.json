@@ -1,37 +1,117 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:59:38Z",
+  "updated_at": "2026-12-19T01:18:17Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T21:59:37Z",
+      "last_success_at": "2026-12-19T01:18:17Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T21:59:38Z",
+      "last_success_at": "2026-12-19T01:18:17Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-18T21:59:38Z",
+      "last_success_at": "2026-12-19T01:18:17Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-18T21:59:38Z",
+      "last_success_at": "2026-12-19T01:18:17Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "0353d42abf96febe0d5e",
+      "source": "verge",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The…",
+      "image": "",
+      "published_at": "2026-12-18T23:47:42Z",
+      "category": "Chrome"
+    },
+    {
+      "id": "6a7632d909789980325d",
+      "source": "wired",
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+      "image": "https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/master/pass/GettyImages-2273039583.jpg",
+      "published_at": "2026-12-18T23:41:56Z",
+      "category": "Business"
+    },
+    {
+      "id": "82621035e7cd7bd1b3b6",
+      "source": "ars",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
+      "published_at": "2026-12-18T23:23:02Z",
+      "category": "Science"
+    },
+    {
+      "id": "ddaf4a55723516beb88d",
+      "source": "verge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up…",
+      "image": "",
+      "published_at": "2026-12-18T23:04:08Z",
+      "category": "AI"
+    },
+    {
+      "id": "ff4f1df41d0770fde39a",
+      "source": "ars",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "published_at": "2026-12-18T22:55:08Z",
+      "category": "Biz & IT"
+    },
+    {
+      "id": "60b24ecfcc5f895b563b",
+      "source": "verge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+      "image": "",
+      "published_at": "2026-12-18T22:37:33Z",
+      "category": "AI"
+    },
+    {
+      "id": "05bbefdb24377dcdb841",
+      "source": "wired",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
+      "published_at": "2026-12-18T22:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "d08e4cac0ab1ef256160",
+      "source": "ars",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+      "published_at": "2026-12-18T21:59:31Z",
+      "category": "AI"
+    },
     {
       "id": "7c2b73a5d126e6feb096",
       "source": "ars",
@@ -395,7 +475,7 @@
     {
       "id": "f889d04f0febae65e291",
       "source": "mit",
-      "title": "Why people aren’t always onboard with longevity research",
+      "title": "Why people aren’t always on board with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects…",
       "image": "",
@@ -993,36 +1073,6 @@
       "category": "Business"
     },
     {
-      "id": "8592605f9bcf5aeae824",
-      "source": "verge",
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus…",
-      "image": "",
-      "published_at": "2026-12-16T20:30:00Z",
-      "category": "Deals"
-    },
-    {
-      "id": "f95d192d23cda07fb8c7",
-      "source": "verge",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to…",
-      "image": "",
-      "published_at": "2026-12-16T20:21:56Z",
-      "category": "Apple"
-    },
-    {
-      "id": "4f798d2bd7e8834350c8",
-      "source": "verge",
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…",
-      "image": "",
-      "published_at": "2026-12-16T20:06:29Z",
-      "category": "Amazon"
-    },
-    {
       "id": "b8149cff4a26fe69ec12",
       "source": "ars",
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
@@ -1143,26 +1193,6 @@
       "category": "Culture"
     },
     {
-      "id": "98489dc9838279f3ca05",
-      "source": "wired",
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
-      "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
-      "published_at": "2026-12-16T11:45:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "36467474af6c08c76674",
-      "source": "wired",
-      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-      "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
-      "image": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg",
-      "published_at": "2026-12-16T11:33:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "6927cfabf39da3f8a8f1",
       "source": "mit",
       "title": "Introducing AI @ Work",
@@ -1201,36 +1231,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
       "published_at": "2026-12-15T18:49:20Z",
       "category": "AI"
-    },
-    {
-      "id": "98a864e6cf9b4bd9f0dc",
-      "source": "ars",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-      "published_at": "2026-12-15T18:00:31Z",
-      "category": "AI"
-    },
-    {
-      "id": "a51703f519d24c54bcf2",
-      "source": "ars",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg",
-      "published_at": "2026-12-15T17:39:31Z",
-      "category": "Policy"
-    },
-    {
-      "id": "2e1bb5b4fcf3229dc094",
-      "source": "ars",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
-      "published_at": "2026-12-15T17:03:32Z",
-      "category": "Science"
     },
     {
       "id": "0cd68e82c1e9a591ed80",

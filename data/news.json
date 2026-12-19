@@ -1,37 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T06:59:15Z",
+  "updated_at": "2026-12-19T13:15:21Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T06:59:15Z",
+      "last_success_at": "2026-12-19T13:15:20Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T06:59:15Z",
+      "last_success_at": "2026-12-19T13:15:21Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T06:59:15Z",
+      "last_success_at": "2026-12-19T13:15:21Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T06:59:15Z",
+      "last_success_at": "2026-12-19T13:15:21Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "cf497fc594082963d41d",
+      "source": "verge",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)…",
+      "image": "",
+      "published_at": "2026-12-19T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "7c0f72148f0155e99c7a",
+      "source": "wired",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+      "published_at": "2026-12-19T13:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "23eb32f992b84c51a9aa",
+      "source": "wired",
+      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
+      "published_at": "2026-12-19T12:30:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "abb342db230d4116bcc6",
+      "source": "ars",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "published_at": "2026-12-19T12:15:32Z",
+      "category": "Policy"
+    },
+    {
+      "id": "507a8e133ef8d5eef0d0",
+      "source": "wired",
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+      "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/master/pass/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
+      "published_at": "2026-12-19T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "849f539a631942e3be04",
+      "source": "wired",
+      "title": "Best AT&T Plan (2026): From Value to Elite",
+      "url": "https://www.wired.com/story/best-atandt-plan/",
+      "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
+      "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
+      "published_at": "2026-12-19T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "1ce832be112306388480",
+      "source": "wired",
+      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+      "image": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
+      "published_at": "2026-12-19T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "cc81da4fc85fa2104378",
+      "source": "wired",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+      "published_at": "2026-12-19T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "18bd162fdf8d70d3af45",
+      "source": "wired",
+      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+      "image": "https://media.wired.com/photos/6b1bff418b70ba29c758c29a/master/pass/DES-cr.CTIO_NOIRLab_NSF_AURA_T.%20Matsopoulos-Lede.jpg",
+      "published_at": "2026-12-19T10:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "93c0d8ae6f9605ab3db4",
+      "source": "wired",
+      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+      "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+      "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
+      "image": "https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg",
+      "published_at": "2026-12-19T10:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "3dc946903f36ea9df63b",
       "source": "wired",
@@ -953,16 +1053,6 @@
       "category": "AI"
     },
     {
-      "id": "b23d5594b6dc753dd0e9",
-      "source": "verge",
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a…",
-      "image": "",
-      "published_at": "2026-12-17T12:00:00Z",
-      "category": "Electric Cars"
-    },
-    {
       "id": "95af18ab1d0b9918469e",
       "source": "wired",
       "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
@@ -993,26 +1083,6 @@
       "category": "Science"
     },
     {
-      "id": "ee1b6a462cb8942deb62",
-      "source": "wired",
-      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
-      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
-      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
-      "image": "https://media.wired.com/photos/6b22da2fe1d46fefaa27054a/master/pass/Dell-XPS-13-vs.-MacBook-Air--More-Similar-Than-You-Might-Think.jpg",
-      "published_at": "2026-12-17T11:15:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "69fa675011308984dab8",
-      "source": "wired",
-      "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
-      "url": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
-      "summary": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
-      "image": "https://media.wired.com/photos/6b184c57aa20b95254e31068/master/pass/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg",
-      "published_at": "2026-12-17T11:00:00Z",
-      "category": "Culture"
-    },
-    {
       "id": "fd21c35eab4c9440aabf",
       "source": "mit",
       "title": "Why is the world so worried about China’s control of rare earths?",
@@ -1023,16 +1093,6 @@
       "category": "Climate change and energy"
     },
     {
-      "id": "e183e872b70441c68bad",
-      "source": "wired",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg",
-      "published_at": "2026-12-17T10:00:00Z",
-      "category": "Culture"
-    },
-    {
       "id": "151604ec4bfe3d330cbe",
       "source": "mit",
       "title": "These 10 charts show what changed in AI in 2026",
@@ -1041,56 +1101,6 @@
       "image": "",
       "published_at": "2026-12-17T09:40:09Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "6d9851e55144c10884cd",
-      "source": "wired",
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "url": "https://www.wired.com/story/home-depot-promo-code/",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "published_at": "2026-12-17T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "8b3388f9c158b04d6997",
-      "source": "wired",
-      "title": "Pura Promo Codes: $20 Off December 2026",
-      "url": "https://www.wired.com/story/pura-promo-code/",
-      "summary": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "published_at": "2026-12-17T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "fad596e904758e76d678",
-      "source": "wired",
-      "title": "Dermstore Coupons: 25% Off for December 2026",
-      "url": "https://www.wired.com/story/dermstore-promo-code/",
-      "summary": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png",
-      "published_at": "2026-12-17T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "288dbb236e7bf79ae1c5",
-      "source": "wired",
-      "title": "ABT Promo Codes & Discounts for December 2026",
-      "url": "https://www.wired.com/story/abt-promo-code/",
-      "summary": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
-      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-      "published_at": "2026-12-17T06:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "414a7b5c4a3498cc24b3",
-      "source": "wired",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
-      "published_at": "2026-12-16T20:45:00Z",
-      "category": "Business"
     },
     {
       "id": "b8149cff4a26fe69ec12",
@@ -1221,16 +1231,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
       "published_at": "2026-12-15T19:44:38Z",
       "category": "Health"
-    },
-    {
-      "id": "11925e8986996fcd3236",
-      "source": "ars",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-      "published_at": "2026-12-15T18:49:20Z",
-      "category": "AI"
     },
     {
       "id": "0cd68e82c1e9a591ed80",

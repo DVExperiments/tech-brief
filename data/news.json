@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:33:01Z",
+  "updated_at": "2026-12-19T23:34:02Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T20:33:00Z",
+      "last_success_at": "2026-12-19T23:34:01Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T20:33:01Z",
+      "last_success_at": "2026-12-19T23:34:01Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T20:33:01Z",
+      "last_success_at": "2026-12-19T23:34:02Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T20:33:01Z",
+      "last_success_at": "2026-12-19T23:34:02Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "8726340426e48f266ec0",
+      "source": "ars",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "published_at": "2026-12-19T21:46:30Z",
+      "category": "Culture"
+    },
     {
       "id": "2a00a762b1926fd46487",
       "source": "verge",
@@ -1220,16 +1230,6 @@
       "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
       "published_at": "2026-12-15T23:33:33Z",
-      "category": "Health"
-    },
-    {
-      "id": "6f48e6f3a14500684194",
-      "source": "ars",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
-      "published_at": "2026-12-15T19:44:38Z",
       "category": "Health"
     },
     {

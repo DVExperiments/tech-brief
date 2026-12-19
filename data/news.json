@@ -1,37 +1,57 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T01:18:17Z",
+  "updated_at": "2026-12-19T06:59:15Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T01:18:17Z",
+      "last_success_at": "2026-12-19T06:59:15Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T01:18:17Z",
+      "last_success_at": "2026-12-19T06:59:15Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T01:18:17Z",
+      "last_success_at": "2026-12-19T06:59:15Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T01:18:17Z",
+      "last_success_at": "2026-12-19T06:59:15Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "3dc946903f36ea9df63b",
+      "source": "wired",
+      "title": "Vevor Coupon Codes & Discounts for January 2027",
+      "url": "https://www.wired.com/story/vevor-promo-code/",
+      "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
+      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
+      "published_at": "2026-12-19T06:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "8aa7dce106825e83e6f7",
+      "source": "wired",
+      "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+      "url": "https://www.wired.com/story/dazn-promo-code/",
+      "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+      "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
+      "published_at": "2026-12-19T06:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "0353d42abf96febe0d5e",
       "source": "verge",
@@ -1143,16 +1163,6 @@
       "category": "Artificial intelligence"
     },
     {
-      "id": "9608dbc953f0edc7d9cf",
-      "source": "wired",
-      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-      "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-      "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
-      "image": "https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg",
-      "published_at": "2026-12-16T13:57:42Z",
-      "category": "Science"
-    },
-    {
       "id": "32e677f22ad0e2b01835",
       "source": "mit",
       "title": "Modernizing enterprise infrastructure for AI",
@@ -1181,16 +1191,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
       "published_at": "2026-12-16T12:15:53Z",
       "category": "AI"
-    },
-    {
-      "id": "72b50f763c472c7e5ee1",
-      "source": "wired",
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-      "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
-      "image": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg",
-      "published_at": "2026-12-16T12:00:00Z",
-      "category": "Culture"
     },
     {
       "id": "6927cfabf39da3f8a8f1",

@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:40:41Z",
+  "updated_at": "2026-12-19T20:33:01Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T17:40:41Z",
+      "last_success_at": "2026-12-19T20:33:00Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T17:40:41Z",
+      "last_success_at": "2026-12-19T20:33:01Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T17:40:41Z",
+      "last_success_at": "2026-12-19T20:33:01Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T17:40:41Z",
+      "last_success_at": "2026-12-19T20:33:01Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "2a00a762b1926fd46487",
+      "source": "verge",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are…",
+      "image": "",
+      "published_at": "2026-12-19T18:00:00Z",
+      "category": "Deals"
+    },
     {
       "id": "57a31ea895b245b523ac",
       "source": "verge",
@@ -981,16 +991,6 @@
       "image": "",
       "published_at": "2026-12-17T15:00:00Z",
       "category": "AI"
-    },
-    {
-      "id": "d848ace40a21af1fcb05",
-      "source": "verge",
-      "title": "GTA VI had the biggest game launch in US history",
-      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had…",
-      "image": "",
-      "published_at": "2026-12-17T14:54:28Z",
-      "category": "Entertainment"
     },
     {
       "id": "fa58a875b800dfef262b",

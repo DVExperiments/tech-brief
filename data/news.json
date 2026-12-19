@@ -1,37 +1,77 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:15:21Z",
+  "updated_at": "2026-12-19T17:40:41Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T13:15:20Z",
+      "last_success_at": "2026-12-19T17:40:41Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T13:15:21Z",
+      "last_success_at": "2026-12-19T17:40:41Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T13:15:21Z",
+      "last_success_at": "2026-12-19T17:40:41Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T13:15:21Z",
+      "last_success_at": "2026-12-19T17:40:41Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "57a31ea895b245b523ac",
+      "source": "verge",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift…",
+      "image": "",
+      "published_at": "2026-12-19T15:00:00Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "88c33e1ca21df31a65d2",
+      "source": "verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots…",
+      "image": "",
+      "published_at": "2026-12-19T15:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "35d309a4c21d01a6b00f",
+      "source": "verge",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
+      "image": "",
+      "published_at": "2026-12-19T14:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "918fa76a4efa734739de",
+      "source": "verge",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name…",
+      "image": "",
+      "published_at": "2026-12-19T14:00:00Z",
+      "category": "Gadgets"
+    },
     {
       "id": "cf497fc594082963d41d",
       "source": "verge",
@@ -963,26 +1003,6 @@
       "category": "Tech"
     },
     {
-      "id": "701ff86e6c68b9b968af",
-      "source": "verge",
-      "title": "GTA VI has made me obsessed with virtual photography",
-      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different…",
-      "image": "",
-      "published_at": "2026-12-17T14:00:00Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "5670533f0edcc36c288d",
-      "source": "verge",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As…",
-      "image": "",
-      "published_at": "2026-12-17T13:30:00Z",
-      "category": "AI"
-    },
-    {
       "id": "cf315dec85669e242fbb",
       "source": "wired",
       "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
@@ -1003,16 +1023,6 @@
       "category": "The Download"
     },
     {
-      "id": "8ef53ad868a4cc599835",
-      "source": "verge",
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it…",
-      "image": "",
-      "published_at": "2026-12-17T13:07:21Z",
-      "category": "Creators"
-    },
-    {
       "id": "5962ce2ec3aa0998d095",
       "source": "ars",
       "title": "Science Corp. is making a \"living\" brain implant",
@@ -1021,16 +1031,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
       "published_at": "2026-12-17T13:00:01Z",
       "category": "Science"
-    },
-    {
-      "id": "6b76aa4379e3d06d72fb",
-      "source": "verge",
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders…",
-      "image": "",
-      "published_at": "2026-12-17T13:00:00Z",
-      "category": "Report"
     },
     {
       "id": "6c549d61d57e8c935cb5",

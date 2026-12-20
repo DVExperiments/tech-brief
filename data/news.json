@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:20:12Z",
+  "updated_at": "2026-12-20T22:52:07Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T19:20:12Z",
+      "last_success_at": "2026-12-20T22:52:06Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T19:20:12Z",
+      "last_success_at": "2026-12-20T22:52:06Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-20T19:20:12Z",
+      "last_success_at": "2026-12-20T22:52:06Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T19:20:12Z",
+      "last_success_at": "2026-12-20T22:52:07Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
@@ -77,7 +77,7 @@
       "source": "ars",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "published_at": "2026-12-20T12:05:36Z",
       "category": "Science"

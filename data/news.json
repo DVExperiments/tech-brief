@@ -1,37 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T23:34:02Z",
+  "updated_at": "2026-12-20T14:53:31Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T23:34:01Z",
+      "last_success_at": "2026-12-20T14:53:30Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T23:34:01Z",
+      "last_success_at": "2026-12-20T14:53:30Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-19T23:34:02Z",
+      "last_success_at": "2026-12-20T14:53:30Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-19T23:34:02Z",
+      "last_success_at": "2026-12-20T14:53:31Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "fd3fb6268ccc789e269c",
+      "source": "verge",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi…",
+      "image": "",
+      "published_at": "2026-12-20T14:00:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "5f1045e356a09ee2e80d",
+      "source": "verge",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on…",
+      "image": "",
+      "published_at": "2026-12-20T13:00:00Z",
+      "category": "Cars"
+    },
+    {
+      "id": "a68892339b0f3e82e51c",
+      "source": "wired",
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+      "image": "https://media.wired.com/photos/68cb83e86a7338e553645554/master/pass/iPhone%2017%20Sage%20SOURCE%20Julian%20Chokkattu.jpg",
+      "published_at": "2026-12-20T12:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "cbc6b7e21aec3c751f09",
+      "source": "ars",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "published_at": "2026-12-20T12:05:36Z",
+      "category": "Science"
+    },
+    {
+      "id": "a638795e9095579089a7",
+      "source": "wired",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg",
+      "published_at": "2026-12-20T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0e092cf2c19f7e7510ea",
+      "source": "verge",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series…",
+      "image": "",
+      "published_at": "2026-12-20T11:59:15Z",
+      "category": "AI"
+    },
+    {
+      "id": "53f66a2ff5bb703484c2",
+      "source": "wired",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg",
+      "published_at": "2026-12-20T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "2f9314517f1f39fd7f82",
+      "source": "wired",
+      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
+      "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg",
+      "published_at": "2026-12-20T11:15:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "2112281d446e35be6d99",
+      "source": "wired",
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "url": "https://www.wired.com/story/best-coffee-subscription/",
+      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg",
+      "published_at": "2026-12-20T11:06:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "6564c919450105109592",
+      "source": "wired",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+      "published_at": "2026-12-20T10:30:00Z",
+      "category": "Gear"
+    },
     {
       "id": "8726340426e48f266ec0",
       "source": "ars",
@@ -893,16 +993,6 @@
       "category": "Biotechnology and health"
     },
     {
-      "id": "087d282bb20c3b1b821a",
-      "source": "wired",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg",
-      "published_at": "2026-12-17T18:16:09Z",
-      "category": "Business"
-    },
-    {
       "id": "d1eac6bb9da448649598",
       "source": "verge",
       "title": "You can use Claude to dictate text in other apps and websites now",
@@ -943,16 +1033,6 @@
       "category": "Cars"
     },
     {
-      "id": "62d5682485e8d8868e70",
-      "source": "wired",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
-      "published_at": "2026-12-17T17:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "3cc6470841522170a563",
       "source": "ars",
       "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
@@ -973,36 +1053,6 @@
       "category": "Deals"
     },
     {
-      "id": "7d40999692f0f5fa4474",
-      "source": "verge",
-      "title": "The Halide camera app is now faster at capturing photos",
-      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option…",
-      "image": "",
-      "published_at": "2026-12-17T15:50:56Z",
-      "category": "Apple"
-    },
-    {
-      "id": "330dd4b77840e77bb1a0",
-      "source": "verge",
-      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-      "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone…",
-      "image": "",
-      "published_at": "2026-12-17T15:41:55Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "35d63c0fea5de0e3b89f",
-      "source": "verge",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now…",
-      "image": "",
-      "published_at": "2026-12-17T15:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "fa58a875b800dfef262b",
       "source": "ars",
       "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
@@ -1011,16 +1061,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
       "published_at": "2026-12-17T14:10:45Z",
       "category": "Tech"
-    },
-    {
-      "id": "cf315dec85669e242fbb",
-      "source": "wired",
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
-      "image": "https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg",
-      "published_at": "2026-12-17T13:10:27Z",
-      "category": "Business"
     },
     {
       "id": "13ae458a9a17c3efafe4",
@@ -1061,36 +1101,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
       "published_at": "2026-12-17T12:00:05Z",
       "category": "AI"
-    },
-    {
-      "id": "95af18ab1d0b9918469e",
-      "source": "wired",
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
-      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
-      "image": "https://media.wired.com/photos/6b22f484fd22d297b5a17116/master/pass/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg",
-      "published_at": "2026-12-17T12:00:00Z",
-      "category": "Security"
-    },
-    {
-      "id": "093806f1841a6e2f4fda",
-      "source": "wired",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg",
-      "published_at": "2026-12-17T11:45:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "a31c440357f3390c9483",
-      "source": "wired",
-      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
-      "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
-      "image": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg",
-      "published_at": "2026-12-17T11:30:00Z",
-      "category": "Science"
     },
     {
       "id": "fd21c35eab4c9440aabf",
@@ -1221,16 +1231,6 @@
       "image": "",
       "published_at": "2026-12-16T10:00:00Z",
       "category": "Business"
-    },
-    {
-      "id": "2ba79ec265f575c105ca",
-      "source": "ars",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
-      "published_at": "2026-12-15T23:33:33Z",
-      "category": "Health"
     },
     {
       "id": "0cd68e82c1e9a591ed80",

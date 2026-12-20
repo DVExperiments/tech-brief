@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:53:31Z",
+  "updated_at": "2026-12-20T19:20:12Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T14:53:30Z",
+      "last_success_at": "2026-12-20T19:20:12Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T14:53:30Z",
+      "last_success_at": "2026-12-20T19:20:12Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-20T14:53:30Z",
+      "last_success_at": "2026-12-20T19:20:12Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T14:53:31Z",
+      "last_success_at": "2026-12-20T19:20:12Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "808eb21cc8414f2aece6",
+      "source": "verge",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on…",
+      "image": "",
+      "published_at": "2026-12-20T18:00:00Z",
+      "category": "Gadgets"
+    },
     {
       "id": "fd3fb6268ccc789e269c",
       "source": "verge",
@@ -1041,16 +1051,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
       "published_at": "2026-12-17T16:51:38Z",
       "category": "Policy"
-    },
-    {
-      "id": "0394f8745f6f77870ba6",
-      "source": "verge",
-      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-      "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness…",
-      "image": "",
-      "published_at": "2026-12-17T16:32:31Z",
-      "category": "Deals"
     },
     {
       "id": "fa58a875b800dfef262b",

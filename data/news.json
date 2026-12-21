@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:52:07Z",
+  "updated_at": "2026-12-21T02:06:44Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T22:52:06Z",
+      "last_success_at": "2026-12-21T02:06:44Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T22:52:06Z",
+      "last_success_at": "2026-12-21T02:06:44Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 34,
-      "last_success_at": "2026-12-20T22:52:06Z",
+      "last_success_at": "2026-12-21T02:06:44Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-20T22:52:07Z",
+      "last_success_at": "2026-12-21T02:06:44Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "0ecc959e161fae6a758d",
+      "source": "verge",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
+      "image": "",
+      "published_at": "2026-12-21T02:03:04Z",
+      "category": "AI"
+    },
     {
       "id": "808eb21cc8414f2aece6",
       "source": "verge",
@@ -1011,16 +1021,6 @@
       "image": "",
       "published_at": "2026-12-17T18:12:25Z",
       "category": "AI"
-    },
-    {
-      "id": "8bb23796c5df6a5366f3",
-      "source": "verge",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…",
-      "image": "",
-      "published_at": "2026-12-17T18:12:00Z",
-      "category": "Deals"
     },
     {
       "id": "3d2535a4ea253866bccd",

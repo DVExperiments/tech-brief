@@ -1,37 +1,317 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:06:44Z",
+  "updated_at": "2026-12-21T18:58:28Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T02:06:44Z",
+      "last_success_at": "2026-12-21T18:58:27Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T02:06:44Z",
+      "last_success_at": "2026-12-21T18:58:27Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 34,
-      "last_success_at": "2026-12-21T02:06:44Z",
+      "count": 33,
+      "last_success_at": "2026-12-21T18:58:27Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T02:06:44Z",
+      "last_success_at": "2026-12-21T18:58:28Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "37aa93b074069571e2b5",
+      "source": "wired",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+      "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
+      "published_at": "2026-12-21T18:11:26Z",
+      "category": "Politics"
+    },
+    {
+      "id": "eacd611fa5644e670110",
+      "source": "verge",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest…",
+      "image": "",
+      "published_at": "2026-12-21T17:57:29Z",
+      "category": "Deals"
+    },
+    {
+      "id": "08815228adaa464a0ffb",
+      "source": "verge",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data…",
+      "image": "",
+      "published_at": "2026-12-21T17:22:16Z",
+      "category": "Crypto"
+    },
+    {
+      "id": "a4fe8cb4b5a76b92c306",
+      "source": "ars",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+      "published_at": "2026-12-21T16:54:31Z",
+      "category": "Science"
+    },
+    {
+      "id": "3f091e129c40a7fb3fd8",
+      "source": "wired",
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
+      "published_at": "2026-12-21T16:23:31Z",
+      "category": "Security"
+    },
+    {
+      "id": "ffc2f15585111cb4f30f",
+      "source": "ars",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
+      "published_at": "2026-12-21T16:00:33Z",
+      "category": "Cars"
+    },
+    {
+      "id": "933e8f7c67d33ae0056f",
+      "source": "verge",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's…",
+      "image": "",
+      "published_at": "2026-12-21T15:45:26Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "bfb8bfe76ade42339fb5",
+      "source": "verge",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in…",
+      "image": "",
+      "published_at": "2026-12-21T15:42:24Z",
+      "category": "Deals"
+    },
+    {
+      "id": "c37b0fdcf29ebcbae734",
+      "source": "ars",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
+      "published_at": "2026-12-21T15:19:10Z",
+      "category": "Cars"
+    },
+    {
+      "id": "b0fbead34f6f4c99e895",
+      "source": "verge",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program…",
+      "image": "",
+      "published_at": "2026-12-21T15:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "99b27750512c33d1220a",
+      "source": "ars",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
+      "published_at": "2026-12-21T14:41:07Z",
+      "category": "Health"
+    },
+    {
+      "id": "991b955b2890eb8e5265",
+      "source": "verge",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved…",
+      "image": "",
+      "published_at": "2026-12-21T14:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "8a172203b2038e37fea9",
+      "source": "mit",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI…",
+      "image": "",
+      "published_at": "2026-12-21T13:10:00Z",
+      "category": "The Download"
+    },
+    {
+      "id": "ef8e6b9d7f5986a2fa38",
+      "source": "ars",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+      "published_at": "2026-12-21T12:00:51Z",
+      "category": "AI"
+    },
+    {
+      "id": "de9d4864ce587c854a4f",
+      "source": "verge",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine…",
+      "image": "",
+      "published_at": "2026-12-21T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "06d71d9dc62e972e6db7",
+      "source": "wired",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
+      "published_at": "2026-12-21T12:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "02aa599ef699c5d9e51e",
+      "source": "verge",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently…",
+      "image": "",
+      "published_at": "2026-12-21T11:53:59Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "9fefab1ad37ee3e42af2",
+      "source": "wired",
+      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
+      "url": "https://www.wired.com/story/best-smart-chess-boards/",
+      "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
+      "image": "https://media.wired.com/photos/6a29e83ec33929cf4244d286/master/pass/The-Best-Smart-Chess-Boards.jpg",
+      "published_at": "2026-12-21T11:45:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7239f6afbdc3605a8946",
+      "source": "wired",
+      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+      "url": "https://www.wired.com/story/winter-solstice/",
+      "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+      "image": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
+      "published_at": "2026-12-21T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "74d4de32d5e6b1e2f4f8",
+      "source": "wired",
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "f1f00e239422d9e87331",
+      "source": "wired",
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "96b874b4999462c7753f",
+      "source": "wired",
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+      "image": "https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Politics"
+    },
+    {
+      "id": "bf13dc1ed26f1038d7db",
+      "source": "wired",
+      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+      "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+      "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+      "image": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "624df9d5cf0413f67668",
+      "source": "wired",
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "image": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "d0f4845a624ed9a5c8fc",
+      "source": "wired",
+      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
+      "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
+      "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
+      "image": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg",
+      "published_at": "2026-12-21T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "0a79f0be9d6a0df85272",
+      "source": "wired",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+      "published_at": "2026-12-21T10:45:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "a438e3b5309831c77de7",
+      "source": "wired",
+      "title": "How to Get the Best AT&T Trade-In Deal",
+      "url": "https://www.wired.com/story/best-att-trade-in-deals/",
+      "summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
+      "image": "https://media.wired.com/photos/6b25c37536950ba23cf032d2/master/pass/Review--Google-Pixel-11-Pro-and-Pixel-11-Pro-XL.jpg",
+      "published_at": "2026-12-21T10:30:00Z",
+      "category": "Gear / Products / Phones"
+    },
+    {
+      "id": "3c7589f93a8f709d9c6e",
+      "source": "mit",
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in…",
+      "image": "",
+      "published_at": "2026-12-21T10:00:00Z",
+      "category": "Humans and technology"
+    },
     {
       "id": "0ecc959e161fae6a758d",
       "source": "verge",
@@ -157,7 +437,7 @@
       "source": "ars",
       "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "published_at": "2026-12-19T21:46:30Z",
       "category": "Culture"
@@ -703,76 +983,6 @@
       "category": "Science"
     },
     {
-      "id": "343f4d388ff627b06dd2",
-      "source": "wired",
-      "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-      "summary": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
-      "image": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg",
-      "published_at": "2026-12-18T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "96e0c301eee91431d49a",
-      "source": "wired",
-      "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-      "url": "https://www.wired.com/story/best-gifts-under-25-2026/",
-      "summary": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-      "image": "https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg",
-      "published_at": "2026-12-18T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "5fc8d3d6b2f21f131c16",
-      "source": "wired",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg",
-      "published_at": "2026-12-18T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "17b63d741635fd76fe11",
-      "source": "wired",
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-      "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-      "image": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg",
-      "published_at": "2026-12-18T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "a2e1d34fe02bf54ae04c",
-      "source": "wired",
-      "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
-      "url": "https://www.wired.com/gallery/best-electric-bikes/",
-      "summary": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
-      "image": "https://media.wired.com/photos/69d446d19190f3b9514cbfba/master/pass/The-11-Best-Electric-Bikes-for-Every-Kind-of-Ride.jpg",
-      "published_at": "2026-12-18T10:43:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "67d7c25d669fdddc42dc",
-      "source": "wired",
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-      "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
-      "published_at": "2026-12-18T10:30:00Z",
-      "category": "Politics"
-    },
-    {
-      "id": "07058221198287fbcbc1",
-      "source": "wired",
-      "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
-      "url": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
-      "summary": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
-      "image": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/master/pass/20260515-xcimer-006-scaled.jpg",
-      "published_at": "2026-12-18T10:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "f889d04f0febae65e291",
       "source": "mit",
       "title": "Why people aren’t always on board with longevity research",
@@ -813,16 +1023,6 @@
       "category": "Amazon"
     },
     {
-      "id": "3a65625c4930b9071417",
-      "source": "wired",
-      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
-      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
-      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg",
-      "published_at": "2026-12-17T23:18:08Z",
-      "category": "Gear"
-    },
-    {
       "id": "6b032e59231021e4bd30",
       "source": "verge",
       "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
@@ -831,36 +1031,6 @@
       "image": "",
       "published_at": "2026-12-17T23:05:35Z",
       "category": "CES"
-    },
-    {
-      "id": "32e1a9496d300537a81e",
-      "source": "verge",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As…",
-      "image": "",
-      "published_at": "2026-12-17T23:04:20Z",
-      "category": "Entertainment"
-    },
-    {
-      "id": "28d0f849fe28f6e08beb",
-      "source": "verge",
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several…",
-      "image": "",
-      "published_at": "2026-12-17T22:00:03Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "9b06fd6c9b321285d9c8",
-      "source": "verge",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected…",
-      "image": "",
-      "published_at": "2026-12-17T21:56:23Z",
-      "category": "AI"
     },
     {
       "id": "d0f932a43cf550d7b2ee",
@@ -873,26 +1043,6 @@
       "category": "AI"
     },
     {
-      "id": "68b096cdabe00fee9b13",
-      "source": "wired",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg",
-      "published_at": "2026-12-17T21:19:42Z",
-      "category": "Business"
-    },
-    {
-      "id": "790bd49802a08423a93a",
-      "source": "verge",
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only…",
-      "image": "",
-      "published_at": "2026-12-17T21:00:00Z",
-      "category": "Buying Guides"
-    },
-    {
       "id": "34382c819b6b77a90a77",
       "source": "ars",
       "title": "Celebrate the holidays with this nanoscale Christmas tree",
@@ -901,26 +1051,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
       "published_at": "2026-12-17T20:51:14Z",
       "category": "Science"
-    },
-    {
-      "id": "b7467a87e74e60b5cc04",
-      "source": "wired",
-      "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-      "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-      "image": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
-      "published_at": "2026-12-17T20:47:10Z",
-      "category": "Security"
-    },
-    {
-      "id": "83f32b8ab0e001cce9ef",
-      "source": "verge",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-      "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-      "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent…",
-      "image": "",
-      "published_at": "2026-12-17T20:15:00Z",
-      "category": "Deals"
     },
     {
       "id": "f867806e9d4f79cd429a",
@@ -933,16 +1063,6 @@
       "category": "Tech"
     },
     {
-      "id": "9c8e586e148507342254",
-      "source": "wired",
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "image": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/master/pass/GettyImages-2310361638.jpg",
-      "published_at": "2026-12-17T19:36:49Z",
-      "category": "Politics"
-    },
-    {
       "id": "bc16e23335c3bacd26a5",
       "source": "ars",
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
@@ -950,36 +1070,6 @@
       "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
       "published_at": "2026-12-17T19:18:22Z",
-      "category": "AI"
-    },
-    {
-      "id": "ae5b99f351842032ce94",
-      "source": "verge",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the…",
-      "image": "",
-      "published_at": "2026-12-17T19:15:00Z",
-      "category": "Deals"
-    },
-    {
-      "id": "9fef07f3ea597a2b363c",
-      "source": "wired",
-      "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
-      "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
-      "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
-      "image": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/master/pass/GettyImages-2189879262.jpg",
-      "published_at": "2026-12-17T19:02:36Z",
-      "category": "Gear"
-    },
-    {
-      "id": "35300c92f9176c50900c",
-      "source": "verge",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover…",
-      "image": "",
-      "published_at": "2026-12-17T18:53:08Z",
       "category": "AI"
     },
     {
@@ -993,16 +1083,6 @@
       "category": "Policy"
     },
     {
-      "id": "53a70de16caaec475a9a",
-      "source": "wired",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg",
-      "published_at": "2026-12-17T18:42:51Z",
-      "category": "Business"
-    },
-    {
       "id": "814e034fd72c01f1d20b",
       "source": "mit",
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -1011,16 +1091,6 @@
       "image": "",
       "published_at": "2026-12-17T18:30:17Z",
       "category": "Biotechnology and health"
-    },
-    {
-      "id": "d1eac6bb9da448649598",
-      "source": "verge",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app…",
-      "image": "",
-      "published_at": "2026-12-17T18:12:25Z",
-      "category": "AI"
     },
     {
       "id": "3d2535a4ea253866bccd",
@@ -1133,46 +1203,6 @@
       "category": "Tech"
     },
     {
-      "id": "46e312f67bfb0c16c934",
-      "source": "ars",
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-      "published_at": "2026-12-16T18:47:34Z",
-      "category": "AI"
-    },
-    {
-      "id": "ea48dd796b23f8561bcb",
-      "source": "ars",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-      "published_at": "2026-12-16T17:49:10Z",
-      "category": "AI"
-    },
-    {
-      "id": "73239283a4874f3be081",
-      "source": "ars",
-      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-      "published_at": "2026-12-16T15:14:56Z",
-      "category": "Policy"
-    },
-    {
-      "id": "7355322c03a8a588dd96",
-      "source": "ars",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
-      "published_at": "2026-12-16T14:43:16Z",
-      "category": "Space"
-    },
-    {
       "id": "ee02d9732d0ebda1e4d0",
       "source": "mit",
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -1211,16 +1241,6 @@
       "image": "",
       "published_at": "2026-12-16T13:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "aa75b0a9668c98c0fb75",
-      "source": "ars",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-      "published_at": "2026-12-16T12:15:53Z",
-      "category": "AI"
     },
     {
       "id": "6927cfabf39da3f8a8f1",
@@ -1421,36 +1441,6 @@
       "image": "",
       "published_at": "2026-12-08T09:40:15Z",
       "category": "Humans and technology"
-    },
-    {
-      "id": "85217763e1435cf86b6c",
-      "source": "mit",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state…",
-      "image": "",
-      "published_at": "2026-12-07T18:28:21Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "0a2f53ea10fe8328dad3",
-      "source": "mit",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas…",
-      "image": "",
-      "published_at": "2026-12-07T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "3a5a28b8c3ac33de9539",
-      "source": "mit",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,”…",
-      "image": "",
-      "published_at": "2026-12-07T11:21:08Z",
-      "category": "Artificial intelligence"
     }
   ]
 }

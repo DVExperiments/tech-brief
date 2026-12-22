@@ -1,37 +1,147 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T15:53:38Z",
+  "updated_at": "2026-12-22T21:28:30Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-22T15:53:38Z",
+      "last_success_at": "2026-12-22T21:28:30Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-22T15:53:38Z",
+      "last_success_at": "2026-12-22T21:28:30Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 35,
-      "last_success_at": "2026-12-22T15:53:38Z",
+      "count": 33,
+      "last_success_at": "2026-12-22T21:28:30Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-22T15:53:38Z",
+      "last_success_at": "2026-12-22T21:28:30Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "27351b0ba3483f604d1e",
+      "source": "ars",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "published_at": "2026-12-22T20:54:28Z",
+      "category": "Tech"
+    },
+    {
+      "id": "b0ec478a0ed1b7d39a49",
+      "source": "ars",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+      "published_at": "2026-12-22T20:30:45Z",
+      "category": "Tech"
+    },
+    {
+      "id": "92ebca32737be76ed381",
+      "source": "ars",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+      "published_at": "2026-12-22T19:55:05Z",
+      "category": "Policy"
+    },
+    {
+      "id": "c1929b9399751e556d3a",
+      "source": "verge",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious…",
+      "image": "",
+      "published_at": "2026-12-22T19:43:10Z",
+      "category": "AI"
+    },
+    {
+      "id": "7d3df71917e709f276a9",
+      "source": "verge",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
+      "image": "",
+      "published_at": "2026-12-22T19:33:44Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "0d34344e30a062dea036",
+      "source": "ars",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
+      "published_at": "2026-12-22T19:30:18Z",
+      "category": "Culture"
+    },
+    {
+      "id": "75b0259a388ae94ce1f7",
+      "source": "wired",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
+      "published_at": "2026-12-22T18:00:43Z",
+      "category": "Security"
+    },
+    {
+      "id": "2e080034b3f644bdcc06",
+      "source": "verge",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of…",
+      "image": "",
+      "published_at": "2026-12-22T17:49:44Z",
+      "category": "Deals"
+    },
+    {
+      "id": "fe638a8af612aa7900d2",
+      "source": "wired",
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "image": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
+      "published_at": "2026-12-22T17:27:10Z",
+      "category": "Business"
+    },
+    {
+      "id": "d8f7ebdb2dbc82182416",
+      "source": "ars",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+      "published_at": "2026-12-22T17:20:26Z",
+      "category": "AI"
+    },
+    {
+      "id": "06cfbbd4fa961ebc7a65",
+      "source": "verge",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking…",
+      "image": "",
+      "published_at": "2026-12-22T16:00:00Z",
+      "category": "Deals"
+    },
     {
       "id": "1cecb984a6ed0e13d29a",
       "source": "ars",
@@ -101,16 +211,6 @@
       "image": "",
       "published_at": "2026-12-22T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "7d3df71917e709f276a9",
-      "source": "verge",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page…",
-      "image": "",
-      "published_at": "2026-12-22T13:07:33Z",
-      "category": "Gaming"
     },
     {
       "id": "aa7dc69a8c2b424d4478",
@@ -943,36 +1043,6 @@
       "category": "Gear"
     },
     {
-      "id": "1ce832be112306388480",
-      "source": "wired",
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-      "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-      "image": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg",
-      "published_at": "2026-12-19T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "cc81da4fc85fa2104378",
-      "source": "wired",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-      "published_at": "2026-12-19T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "0353d42abf96febe0d5e",
-      "source": "verge",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The…",
-      "image": "",
-      "published_at": "2026-12-18T23:47:42Z",
-      "category": "Chrome"
-    },
-    {
       "id": "82621035e7cd7bd1b3b6",
       "source": "ars",
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -983,16 +1053,6 @@
       "category": "Science"
     },
     {
-      "id": "ddaf4a55723516beb88d",
-      "source": "verge",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up…",
-      "image": "",
-      "published_at": "2026-12-18T23:04:08Z",
-      "category": "AI"
-    },
-    {
       "id": "ff4f1df41d0770fde39a",
       "source": "ars",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -1001,16 +1061,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "published_at": "2026-12-18T22:55:08Z",
       "category": "Biz & IT"
-    },
-    {
-      "id": "60b24ecfcc5f895b563b",
-      "source": "verge",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
-      "image": "",
-      "published_at": "2026-12-18T22:37:33Z",
-      "category": "AI"
     },
     {
       "id": "d08e4cac0ab1ef256160",
@@ -1123,16 +1173,6 @@
       "category": "AI"
     },
     {
-      "id": "5d21ef93bafc103ccc8a",
-      "source": "ars",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "summary": "Is one-handed use obsolete?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
-      "published_at": "2026-12-18T15:47:52Z",
-      "category": "Features"
-    },
-    {
       "id": "6a29d0d9897209336339",
       "source": "mit",
       "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -1141,16 +1181,6 @@
       "image": "",
       "published_at": "2026-12-18T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "1be8145cb5930527f8be",
-      "source": "ars",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-      "published_at": "2026-12-18T12:00:01Z",
-      "category": "Space"
     },
     {
       "id": "f889d04f0febae65e291",
@@ -1171,36 +1201,6 @@
       "image": "",
       "published_at": "2026-12-18T10:00:00Z",
       "category": "Climate change and energy"
-    },
-    {
-      "id": "d0f932a43cf550d7b2ee",
-      "source": "ars",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "published_at": "2026-12-17T21:45:45Z",
-      "category": "AI"
-    },
-    {
-      "id": "34382c819b6b77a90a77",
-      "source": "ars",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
-      "published_at": "2026-12-17T20:51:14Z",
-      "category": "Science"
-    },
-    {
-      "id": "f867806e9d4f79cd429a",
-      "source": "ars",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
-      "published_at": "2026-12-17T19:51:27Z",
-      "category": "Tech"
     },
     {
       "id": "814e034fd72c01f1d20b",
@@ -1441,26 +1441,6 @@
       "image": "",
       "published_at": "2026-12-09T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "32828bfdaf0ef1f3e093",
-      "source": "mit",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created…",
-      "image": "",
-      "published_at": "2026-12-08T17:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "db28b0ccb0f9a411a4bf",
-      "source": "mit",
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "summary": "",
-      "image": "",
-      "published_at": "2026-12-08T15:54:39Z",
-      "category": ""
     }
   ]
 }

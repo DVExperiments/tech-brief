@@ -1,37 +1,187 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T18:58:28Z",
+  "updated_at": "2026-12-22T01:26:59Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T18:58:27Z",
+      "last_success_at": "2026-12-22T01:26:59Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T18:58:27Z",
+      "last_success_at": "2026-12-22T01:26:59Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-21T18:58:27Z",
+      "count": 34,
+      "last_success_at": "2026-12-22T01:26:59Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-21T18:58:28Z",
+      "last_success_at": "2026-12-22T01:26:59Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "e97366ca0bb8600dae88",
+      "source": "verge",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
+      "image": "",
+      "published_at": "2026-12-21T23:05:26Z",
+      "category": "AI"
+    },
+    {
+      "id": "1a917d76b45b6bd05b9c",
+      "source": "verge",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal…",
+      "image": "",
+      "published_at": "2026-12-21T22:37:01Z",
+      "category": "Analysis"
+    },
+    {
+      "id": "1bc4ff7b5c04e6edd9da",
+      "source": "ars",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "published_at": "2026-12-21T22:11:56Z",
+      "category": "Tech"
+    },
+    {
+      "id": "4b2ba07e06e1ac427d5c",
+      "source": "wired",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+      "published_at": "2026-12-21T21:52:38Z",
+      "category": "Business"
+    },
+    {
+      "id": "eb106d713208b6b1f5c2",
+      "source": "ars",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+      "published_at": "2026-12-21T21:44:38Z",
+      "category": "AI"
+    },
+    {
+      "id": "5b2aef0b107e2ef63d71",
+      "source": "verge",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto…",
+      "image": "",
+      "published_at": "2026-12-21T21:42:20Z",
+      "category": "AMD"
+    },
+    {
+      "id": "dc6b753c94475f4a7e33",
+      "source": "ars",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-1152x648-1797796817.jpg",
+      "published_at": "2026-12-21T21:31:05Z",
+      "category": "Culture"
+    },
+    {
+      "id": "f61aaaa68ea0b3b1747d",
+      "source": "ars",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
+      "published_at": "2026-12-21T21:08:03Z",
+      "category": "AI"
+    },
+    {
+      "id": "0b6679e09e75f100893f",
+      "source": "verge",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending…",
+      "image": "",
+      "published_at": "2026-12-21T20:50:41Z",
+      "category": "NASA"
+    },
+    {
+      "id": "87df3816e2bcb2e5d7d6",
+      "source": "ars",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
+      "published_at": "2026-12-21T20:29:59Z",
+      "category": "AI"
+    },
+    {
+      "id": "2ec6f409da95ad96f3f0",
+      "source": "wired",
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
+      "published_at": "2026-12-21T20:15:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "bad0ee9ccd4bc6e57b48",
+      "source": "mit",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific…",
+      "image": "",
+      "published_at": "2026-12-21T19:26:41Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "2ce7ecb1ef0b5eff4761",
+      "source": "ars",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
+      "published_at": "2026-12-21T19:11:18Z",
+      "category": "Space"
+    },
+    {
+      "id": "9377ef779b3f5bafc7b0",
+      "source": "ars",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
+      "published_at": "2026-12-21T19:08:04Z",
+      "category": "Policy"
+    },
+    {
+      "id": "dad9f694e41e94961444",
+      "source": "verge",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model…",
+      "image": "",
+      "published_at": "2026-12-21T19:00:00Z",
+      "category": "AI"
+    },
     {
       "id": "37aa93b074069571e2b5",
       "source": "wired",
@@ -933,16 +1083,6 @@
       "category": "Gadgets"
     },
     {
-      "id": "342091754646b78c3d4a",
-      "source": "verge",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future…",
-      "image": "",
-      "published_at": "2026-12-18T12:00:00Z",
-      "category": "Autonomous Cars"
-    },
-    {
       "id": "c2f1c9e23ac62a44b4ff",
       "source": "wired",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
@@ -951,36 +1091,6 @@
       "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/master/pass/Duolingo-Mass-Exodus-Business.jpg",
       "published_at": "2026-12-18T12:00:00Z",
       "category": "Culture"
-    },
-    {
-      "id": "f36efb26bfa23be65fe9",
-      "source": "verge",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term…",
-      "image": "",
-      "published_at": "2026-12-18T11:55:56Z",
-      "category": "Business"
-    },
-    {
-      "id": "67c4e047524efb9d2d91",
-      "source": "wired",
-      "title": "The Best Internet and Cell Phone Bundles (2026)",
-      "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-      "summary": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
-      "image": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg",
-      "published_at": "2026-12-18T11:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "ad4ebe0216470c7af830",
-      "source": "wired",
-      "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
-      "url": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
-      "summary": "Sand and water have more in common than you may think.",
-      "image": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg",
-      "published_at": "2026-12-18T11:30:00Z",
-      "category": "Science"
     },
     {
       "id": "f889d04f0febae65e291",
@@ -1001,36 +1111,6 @@
       "image": "",
       "published_at": "2026-12-18T10:00:00Z",
       "category": "Climate change and energy"
-    },
-    {
-      "id": "ec5815e91108e72e0484",
-      "source": "verge",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with…",
-      "image": "",
-      "published_at": "2026-12-18T02:01:55Z",
-      "category": "AI"
-    },
-    {
-      "id": "2accabdf24090335ca50",
-      "source": "verge",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon…",
-      "image": "",
-      "published_at": "2026-12-17T23:52:44Z",
-      "category": "Amazon"
-    },
-    {
-      "id": "6b032e59231021e4bd30",
-      "source": "verge",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company…",
-      "image": "",
-      "published_at": "2026-12-17T23:05:35Z",
-      "category": "CES"
     },
     {
       "id": "d0f932a43cf550d7b2ee",
@@ -1103,36 +1183,6 @@
       "category": "Reviews"
     },
     {
-      "id": "2d90200b76fad35b42a8",
-      "source": "ars",
-      "title": "Caution: That typeface could be hazardous to your driving",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-      "published_at": "2026-12-17T17:03:13Z",
-      "category": "Cars"
-    },
-    {
-      "id": "3cc6470841522170a563",
-      "source": "ars",
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
-      "published_at": "2026-12-17T16:51:38Z",
-      "category": "Policy"
-    },
-    {
-      "id": "fa58a875b800dfef262b",
-      "source": "ars",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-      "published_at": "2026-12-17T14:10:45Z",
-      "category": "Tech"
-    },
-    {
       "id": "13ae458a9a17c3efafe4",
       "source": "mit",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
@@ -1141,36 +1191,6 @@
       "image": "",
       "published_at": "2026-12-17T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "5962ce2ec3aa0998d095",
-      "source": "ars",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
-      "published_at": "2026-12-17T13:00:01Z",
-      "category": "Science"
-    },
-    {
-      "id": "6c549d61d57e8c935cb5",
-      "source": "ars",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
-      "published_at": "2026-12-17T12:15:24Z",
-      "category": "Space"
-    },
-    {
-      "id": "edf110d18d0bea65c5ef",
-      "source": "ars",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
-      "published_at": "2026-12-17T12:00:05Z",
-      "category": "AI"
     },
     {
       "id": "fd21c35eab4c9440aabf",
@@ -1191,16 +1211,6 @@
       "image": "",
       "published_at": "2026-12-17T09:40:09Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "b8149cff4a26fe69ec12",
-      "source": "ars",
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
-      "published_at": "2026-12-16T19:46:55Z",
-      "category": "Tech"
     },
     {
       "id": "ee02d9732d0ebda1e4d0",

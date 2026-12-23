@@ -1,37 +1,187 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:48:09Z",
+  "updated_at": "2026-12-23T21:19:57Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T15:48:09Z",
+      "last_success_at": "2026-12-23T21:19:57Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T15:48:09Z",
+      "last_success_at": "2026-12-23T21:19:57Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 32,
-      "last_success_at": "2026-12-23T15:48:09Z",
+      "count": 35,
+      "last_success_at": "2026-12-23T21:19:57Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T15:48:09Z",
+      "last_success_at": "2026-12-23T21:19:57Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "a11a6c2a6defd5e6ce97",
+      "source": "verge",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from…",
+      "image": "",
+      "published_at": "2026-12-23T21:09:22Z",
+      "category": "Autonomous Cars"
+    },
+    {
+      "id": "10084b0f4d2a5f6e2b28",
+      "source": "ars",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+      "published_at": "2026-12-23T21:00:50Z",
+      "category": "Space"
+    },
+    {
+      "id": "a4a5f1d9eeaaab57ad4c",
+      "source": "ars",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
+      "published_at": "2026-12-23T19:00:10Z",
+      "category": "Science"
+    },
+    {
+      "id": "579360084457d85c79d1",
+      "source": "verge",
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now…",
+      "image": "",
+      "published_at": "2026-12-23T18:47:35Z",
+      "category": "Deals"
+    },
+    {
+      "id": "c769c548a9e071227ed4",
+      "source": "ars",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
+      "published_at": "2026-12-23T18:30:32Z",
+      "category": "AI"
+    },
+    {
+      "id": "49392162c752e4491875",
+      "source": "ars",
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "published_at": "2026-12-23T17:50:51Z",
+      "category": "Science"
+    },
+    {
+      "id": "a1382b062ae43e3e09fc",
+      "source": "ars",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+      "published_at": "2026-12-23T17:22:03Z",
+      "category": "AI"
+    },
+    {
+      "id": "c84573d5ca46357a9910",
+      "source": "ars",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "summary": "Users can opt out of recommendations.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "published_at": "2026-12-23T17:20:38Z",
+      "category": "Tech"
+    },
+    {
+      "id": "d49025073dc5cb73a81a",
+      "source": "mit",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be…",
+      "image": "",
+      "published_at": "2026-12-23T17:00:00Z",
+      "category": "Climate change and energy"
+    },
+    {
+      "id": "c2059762cb087732a6ce",
+      "source": "mit",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making…",
+      "image": "",
+      "published_at": "2026-12-23T17:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "347b8df3f6b7f2a42342",
+      "source": "mit",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son…",
+      "image": "",
+      "published_at": "2026-12-23T17:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
+      "id": "b60a696b1cd105e29dd6",
+      "source": "verge",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week…",
+      "image": "",
+      "published_at": "2026-12-23T16:46:55Z",
+      "category": "CES"
+    },
+    {
+      "id": "da4123b07a607a89144f",
+      "source": "verge",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
+      "image": "",
+      "published_at": "2026-12-23T16:07:21Z",
+      "category": "AI"
+    },
+    {
+      "id": "31cadd8e23513fc97c6d",
+      "source": "ars",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "published_at": "2026-12-23T16:01:07Z",
+      "category": "AI"
+    },
+    {
+      "id": "564c632d983fec065648",
+      "source": "verge",
+      "title": "2026, shipped",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So…",
+      "image": "",
+      "published_at": "2026-12-23T16:00:00Z",
+      "category": "Verge Product Updates"
+    },
     {
       "id": "5e419616ae3e1f51002a",
       "source": "ars",
@@ -55,7 +205,7 @@
     {
       "id": "06220e10acbaa632f960",
       "source": "verge",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
       "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
       "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo…",
       "image": "",
@@ -903,16 +1053,6 @@
       "category": "Cars"
     },
     {
-      "id": "b0fbead34f6f4c99e895",
-      "source": "verge",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program…",
-      "image": "",
-      "published_at": "2026-12-21T15:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "99b27750512c33d1220a",
       "source": "ars",
       "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
@@ -921,16 +1061,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
       "published_at": "2026-12-21T14:41:07Z",
       "category": "Health"
-    },
-    {
-      "id": "991b955b2890eb8e5265",
-      "source": "verge",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved…",
-      "image": "",
-      "published_at": "2026-12-21T14:00:00Z",
-      "category": "AI"
     },
     {
       "id": "8a172203b2038e37fea9",
@@ -953,16 +1083,6 @@
       "category": "AI"
     },
     {
-      "id": "de9d4864ce587c854a4f",
-      "source": "verge",
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine…",
-      "image": "",
-      "published_at": "2026-12-21T12:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "06d71d9dc62e972e6db7",
       "source": "wired",
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
@@ -971,16 +1091,6 @@
       "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
       "published_at": "2026-12-21T12:00:00Z",
       "category": "Culture"
-    },
-    {
-      "id": "02aa599ef699c5d9e51e",
-      "source": "verge",
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently…",
-      "image": "",
-      "published_at": "2026-12-21T11:53:59Z",
-      "category": "Entertainment"
     },
     {
       "id": "9fefab1ad37ee3e42af2",
@@ -1093,16 +1203,6 @@
       "category": "Humans and technology"
     },
     {
-      "id": "0ecc959e161fae6a758d",
-      "source": "verge",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
-      "image": "",
-      "published_at": "2026-12-21T02:03:04Z",
-      "category": "AI"
-    },
-    {
       "id": "cbc6b7e21aec3c751f09",
       "source": "ars",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
@@ -1121,76 +1221,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "published_at": "2026-12-19T21:46:30Z",
       "category": "Culture"
-    },
-    {
-      "id": "abb342db230d4116bcc6",
-      "source": "ars",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-      "published_at": "2026-12-19T12:15:32Z",
-      "category": "Policy"
-    },
-    {
-      "id": "82621035e7cd7bd1b3b6",
-      "source": "ars",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
-      "published_at": "2026-12-18T23:23:02Z",
-      "category": "Science"
-    },
-    {
-      "id": "ff4f1df41d0770fde39a",
-      "source": "ars",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
-      "published_at": "2026-12-18T22:55:08Z",
-      "category": "Biz & IT"
-    },
-    {
-      "id": "d08e4cac0ab1ef256160",
-      "source": "ars",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
-      "published_at": "2026-12-18T21:59:31Z",
-      "category": "AI"
-    },
-    {
-      "id": "7c2b73a5d126e6feb096",
-      "source": "ars",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
-      "published_at": "2026-12-18T21:06:44Z",
-      "category": "Space"
-    },
-    {
-      "id": "cf4713a9de356c26cc5c",
-      "source": "ars",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-      "published_at": "2026-12-18T20:48:59Z",
-      "category": "Security"
-    },
-    {
-      "id": "33b7e7a10bbbdc1ce51e",
-      "source": "ars",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
-      "published_at": "2026-12-18T19:40:03Z",
-      "category": "Science"
     },
     {
       "id": "6a29d0d9897209336339",

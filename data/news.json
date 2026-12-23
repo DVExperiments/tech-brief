@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:46:25Z",
+  "updated_at": "2026-12-23T07:54:48Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T01:46:25Z",
+      "last_success_at": "2026-12-23T07:54:48Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T01:46:25Z",
+      "last_success_at": "2026-12-23T07:54:48Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-23T01:46:25Z",
+      "last_success_at": "2026-12-23T07:54:48Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T01:46:25Z",
+      "last_success_at": "2026-12-23T07:54:48Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "bc937c8dd22c98c7e68a",
+      "source": "wired",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+      "published_at": "2026-12-23T07:00:00Z",
+      "category": "Security"
+    },
     {
       "id": "43714a3e16b1fdc0604b",
       "source": "ars",
@@ -1050,16 +1060,6 @@
       "summary": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
       "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/master/pass/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
       "published_at": "2026-12-19T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "849f539a631942e3be04",
-      "source": "wired",
-      "title": "Best AT&T Plan (2026): From Value to Elite",
-      "url": "https://www.wired.com/story/best-atandt-plan/",
-      "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
-      "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
-      "published_at": "2026-12-19T11:30:00Z",
       "category": "Gear"
     },
     {

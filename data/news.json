@@ -1,37 +1,57 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:19:57Z",
+  "updated_at": "2026-12-24T01:56:31Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T21:19:57Z",
+      "last_success_at": "2026-12-24T01:56:31Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T21:19:57Z",
+      "last_success_at": "2026-12-24T01:56:31Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 35,
-      "last_success_at": "2026-12-23T21:19:57Z",
+      "last_success_at": "2026-12-24T01:56:31Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-23T21:19:57Z",
+      "last_success_at": "2026-12-24T01:56:31Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "d03b6b034a907e7fb93c",
+      "source": "ars",
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "published_at": "2026-12-23T23:10:59Z",
+      "category": "Culture"
+    },
+    {
+      "id": "e137cb681c36f91c81e4",
+      "source": "verge",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some…",
+      "image": "",
+      "published_at": "2026-12-23T21:40:44Z",
+      "category": "News"
+    },
     {
       "id": "a11a6c2a6defd5e6ce97",
       "source": "verge",
@@ -1033,16 +1053,6 @@
       "category": "Gadgets"
     },
     {
-      "id": "bfb8bfe76ade42339fb5",
-      "source": "verge",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in…",
-      "image": "",
-      "published_at": "2026-12-21T15:42:24Z",
-      "category": "Deals"
-    },
-    {
       "id": "c37b0fdcf29ebcbae734",
       "source": "ars",
       "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
@@ -1211,16 +1221,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "published_at": "2026-12-20T12:05:36Z",
       "category": "Science"
-    },
-    {
-      "id": "8726340426e48f266ec0",
-      "source": "ars",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-      "published_at": "2026-12-19T21:46:30Z",
-      "category": "Culture"
     },
     {
       "id": "6a29d0d9897209336339",

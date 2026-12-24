@@ -1,37 +1,57 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:30:25Z",
+  "updated_at": "2026-12-24T21:35:16Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T16:30:25Z",
+      "last_success_at": "2026-12-24T21:35:15Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T16:30:25Z",
+      "last_success_at": "2026-12-24T21:35:15Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 33,
-      "last_success_at": "2026-12-24T16:30:25Z",
+      "last_success_at": "2026-12-24T21:35:16Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T16:30:25Z",
+      "last_success_at": "2026-12-24T21:35:16Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "dc22b86faa7456c411a8",
+      "source": "ars",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+      "published_at": "2026-12-24T18:44:38Z",
+      "category": "Culture"
+    },
+    {
+      "id": "2d9d460108cb245c24ab",
+      "source": "verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
+      "image": "",
+      "published_at": "2026-12-24T18:00:00Z",
+      "category": "AI"
+    },
     {
       "id": "30a631e7c1d473b22713",
       "source": "verge",
@@ -1013,16 +1033,6 @@
       "category": "Space"
     },
     {
-      "id": "e97366ca0bb8600dae88",
-      "source": "verge",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…",
-      "image": "",
-      "published_at": "2026-12-21T23:05:26Z",
-      "category": "AI"
-    },
-    {
       "id": "1bc4ff7b5c04e6edd9da",
       "source": "ars",
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -1160,16 +1170,6 @@
       "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
       "published_at": "2026-12-21T16:00:33Z",
-      "category": "Cars"
-    },
-    {
-      "id": "c37b0fdcf29ebcbae734",
-      "source": "ars",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
-      "published_at": "2026-12-21T15:19:10Z",
       "category": "Cars"
     },
     {

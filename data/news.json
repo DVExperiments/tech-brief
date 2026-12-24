@@ -1,41 +1,221 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T01:56:31Z",
+  "updated_at": "2026-12-24T16:30:25Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T01:56:31Z",
+      "last_success_at": "2026-12-24T16:30:25Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T01:56:31Z",
+      "last_success_at": "2026-12-24T16:30:25Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 35,
-      "last_success_at": "2026-12-24T01:56:31Z",
+      "count": 33,
+      "last_success_at": "2026-12-24T16:30:25Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T01:56:31Z",
+      "last_success_at": "2026-12-24T16:30:25Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
     {
+      "id": "30a631e7c1d473b22713",
+      "source": "verge",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly…",
+      "image": "",
+      "published_at": "2026-12-24T15:30:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "b03c2a21b43538308ed2",
+      "source": "ars",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "published_at": "2026-12-24T15:00:23Z",
+      "category": "Science"
+    },
+    {
+      "id": "da1b981f247e77d7ec16",
+      "source": "verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted…",
+      "image": "",
+      "published_at": "2026-12-24T13:08:03Z",
+      "category": "AI"
+    },
+    {
+      "id": "3acb3b0edd92bf1ed45c",
+      "source": "ars",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "published_at": "2026-12-24T13:00:41Z",
+      "category": "Features"
+    },
+    {
+      "id": "4044cb41e6423a3c82b2",
+      "source": "verge",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful…",
+      "image": "",
+      "published_at": "2026-12-24T13:00:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "ffd5c1133b6b507b0f58",
+      "source": "verge",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
+      "image": "",
+      "published_at": "2026-12-24T12:34:55Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "89fcfb017c96e83054f5",
+      "source": "ars",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+      "published_at": "2026-12-24T12:00:10Z",
+      "category": "Features"
+    },
+    {
+      "id": "79e9b52288b6e42c935c",
+      "source": "verge",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no…",
+      "image": "",
+      "published_at": "2026-12-24T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "3a5990b3914ca8038c7c",
+      "source": "wired",
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
+      "published_at": "2026-12-24T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7d7d4b3f7f9230e1621e",
+      "source": "verge",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones…",
+      "image": "",
+      "published_at": "2026-12-24T11:27:03Z",
+      "category": "Cameras"
+    },
+    {
+      "id": "e930e5cccd729a51d89d",
+      "source": "wired",
+      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
+      "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
+      "published_at": "2026-12-24T11:02:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "d9dfc549ebacc6dbcb80",
+      "source": "wired",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
+      "published_at": "2026-12-24T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "946dd902bbef18ecd3f3",
+      "source": "wired",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
+      "published_at": "2026-12-24T11:00:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "32e3c1d8f50a49b3b12e",
+      "source": "verge",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed…",
+      "image": "",
+      "published_at": "2026-12-24T10:50:37Z",
+      "category": "AI"
+    },
+    {
+      "id": "eb2515d7bd59f92d7761",
+      "source": "wired",
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "url": "https://www.wired.com/review/klh-audio-model-four/",
+      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
+      "image": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
+      "published_at": "2026-12-24T10:45:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "b19a8846e06f4454af6c",
+      "source": "wired",
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "url": "https://www.wired.com/review/pebble-index-01/",
+      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "image": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/master/pass/DSC_0808.jpg",
+      "published_at": "2026-12-24T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "9eb1fcf2ea9c763532cf",
+      "source": "wired",
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+      "image": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
+      "published_at": "2026-12-24T10:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "62f7a86ea8987a5b3bf5",
+      "source": "mit",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI…",
+      "image": "",
+      "published_at": "2026-12-24T10:00:00Z",
+      "category": "Artificial intelligence"
+    },
+    {
       "id": "d03b6b034a907e7fb93c",
       "source": "ars",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
@@ -843,16 +1023,6 @@
       "category": "AI"
     },
     {
-      "id": "1a917d76b45b6bd05b9c",
-      "source": "verge",
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal…",
-      "image": "",
-      "published_at": "2026-12-21T22:37:01Z",
-      "category": "Analysis"
-    },
-    {
       "id": "1bc4ff7b5c04e6edd9da",
       "source": "ars",
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -883,16 +1053,6 @@
       "category": "AI"
     },
     {
-      "id": "5b2aef0b107e2ef63d71",
-      "source": "verge",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto…",
-      "image": "",
-      "published_at": "2026-12-21T21:42:20Z",
-      "category": "AMD"
-    },
-    {
       "id": "dc6b753c94475f4a7e33",
       "source": "ars",
       "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
@@ -911,16 +1071,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
       "published_at": "2026-12-21T21:08:03Z",
       "category": "AI"
-    },
-    {
-      "id": "0b6679e09e75f100893f",
-      "source": "verge",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending…",
-      "image": "",
-      "published_at": "2026-12-21T20:50:41Z",
-      "category": "NASA"
     },
     {
       "id": "87df3816e2bcb2e5d7d6",
@@ -973,16 +1123,6 @@
       "category": "Policy"
     },
     {
-      "id": "dad9f694e41e94961444",
-      "source": "verge",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model…",
-      "image": "",
-      "published_at": "2026-12-21T19:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "37aa93b074069571e2b5",
       "source": "wired",
       "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
@@ -991,26 +1131,6 @@
       "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
       "published_at": "2026-12-21T18:11:26Z",
       "category": "Politics"
-    },
-    {
-      "id": "eacd611fa5644e670110",
-      "source": "verge",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest…",
-      "image": "",
-      "published_at": "2026-12-21T17:57:29Z",
-      "category": "Deals"
-    },
-    {
-      "id": "08815228adaa464a0ffb",
-      "source": "verge",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data…",
-      "image": "",
-      "published_at": "2026-12-21T17:22:16Z",
-      "category": "Crypto"
     },
     {
       "id": "a4fe8cb4b5a76b92c306",
@@ -1043,16 +1163,6 @@
       "category": "Cars"
     },
     {
-      "id": "933e8f7c67d33ae0056f",
-      "source": "verge",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's…",
-      "image": "",
-      "published_at": "2026-12-21T15:45:26Z",
-      "category": "Gadgets"
-    },
-    {
       "id": "c37b0fdcf29ebcbae734",
       "source": "ars",
       "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
@@ -1063,16 +1173,6 @@
       "category": "Cars"
     },
     {
-      "id": "99b27750512c33d1220a",
-      "source": "ars",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
-      "published_at": "2026-12-21T14:41:07Z",
-      "category": "Health"
-    },
-    {
       "id": "8a172203b2038e37fea9",
       "source": "mit",
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
@@ -1081,16 +1181,6 @@
       "image": "",
       "published_at": "2026-12-21T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "ef8e6b9d7f5986a2fa38",
-      "source": "ars",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-      "published_at": "2026-12-21T12:00:51Z",
-      "category": "AI"
     },
     {
       "id": "06d71d9dc62e972e6db7",
@@ -1133,76 +1223,6 @@
       "category": "Science"
     },
     {
-      "id": "f1f00e239422d9e87331",
-      "source": "wired",
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "96b874b4999462c7753f",
-      "source": "wired",
-      "title": "Rich People Can’t Buy Elections Like They Used To",
-      "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-      "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-      "image": "https://media.wired.com/photos/6b1c85e239ff833ce1938f2e/master/pass/Cant-Buy-An-Election-04.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Politics"
-    },
-    {
-      "id": "bf13dc1ed26f1038d7db",
-      "source": "wired",
-      "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-      "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-      "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-      "image": "https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "624df9d5cf0413f67668",
-      "source": "wired",
-      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "image": "https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Security"
-    },
-    {
-      "id": "d0f4845a624ed9a5c8fc",
-      "source": "wired",
-      "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-      "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
-      "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
-      "image": "https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "0a79f0be9d6a0df85272",
-      "source": "wired",
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
-      "published_at": "2026-12-21T10:45:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "a438e3b5309831c77de7",
-      "source": "wired",
-      "title": "How to Get the Best AT&T Trade-In Deal",
-      "url": "https://www.wired.com/story/best-att-trade-in-deals/",
-      "summary": "We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.",
-      "image": "https://media.wired.com/photos/6b25c37536950ba23cf032d2/master/pass/Review--Google-Pixel-11-Pro-and-Pixel-11-Pro-XL.jpg",
-      "published_at": "2026-12-21T10:30:00Z",
-      "category": "Gear / Products / Phones"
-    },
-    {
       "id": "3c7589f93a8f709d9c6e",
       "source": "mit",
       "title": "The six worst technologies of 2026",
@@ -1211,16 +1231,6 @@
       "image": "",
       "published_at": "2026-12-21T10:00:00Z",
       "category": "Humans and technology"
-    },
-    {
-      "id": "cbc6b7e21aec3c751f09",
-      "source": "ars",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
-      "published_at": "2026-12-20T12:05:36Z",
-      "category": "Science"
     },
     {
       "id": "6a29d0d9897209336339",
@@ -1431,36 +1441,6 @@
       "image": "",
       "published_at": "2026-12-11T10:00:00Z",
       "category": "Biotechnology and health"
-    },
-    {
-      "id": "af964e40c99bfa7124f3",
-      "source": "mit",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In…",
-      "image": "",
-      "published_at": "2026-12-10T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "8e0c2cf5af6ca0db19cc",
-      "source": "mit",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all…",
-      "image": "",
-      "published_at": "2026-12-10T11:00:00Z",
-      "category": "Climate change and energy"
-    },
-    {
-      "id": "dabe10ab59287fffa713",
-      "source": "mit",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall…",
-      "image": "",
-      "published_at": "2026-12-10T10:00:00Z",
-      "category": "Roundtables"
     }
   ]
 }

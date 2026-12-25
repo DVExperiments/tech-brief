@@ -1,37 +1,147 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:35:16Z",
+  "updated_at": "2026-12-25T16:36:01Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T21:35:15Z",
+      "last_success_at": "2026-12-25T16:36:01Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T21:35:15Z",
+      "last_success_at": "2026-12-25T16:36:01Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 33,
-      "last_success_at": "2026-12-24T21:35:16Z",
+      "count": 31,
+      "last_success_at": "2026-12-25T16:36:01Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-24T21:35:16Z",
+      "last_success_at": "2026-12-25T16:36:01Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "a9c180b33aaa817b413e",
+      "source": "verge",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had…",
+      "image": "",
+      "published_at": "2026-12-25T13:00:00Z",
+      "category": "Instagram"
+    },
+    {
+      "id": "47915139b5a8e8f006ac",
+      "source": "verge",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
+      "image": "",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "f520403d36e552577215",
+      "source": "verge",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will…",
+      "image": "",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "Cars"
+    },
+    {
+      "id": "b1730a875123721be641",
+      "source": "wired",
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+      "published_at": "2026-12-25T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "3f27b54173ed6152bdba",
+      "source": "wired",
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "published_at": "2026-12-25T11:15:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f5fe42ee6fc2e1fb6f48",
+      "source": "ars",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "summary": "This holiday season, give the gift of repairability.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+      "published_at": "2026-12-25T11:00:28Z",
+      "category": "Tech"
+    },
+    {
+      "id": "345d9bb8279eb06bd537",
+      "source": "wired",
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+      "published_at": "2026-12-25T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7d8d3d9eafa4e95e6ee9",
+      "source": "wired",
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "published_at": "2026-12-25T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "fddb7e171fedea49b09a",
+      "source": "wired",
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "published_at": "2026-12-25T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "eb1a9eec716b5e966000",
+      "source": "wired",
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
+      "published_at": "2026-12-25T10:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "26e9f2debe5a75b56185",
+      "source": "mit",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in…",
+      "image": "",
+      "published_at": "2026-12-25T10:00:00Z",
+      "category": "Climate change and energy"
+    },
     {
       "id": "dc22b86faa7456c411a8",
       "source": "ars",
@@ -883,16 +993,6 @@
       "category": "Apps"
     },
     {
-      "id": "8701674c096a57096cc0",
-      "source": "verge",
-      "title": "The danger in Surprise",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student…",
-      "image": "",
-      "published_at": "2026-12-22T12:30:00Z",
-      "category": "Policy"
-    },
-    {
       "id": "3777469a684991b7b068",
       "source": "wired",
       "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
@@ -901,16 +1001,6 @@
       "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
       "published_at": "2026-12-22T12:30:00Z",
       "category": "Gear"
-    },
-    {
-      "id": "0bc0281a70909e896f27",
-      "source": "verge",
-      "title": "The smart home in 2026 was all talk",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out…",
-      "image": "",
-      "published_at": "2026-12-22T12:00:00Z",
-      "category": "Amazon"
     },
     {
       "id": "647fdcf16fc762cc812f",
@@ -971,16 +1061,6 @@
       "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
       "published_at": "2026-12-22T10:45:00Z",
       "category": "Gear"
-    },
-    {
-      "id": "83bf145753ee365f5dcd",
-      "source": "verge",
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and…",
-      "image": "",
-      "published_at": "2026-12-22T10:41:22Z",
-      "category": "AI"
     },
     {
       "id": "c950d82b6771f804a526",
@@ -1133,16 +1213,6 @@
       "category": "Policy"
     },
     {
-      "id": "37aa93b074069571e2b5",
-      "source": "wired",
-      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-      "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
-      "published_at": "2026-12-21T18:11:26Z",
-      "category": "Politics"
-    },
-    {
       "id": "a4fe8cb4b5a76b92c306",
       "source": "ars",
       "title": "We may have spotted a cluster of the Universe's first stars",
@@ -1153,26 +1223,6 @@
       "category": "Science"
     },
     {
-      "id": "3f091e129c40a7fb3fd8",
-      "source": "wired",
-      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-      "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
-      "published_at": "2026-12-21T16:23:31Z",
-      "category": "Security"
-    },
-    {
-      "id": "ffc2f15585111cb4f30f",
-      "source": "ars",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
-      "published_at": "2026-12-21T16:00:33Z",
-      "category": "Cars"
-    },
-    {
       "id": "8a172203b2038e37fea9",
       "source": "mit",
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
@@ -1181,46 +1231,6 @@
       "image": "",
       "published_at": "2026-12-21T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "06d71d9dc62e972e6db7",
-      "source": "wired",
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
-      "published_at": "2026-12-21T12:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "9fefab1ad37ee3e42af2",
-      "source": "wired",
-      "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-      "url": "https://www.wired.com/story/best-smart-chess-boards/",
-      "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
-      "image": "https://media.wired.com/photos/6a29e83ec33929cf4244d286/master/pass/The-Best-Smart-Chess-Boards.jpg",
-      "published_at": "2026-12-21T11:45:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7239f6afbdc3605a8946",
-      "source": "wired",
-      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-      "url": "https://www.wired.com/story/winter-solstice/",
-      "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
-      "image": "https://media.wired.com/photos/63a0c31c0a562a39f7bea578/master/pass/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg",
-      "published_at": "2026-12-21T11:30:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "74d4de32d5e6b1e2f4f8",
-      "source": "wired",
-      "title": "Why People Hate Data Centers This Time Around",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-      "published_at": "2026-12-21T11:00:00Z",
-      "category": "Science"
     },
     {
       "id": "3c7589f93a8f709d9c6e",
@@ -1411,36 +1421,6 @@
       "image": "",
       "published_at": "2026-12-11T18:23:07Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "56bd4f03426a18e64719",
-      "source": "mit",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial…",
-      "image": "",
-      "published_at": "2026-12-11T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "f987f12d810f2ccb41e4",
-      "source": "mit",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth…",
-      "image": "",
-      "published_at": "2026-12-11T10:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "427117e2daae52afc33f",
-      "source": "mit",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies…",
-      "image": "",
-      "published_at": "2026-12-11T10:00:00Z",
-      "category": "Biotechnology and health"
     }
   ]
 }

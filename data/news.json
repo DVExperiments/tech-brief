@@ -1,37 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T15:17:56Z",
+  "updated_at": "2026-12-27T16:38:55Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-26T15:17:55Z",
+      "last_success_at": "2026-12-27T16:38:55Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-26T15:17:55Z",
+      "last_success_at": "2026-12-27T16:38:55Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 30,
-      "last_success_at": "2026-12-26T15:17:56Z",
+      "last_success_at": "2026-12-27T16:38:55Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-26T15:17:56Z",
+      "last_success_at": "2026-12-27T16:38:55Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "3337195e6abb42744799",
+      "source": "verge",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time…",
+      "image": "",
+      "published_at": "2026-12-27T14:00:00Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "38a57c1b9fd477a3c959",
+      "source": "verge",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car…",
+      "image": "",
+      "published_at": "2026-12-27T12:00:00Z",
+      "category": "Books"
+    },
+    {
+      "id": "d1b3f33e5ecf47b2cea9",
+      "source": "wired",
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
+      "published_at": "2026-12-27T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "11a99f87fdddbe8603bd",
+      "source": "wired",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
+      "published_at": "2026-12-27T11:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "885c115d8339426c216d",
+      "source": "wired",
+      "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "url": "https://www.wired.com/story/best-air-quality-monitors/",
+      "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
+      "published_at": "2026-12-27T11:05:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "d62f5484b2f6f964d583",
+      "source": "wired",
+      "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "image": "https://media.wired.com/photos/6b1bd20f93557a1a801f99a4/master/pass/12082026_Subpoenas-Are-Cool-Now-GIF.gif",
+      "published_at": "2026-12-27T11:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "1abd9ef7cd5831442d4f",
+      "source": "wired",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+      "published_at": "2026-12-27T11:00:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "ccac6cf1fac43f7065bd",
+      "source": "wired",
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+      "image": "https://media.wired.com/photos/6b11edb5d965307d5a4834d8/master/pass/cambio%20clim%C3%A1tico%201754479601.jpg",
+      "published_at": "2026-12-27T10:30:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "848eac239fa45f0bdff7",
+      "source": "wired",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+      "published_at": "2026-12-27T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "4bca9269855041a66f52",
+      "source": "wired",
+      "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+      "url": "https://www.wired.com/story/att-vs-verizon/",
+      "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+      "image": "https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg",
+      "published_at": "2026-12-27T10:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "05d55bbea9024f12b324",
       "source": "verge",
@@ -833,36 +933,6 @@
       "category": "AI"
     },
     {
-      "id": "ad2980a8c7ed0b008c7a",
-      "source": "wired",
-      "title": "Best Dell Laptops and Monitors (2026)",
-      "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
-      "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
-      "image": "https://media.wired.com/photos/6b298d398cb604c47e6d621f/master/pass/dell%2027%20plus%204k%2002.jpg",
-      "published_at": "2026-12-23T10:31:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "4ae98c29b257ac5525ac",
-      "source": "wired",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/master/pass/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
-      "published_at": "2026-12-23T10:30:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "842fa7360183cadd6e4c",
-      "source": "wired",
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "summary": "The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.",
-      "image": "https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg",
-      "published_at": "2026-12-23T10:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "3aa8c2dcf3eb36893c37",
       "source": "mit",
       "title": "This astrophysicist’s techniques could reveal the very first stars",
@@ -871,16 +941,6 @@
       "image": "",
       "published_at": "2026-12-23T10:00:00Z",
       "category": "Space"
-    },
-    {
-      "id": "bc937c8dd22c98c7e68a",
-      "source": "wired",
-      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-      "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-      "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-      "published_at": "2026-12-23T07:00:00Z",
-      "category": "Security"
     },
     {
       "id": "43714a3e16b1fdc0604b",
@@ -973,16 +1033,6 @@
       "category": "Culture"
     },
     {
-      "id": "75b0259a388ae94ce1f7",
-      "source": "wired",
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
-      "published_at": "2026-12-22T18:00:43Z",
-      "category": "Security"
-    },
-    {
       "id": "2e080034b3f644bdcc06",
       "source": "verge",
       "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
@@ -991,16 +1041,6 @@
       "image": "",
       "published_at": "2026-12-22T17:49:44Z",
       "category": "Deals"
-    },
-    {
-      "id": "fe638a8af612aa7900d2",
-      "source": "wired",
-      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
-      "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
-      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
-      "image": "https://media.wired.com/photos/6b22cb72b053d8a02b29c76d/master/pass/Intel-CEO-New-Venture-Fund-Business-2303161917.jpg",
-      "published_at": "2026-12-22T17:27:10Z",
-      "category": "Business"
     },
     {
       "id": "d8f7ebdb2dbc82182416",
@@ -1043,16 +1083,6 @@
       "category": "Gaming"
     },
     {
-      "id": "6f3050839c10b85dd90c",
-      "source": "verge",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge…",
-      "image": "",
-      "published_at": "2026-12-22T14:44:11Z",
-      "category": "Deals"
-    },
-    {
       "id": "9d4b64fec58878b0f45e",
       "source": "ars",
       "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
@@ -1063,16 +1093,6 @@
       "category": "Policy"
     },
     {
-      "id": "196202cb26c51ac59843",
-      "source": "verge",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of…",
-      "image": "",
-      "published_at": "2026-12-22T14:09:36Z",
-      "category": "Entertainment"
-    },
-    {
       "id": "2f74370be1a04a00520b",
       "source": "mit",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -1081,26 +1101,6 @@
       "image": "",
       "published_at": "2026-12-22T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "3777469a684991b7b068",
-      "source": "wired",
-      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
-      "url": "https://www.wired.com/story/the-best-android-tablets/",
-      "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
-      "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
-      "published_at": "2026-12-22T12:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "647fdcf16fc762cc812f",
-      "source": "wired",
-      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
-      "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
-      "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
-      "image": "https://media.wired.com/photos/6b25c1802dbf0de9921ce1ca/master/pass/gear_smart_toilet.jpg",
-      "published_at": "2026-12-22T12:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "0572afb01374a74341bd",

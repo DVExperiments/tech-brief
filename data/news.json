@@ -1,37 +1,277 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:38:55Z",
+  "updated_at": "2026-12-28T19:01:44Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-27T16:38:55Z",
+      "last_success_at": "2026-12-28T19:01:43Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-27T16:38:55Z",
+      "last_success_at": "2026-12-28T19:01:44Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 30,
-      "last_success_at": "2026-12-27T16:38:55Z",
+      "count": 29,
+      "last_success_at": "2026-12-28T19:01:44Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-27T16:38:55Z",
+      "last_success_at": "2026-12-28T19:01:44Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "39f157af9a70b99db227",
+      "source": "verge",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling…",
+      "image": "",
+      "published_at": "2026-12-28T17:16:06Z",
+      "category": "Deals"
+    },
+    {
+      "id": "d88ab6b4869eafcd744c",
+      "source": "ars",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
+      "published_at": "2026-12-28T17:05:07Z",
+      "category": "Science"
+    },
+    {
+      "id": "ee78df9681ae95d7bbb8",
+      "source": "wired",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
+      "published_at": "2026-12-28T16:53:15Z",
+      "category": "Politics"
+    },
+    {
+      "id": "8e7d0024d355c202259c",
+      "source": "verge",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a…",
+      "image": "",
+      "published_at": "2026-12-28T15:46:39Z",
+      "category": "News"
+    },
+    {
+      "id": "11aa8ed264f8486afb5f",
+      "source": "verge",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump…",
+      "image": "",
+      "published_at": "2026-12-28T15:13:10Z",
+      "category": "AI"
+    },
+    {
+      "id": "6945fb15116420725c45",
+      "source": "ars",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+      "published_at": "2026-12-28T15:13:05Z",
+      "category": "Science"
+    },
+    {
+      "id": "65231f11e6d391d6fd4e",
+      "source": "ars",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
+      "published_at": "2026-12-28T14:00:34Z",
+      "category": "Science"
+    },
+    {
+      "id": "2ea4588f4466696edcd7",
+      "source": "verge",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my…",
+      "image": "",
+      "published_at": "2026-12-28T14:00:00Z",
+      "category": "Amazon"
+    },
+    {
+      "id": "8dbb3a01ce6ee378f0ad",
+      "source": "ars",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "published_at": "2026-12-28T13:00:38Z",
+      "category": "AI"
+    },
+    {
+      "id": "99ffd1e06ccce55a8e7e",
+      "source": "verge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is…",
+      "image": "",
+      "published_at": "2026-12-28T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "eec2fd0f795d05099be3",
+      "source": "verge",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have…",
+      "image": "",
+      "published_at": "2026-12-28T12:30:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "2fc4e9f51e287bbdbcd9",
+      "source": "ars",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg",
+      "published_at": "2026-12-28T12:00:05Z",
+      "category": "Culture"
+    },
+    {
+      "id": "8e4e953159056b141564",
+      "source": "verge",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It…",
+      "image": "",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "Accessory Reviews"
+    },
+    {
+      "id": "1445f820a4edc5a06fa3",
+      "source": "verge",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary…",
+      "image": "",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "5095cab344a610ea019d",
+      "source": "wired",
+      "title": "The 6 Best Laptops for Battery Life",
+      "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "image": "https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a8985a82273f68122fe1",
+      "source": "wired",
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
+      "published_at": "2026-12-28T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "fc41b3fd4eb159c7ccbf",
+      "source": "wired",
+      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "image": "https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg",
+      "published_at": "2026-12-28T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "57b95e130cf346563c27",
+      "source": "wired",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
+      "published_at": "2026-12-28T11:00:00Z",
+      "category": "Business"
+    },
+    {
+      "id": "cacf3219d0d1abf9a6fd",
+      "source": "wired",
+      "title": "Carbon Removal’s New Hero? Big Oil",
+      "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg",
+      "published_at": "2026-12-28T11:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "a1dcb34295d3292c1c52",
+      "source": "wired",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+      "image": "https://media.wired.com/photos/6b231525278cc20d9ed70cb8/master/pass/_DSC5839.jpg",
+      "published_at": "2026-12-28T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "a8b2bfcc76f72f609d16",
+      "source": "wired",
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "url": "https://www.wired.com/story/best-cheap-phone-plans/",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+      "image": "https://media.wired.com/photos/6b29fd8c783370dd3d5db9de/master/pass/The-Best-Cheap-Cell-Phone-Plans.jpg",
+      "published_at": "2026-12-28T10:15:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "576cb232abb8864bdc5c",
+      "source": "wired",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+      "published_at": "2026-12-28T10:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "9c2dd25b8e4da7000bc5",
+      "source": "mit",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it…",
+      "image": "",
+      "published_at": "2026-12-28T10:00:00Z",
+      "category": "Biotechnology and health"
+    },
+    {
+      "id": "33b27f4615314241330e",
+      "source": "mit",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more…",
+      "image": "",
+      "published_at": "2026-12-28T10:00:00Z",
+      "category": "Uncategorized"
+    },
     {
       "id": "3337195e6abb42744799",
       "source": "verge",
@@ -513,36 +753,6 @@
       "category": "AI"
     },
     {
-      "id": "eb2515d7bd59f92d7761",
-      "source": "wired",
-      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "url": "https://www.wired.com/review/klh-audio-model-four/",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "image": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
-      "published_at": "2026-12-24T10:45:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "b19a8846e06f4454af6c",
-      "source": "wired",
-      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-      "url": "https://www.wired.com/review/pebble-index-01/",
-      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-      "image": "https://media.wired.com/photos/6b2a96d72a92a55da35eaacb/master/pass/DSC_0808.jpg",
-      "published_at": "2026-12-24T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9eb1fcf2ea9c763532cf",
-      "source": "wired",
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "image": "https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/master/pass/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg",
-      "published_at": "2026-12-24T10:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "62f7a86ea8987a5b3bf5",
       "source": "mit",
       "title": "AI is giving people an extreme case of future shock",
@@ -853,86 +1063,6 @@
       "category": "Features"
     },
     {
-      "id": "8a103e0098a9b9f0c37c",
-      "source": "verge",
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a…",
-      "image": "",
-      "published_at": "2026-12-23T12:00:00Z",
-      "category": "AI"
-    },
-    {
-      "id": "d15ee9e4898fde268ea7",
-      "source": "wired",
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "image": "https://media.wired.com/photos/6b240f31e90cf63e839cac51/master/pass/DSC_0713.jpg",
-      "published_at": "2026-12-23T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "9ebde7e7afa2b8e0a5c9",
-      "source": "wired",
-      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-      "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-      "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-      "image": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/master/pass/Sceye%20ST1%20Lauch%206.jpg",
-      "published_at": "2026-12-23T11:45:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "578ccd555da1267bb209",
-      "source": "wired",
-      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-      "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
-      "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
-      "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png",
-      "published_at": "2026-12-23T11:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "b7698f0a8573d2d8b950",
-      "source": "wired",
-      "title": "The Waymo Wars Are Just Beginning",
-      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-      "image": "https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg",
-      "published_at": "2026-12-23T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "1d064f1b888a7bec7928",
-      "source": "wired",
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-      "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
-      "image": "https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg",
-      "published_at": "2026-12-23T11:00:00Z",
-      "category": "Security"
-    },
-    {
-      "id": "8345ef5b084e23246503",
-      "source": "wired",
-      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover",
-      "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
-      "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
-      "image": "https://media.wired.com/photos/6b29d45e25bcb3bf15035350/master/pass/Review--Bose-Lifestyle-Ultra-Speaker.jpg",
-      "published_at": "2026-12-23T10:45:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "6a6040e61a67d05b5ef5",
-      "source": "verge",
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an…",
-      "image": "",
-      "published_at": "2026-12-23T10:39:56Z",
-      "category": "AI"
-    },
-    {
       "id": "3aa8c2dcf3eb36893c37",
       "source": "mit",
       "title": "This astrophysicist’s techniques could reveal the very first stars",
@@ -951,16 +1081,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
       "published_at": "2026-12-22T23:14:44Z",
       "category": "Space"
-    },
-    {
-      "id": "1d783d3e353f69c7a36e",
-      "source": "verge",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without…",
-      "image": "",
-      "published_at": "2026-12-22T22:54:35Z",
-      "category": "AI"
     },
     {
       "id": "0a76128cea2e73bd37f1",
@@ -1003,26 +1123,6 @@
       "category": "Policy"
     },
     {
-      "id": "c1929b9399751e556d3a",
-      "source": "verge",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious…",
-      "image": "",
-      "published_at": "2026-12-22T19:43:10Z",
-      "category": "AI"
-    },
-    {
-      "id": "7d3df71917e709f276a9",
-      "source": "verge",
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
-      "image": "",
-      "published_at": "2026-12-22T19:33:44Z",
-      "category": "Gaming"
-    },
-    {
       "id": "0d34344e30a062dea036",
       "source": "ars",
       "title": "Live-action Legend of Zelda gets first trailer",
@@ -1031,16 +1131,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
       "published_at": "2026-12-22T19:30:18Z",
       "category": "Culture"
-    },
-    {
-      "id": "2e080034b3f644bdcc06",
-      "source": "verge",
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of…",
-      "image": "",
-      "published_at": "2026-12-22T17:49:44Z",
-      "category": "Deals"
     },
     {
       "id": "d8f7ebdb2dbc82182416",
@@ -1053,16 +1143,6 @@
       "category": "AI"
     },
     {
-      "id": "06cfbbd4fa961ebc7a65",
-      "source": "verge",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking…",
-      "image": "",
-      "published_at": "2026-12-22T16:00:00Z",
-      "category": "Deals"
-    },
-    {
       "id": "1cecb984a6ed0e13d29a",
       "source": "ars",
       "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
@@ -1071,16 +1151,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
       "published_at": "2026-12-22T15:22:25Z",
       "category": "Space"
-    },
-    {
-      "id": "26f7ed71aa80b9cf41fa",
-      "source": "verge",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing…",
-      "image": "",
-      "published_at": "2026-12-22T15:19:40Z",
-      "category": "Gaming"
     },
     {
       "id": "9d4b64fec58878b0f45e",
@@ -1163,26 +1233,6 @@
       "category": "Culture"
     },
     {
-      "id": "f61aaaa68ea0b3b1747d",
-      "source": "ars",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-      "published_at": "2026-12-21T21:08:03Z",
-      "category": "AI"
-    },
-    {
-      "id": "87df3816e2bcb2e5d7d6",
-      "source": "ars",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-      "published_at": "2026-12-21T20:29:59Z",
-      "category": "AI"
-    },
-    {
       "id": "bad0ee9ccd4bc6e57b48",
       "source": "mit",
       "title": "Why biologists sense an AI reckoning ahead",
@@ -1191,36 +1241,6 @@
       "image": "",
       "published_at": "2026-12-21T19:26:41Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "2ce7ecb1ef0b5eff4761",
-      "source": "ars",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
-      "published_at": "2026-12-21T19:11:18Z",
-      "category": "Space"
-    },
-    {
-      "id": "9377ef779b3f5bafc7b0",
-      "source": "ars",
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
-      "published_at": "2026-12-21T19:08:04Z",
-      "category": "Policy"
-    },
-    {
-      "id": "a4fe8cb4b5a76b92c306",
-      "source": "ars",
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
-      "published_at": "2026-12-21T16:54:31Z",
-      "category": "Science"
     },
     {
       "id": "8a172203b2038e37fea9",
@@ -1380,36 +1400,6 @@
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither…",
       "image": "",
       "published_at": "2026-12-15T08:24:23Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "472cf79259e9cc7f5a70",
-      "source": "mit",
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…",
-      "image": "",
-      "published_at": "2026-12-14T18:07:49Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "3b54983752a59888693d",
-      "source": "mit",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug…",
-      "image": "",
-      "published_at": "2026-12-14T13:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "df563c82dfd76c7c273c",
-      "source": "mit",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster…",
-      "image": "",
-      "published_at": "2026-12-14T10:00:00Z",
       "category": "Artificial intelligence"
     }
   ]

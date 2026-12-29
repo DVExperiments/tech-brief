@@ -1,37 +1,77 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T18:02:41Z",
+  "updated_at": "2026-12-29T23:40:06Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T18:02:41Z",
+      "last_success_at": "2026-12-29T23:40:06Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T18:02:41Z",
+      "last_success_at": "2026-12-29T23:40:06Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 29,
-      "last_success_at": "2026-12-29T18:02:41Z",
+      "last_success_at": "2026-12-29T23:40:06Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T18:02:41Z",
+      "last_success_at": "2026-12-29T23:40:06Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "7d91abc6ba9e37129745",
+      "source": "verge",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural…",
+      "image": "",
+      "published_at": "2026-12-29T23:24:45Z",
+      "category": "Energy"
+    },
+    {
+      "id": "24c7b703841a2151f342",
+      "source": "verge",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point…",
+      "image": "",
+      "published_at": "2026-12-29T22:44:41Z",
+      "category": "AI"
+    },
+    {
+      "id": "dccea059044d819933e7",
+      "source": "ars",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+      "published_at": "2026-12-29T20:41:40Z",
+      "category": "Science"
+    },
+    {
+      "id": "0f31634774c9848b0e53",
+      "source": "ars",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+      "published_at": "2026-12-29T18:10:01Z",
+      "category": "Science"
+    },
     {
       "id": "e19b51cf4518da23bbfe",
       "source": "verge",
@@ -963,16 +1003,6 @@
       "category": "Science"
     },
     {
-      "id": "579360084457d85c79d1",
-      "source": "verge",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now…",
-      "image": "",
-      "published_at": "2026-12-23T18:47:35Z",
-      "category": "Deals"
-    },
-    {
       "id": "c769c548a9e071227ed4",
       "source": "ars",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -1041,16 +1071,6 @@
       "image": "",
       "published_at": "2026-12-23T17:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "b60a696b1cd105e29dd6",
-      "source": "verge",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week…",
-      "image": "",
-      "published_at": "2026-12-23T16:46:55Z",
-      "category": "CES"
     },
     {
       "id": "31cadd8e23513fc97c6d",
@@ -1201,26 +1221,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
       "published_at": "2026-12-22T17:20:26Z",
       "category": "AI"
-    },
-    {
-      "id": "1cecb984a6ed0e13d29a",
-      "source": "ars",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
-      "published_at": "2026-12-22T15:22:25Z",
-      "category": "Space"
-    },
-    {
-      "id": "9d4b64fec58878b0f45e",
-      "source": "ars",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-      "published_at": "2026-12-22T14:12:21Z",
-      "category": "Policy"
     },
     {
       "id": "2f74370be1a04a00520b",

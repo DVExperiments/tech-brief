@@ -1,37 +1,247 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:02:45Z",
+  "updated_at": "2026-12-29T18:02:41Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T10:02:44Z",
+      "last_success_at": "2026-12-29T18:02:41Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T10:02:45Z",
+      "last_success_at": "2026-12-29T18:02:41Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 28,
-      "last_success_at": "2026-12-29T10:02:45Z",
+      "count": 29,
+      "last_success_at": "2026-12-29T18:02:41Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T10:02:45Z",
+      "last_success_at": "2026-12-29T18:02:41Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "e19b51cf4518da23bbfe",
+      "source": "verge",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the…",
+      "image": "",
+      "published_at": "2026-12-29T16:30:00Z",
+      "category": "Deals"
+    },
+    {
+      "id": "b4d979b18abd2e36aad8",
+      "source": "verge",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it…",
+      "image": "",
+      "published_at": "2026-12-29T16:04:50Z",
+      "category": "Gaming"
+    },
+    {
+      "id": "6cbb2f7c1f6a426c8c64",
+      "source": "verge",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially…",
+      "image": "",
+      "published_at": "2026-12-29T14:00:00Z",
+      "category": "Accessory Reviews"
+    },
+    {
+      "id": "364c15dab568534bfeff",
+      "source": "verge",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to…",
+      "image": "",
+      "published_at": "2026-12-29T14:00:00Z",
+      "category": "Apps"
+    },
+    {
+      "id": "a2f0ab6cd288bec4ea6d",
+      "source": "verge",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a…",
+      "image": "",
+      "published_at": "2026-12-29T13:57:14Z",
+      "category": "AI"
+    },
+    {
+      "id": "52dba5bd366e40200af6",
+      "source": "ars",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+      "published_at": "2026-12-29T13:00:18Z",
+      "category": "Health"
+    },
+    {
+      "id": "e035b170993148caac4d",
+      "source": "verge",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the…",
+      "image": "",
+      "published_at": "2026-12-29T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "4d602fde7aa2e254f3ab",
+      "source": "verge",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
+      "image": "",
+      "published_at": "2026-12-29T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "16b4be2baaee0578a279",
+      "source": "ars",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+      "published_at": "2026-12-29T12:00:15Z",
+      "category": "Culture"
+    },
+    {
+      "id": "ca67c884bab4f435d87e",
+      "source": "verge",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly…",
+      "image": "",
+      "published_at": "2026-12-29T12:00:00Z",
+      "category": "Entertainment"
+    },
+    {
+      "id": "9afb4e54510bda082db9",
+      "source": "wired",
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
+      "image": "https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG",
+      "published_at": "2026-12-29T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7eacf60798e78ead241a",
+      "source": "wired",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
+      "image": "https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg",
+      "published_at": "2026-12-29T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "539f3845ee36f71ea58c",
+      "source": "wired",
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
+      "image": "https://media.wired.com/photos/68d4d39bf831ba27b0048ddd/master/pass/Should%20You%20Buy%20a%20Chromebook%20or%20a%20Windows%20Laptop_.png",
+      "published_at": "2026-12-29T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "74bab5eec7b90a72ba85",
+      "source": "verge",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\"…",
+      "image": "",
+      "published_at": "2026-12-29T11:11:29Z",
+      "category": "AI"
+    },
+    {
+      "id": "515b3dd4c48f0d231756",
+      "source": "wired",
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+      "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
+      "image": "https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg",
+      "published_at": "2026-12-29T11:01:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "46a4d94f0757826b3051",
+      "source": "wired",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
+      "image": "https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg",
+      "published_at": "2026-12-29T11:00:00Z",
+      "category": "Politics"
+    },
+    {
+      "id": "ac043e306a77636ec0be",
+      "source": "wired",
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+      "published_at": "2026-12-29T11:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "2206e1fe0897783c6650",
+      "source": "wired",
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "url": "https://www.wired.com/review/att-wireless/",
+      "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+      "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
+      "published_at": "2026-12-29T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f5074b8363d8f72233b2",
+      "source": "wired",
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "published_at": "2026-12-29T10:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "cd0808d5ad835600a8f3",
+      "source": "mit",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an…",
+      "image": "",
+      "published_at": "2026-12-29T10:00:00Z",
+      "category": "Space"
+    },
+    {
+      "id": "206f1e03e8a1b7748441",
+      "source": "mit",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single…",
+      "image": "",
+      "published_at": "2026-12-29T10:00:00Z",
+      "category": "Computing"
+    },
     {
       "id": "315f0b1fff4f166b6051",
       "source": "ars",
@@ -553,16 +763,6 @@
       "category": "Gear"
     },
     {
-      "id": "3f27b54173ed6152bdba",
-      "source": "wired",
-      "title": "Element Roku TV Smart Projector Review: Simply Budget",
-      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
-      "published_at": "2026-12-25T11:15:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "f5fe42ee6fc2e1fb6f48",
       "source": "ars",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -571,46 +771,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
       "published_at": "2026-12-25T11:00:28Z",
       "category": "Tech"
-    },
-    {
-      "id": "345d9bb8279eb06bd537",
-      "source": "wired",
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
-      "published_at": "2026-12-25T11:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7d8d3d9eafa4e95e6ee9",
-      "source": "wired",
-      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
-      "published_at": "2026-12-25T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "fddb7e171fedea49b09a",
-      "source": "wired",
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
-      "published_at": "2026-12-25T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "eb1a9eec716b5e966000",
-      "source": "wired",
-      "title": "This Is What a Quantum Guitar Sounds Like",
-      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-      "image": "https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/master/pass/guitarra.jpg",
-      "published_at": "2026-12-25T10:00:00Z",
-      "category": "Science"
     },
     {
       "id": "26e9f2debe5a75b56185",
@@ -723,16 +883,6 @@
       "category": "AI"
     },
     {
-      "id": "3a5990b3914ca8038c7c",
-      "source": "wired",
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
-      "published_at": "2026-12-24T11:30:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "7d7d4b3f7f9230e1621e",
       "source": "verge",
       "title": "The FCC is retroactively banning ‘DJI white-label’ products",
@@ -741,26 +891,6 @@
       "image": "",
       "published_at": "2026-12-24T11:27:03Z",
       "category": "Cameras"
-    },
-    {
-      "id": "e930e5cccd729a51d89d",
-      "source": "wired",
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
-      "published_at": "2026-12-24T11:02:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "d9dfc549ebacc6dbcb80",
-      "source": "wired",
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-      "published_at": "2026-12-24T11:00:00Z",
-      "category": "Culture"
     },
     {
       "id": "32e3c1d8f50a49b3b12e",
@@ -923,16 +1053,6 @@
       "category": "CES"
     },
     {
-      "id": "da4123b07a607a89144f",
-      "source": "verge",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety…",
-      "image": "",
-      "published_at": "2026-12-23T16:07:21Z",
-      "category": "AI"
-    },
-    {
       "id": "31cadd8e23513fc97c6d",
       "source": "ars",
       "title": "US AI regulations, from principles to (a lack of) actions",
@@ -941,16 +1061,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "published_at": "2026-12-23T16:01:07Z",
       "category": "AI"
-    },
-    {
-      "id": "564c632d983fec065648",
-      "source": "verge",
-      "title": "2026, shipped",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So…",
-      "image": "",
-      "published_at": "2026-12-23T16:00:00Z",
-      "category": "Verge Product Updates"
     },
     {
       "id": "5e419616ae3e1f51002a",
@@ -973,36 +1083,6 @@
       "category": "Policy"
     },
     {
-      "id": "06220e10acbaa632f960",
-      "source": "verge",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo…",
-      "image": "",
-      "published_at": "2026-12-23T15:15:42Z",
-      "category": "Deals"
-    },
-    {
-      "id": "02632f0e1dbc0f8979cd",
-      "source": "verge",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to…",
-      "image": "",
-      "published_at": "2026-12-23T15:13:22Z",
-      "category": "AI"
-    },
-    {
-      "id": "808b24966d7ef3449ee0",
-      "source": "verge",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or…",
-      "image": "",
-      "published_at": "2026-12-23T15:00:00Z",
-      "category": "Entertainment"
-    },
-    {
       "id": "79af27786c04b580bcc4",
       "source": "ars",
       "title": "Slate starts truck production, says deliveries will start in 2026",
@@ -1013,26 +1093,6 @@
       "category": "Cars"
     },
     {
-      "id": "13da405f4f996e1072c3",
-      "source": "verge",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant -…",
-      "image": "",
-      "published_at": "2026-12-23T14:03:21Z",
-      "category": "AI"
-    },
-    {
-      "id": "8c36b41258e6aebf88cd",
-      "source": "verge",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price…",
-      "image": "",
-      "published_at": "2026-12-23T13:30:00Z",
-      "category": "Apple"
-    },
-    {
       "id": "5196e91e389fb9f16d91",
       "source": "mit",
       "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -1041,26 +1101,6 @@
       "image": "",
       "published_at": "2026-12-23T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "3cb9bcd979b3ebb22901",
-      "source": "verge",
-      "title": "The year wearables got creepy",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year…",
-      "image": "",
-      "published_at": "2026-12-23T13:00:00Z",
-      "category": "Column"
-    },
-    {
-      "id": "9813734af36c295ed22f",
-      "source": "verge",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears…",
-      "image": "",
-      "published_at": "2026-12-23T12:30:00Z",
-      "category": "AI"
     },
     {
       "id": "87c485a9d2c230c023b8",
@@ -1213,26 +1253,6 @@
       "category": "Culture"
     },
     {
-      "id": "6ed3efc02bbf0c401154",
-      "source": "ars",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
-      "published_at": "2026-12-22T03:49:39Z",
-      "category": "Space"
-    },
-    {
-      "id": "1bc4ff7b5c04e6edd9da",
-      "source": "ars",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-      "published_at": "2026-12-21T22:11:56Z",
-      "category": "Tech"
-    },
-    {
       "id": "bad0ee9ccd4bc6e57b48",
       "source": "mit",
       "title": "Why biologists sense an AI reckoning ahead",
@@ -1381,16 +1401,6 @@
       "image": "",
       "published_at": "2026-12-16T10:00:00Z",
       "category": "Business"
-    },
-    {
-      "id": "0cd68e82c1e9a591ed80",
-      "source": "mit",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal…",
-      "image": "",
-      "published_at": "2026-12-15T13:10:00Z",
-      "category": "The Download"
     }
   ]
 }

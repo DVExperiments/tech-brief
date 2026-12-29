@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:24:45Z",
+  "updated_at": "2026-12-29T10:02:45Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T02:24:44Z",
+      "last_success_at": "2026-12-29T10:02:44Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T02:24:45Z",
+      "last_success_at": "2026-12-29T10:02:45Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 29,
-      "last_success_at": "2026-12-29T02:24:45Z",
+      "count": 28,
+      "last_success_at": "2026-12-29T10:02:45Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T02:24:45Z",
+      "last_success_at": "2026-12-29T10:02:45Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
@@ -1391,16 +1391,6 @@
       "image": "",
       "published_at": "2026-12-15T13:10:00Z",
       "category": "The Download"
-    },
-    {
-      "id": "f732940b1eabdc1a50b8",
-      "source": "mit",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither…",
-      "image": "",
-      "published_at": "2026-12-15T08:24:23Z",
-      "category": "Artificial intelligence"
     }
   ]
 }

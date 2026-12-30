@@ -1,37 +1,137 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:19:39Z",
+  "updated_at": "2026-12-30T18:43:37Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T11:19:39Z",
+      "last_success_at": "2026-12-30T18:43:37Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T11:19:39Z",
+      "last_success_at": "2026-12-30T18:43:37Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 31,
-      "last_success_at": "2026-12-30T11:19:39Z",
+      "count": 27,
+      "last_success_at": "2026-12-30T18:43:37Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T11:19:39Z",
+      "last_success_at": "2026-12-30T18:43:37Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "8cb83f11cc5bfdcc889b",
+      "source": "verge",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi…",
+      "image": "",
+      "published_at": "2026-12-30T18:25:25Z",
+      "category": "Business"
+    },
+    {
+      "id": "288fe7c8d0c75ec37142",
+      "source": "verge",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the…",
+      "image": "",
+      "published_at": "2026-12-30T15:23:46Z",
+      "category": "News"
+    },
+    {
+      "id": "22c19cee9f61b8326575",
+      "source": "verge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times…",
+      "image": "",
+      "published_at": "2026-12-30T14:28:47Z",
+      "category": "AI"
+    },
+    {
+      "id": "33c8b4524c19e5da002e",
+      "source": "verge",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's…",
+      "image": "",
+      "published_at": "2026-12-30T14:00:00Z",
+      "category": "Gadgets"
+    },
+    {
+      "id": "b8b667d26a1214ca519c",
+      "source": "ars",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "published_at": "2026-12-30T13:00:27Z",
+      "category": "Tech"
+    },
+    {
+      "id": "dd235099f8ed0dfce7ee",
+      "source": "verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia…",
+      "image": "",
+      "published_at": "2026-12-30T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "c7f65cfa4f75f37bd640",
+      "source": "ars",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+      "published_at": "2026-12-30T12:00:04Z",
+      "category": "Features"
+    },
+    {
+      "id": "802ffa10b818bb37db8d",
+      "source": "verge",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them…",
+      "image": "",
+      "published_at": "2026-12-30T12:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "7972a1414a38f6fc13d6",
+      "source": "wired",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "published_at": "2026-12-30T11:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "70fad51e60c43a25f8a5",
+      "source": "wired",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
+      "image": "https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg",
+      "published_at": "2026-12-30T11:30:00Z",
+      "category": "Science"
+    },
     {
       "id": "db2aaf4b139e03283a8d",
       "source": "verge",
@@ -793,26 +893,6 @@
       "category": "Gear"
     },
     {
-      "id": "94fc8f0e93c54d56488e",
-      "source": "wired",
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-      "published_at": "2026-12-26T11:00:00Z",
-      "category": "Business"
-    },
-    {
-      "id": "ae4246f9f4b2298229ab",
-      "source": "wired",
-      "title": "Prediction Markets Are Ruining Reality TV",
-      "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-      "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
-      "image": "https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg",
-      "published_at": "2026-12-26T11:00:00Z",
-      "category": "Culture"
-    },
-    {
       "id": "a9c180b33aaa817b413e",
       "source": "verge",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -923,26 +1003,6 @@
       "category": "Features"
     },
     {
-      "id": "4044cb41e6423a3c82b2",
-      "source": "verge",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful…",
-      "image": "",
-      "published_at": "2026-12-24T13:00:00Z",
-      "category": "Deals"
-    },
-    {
-      "id": "ffd5c1133b6b507b0f58",
-      "source": "verge",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
-      "image": "",
-      "published_at": "2026-12-24T12:34:55Z",
-      "category": "Gadgets"
-    },
-    {
       "id": "89fcfb017c96e83054f5",
       "source": "ars",
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -951,36 +1011,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
       "published_at": "2026-12-24T12:00:10Z",
       "category": "Features"
-    },
-    {
-      "id": "79e9b52288b6e42c935c",
-      "source": "verge",
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no…",
-      "image": "",
-      "published_at": "2026-12-24T12:00:00Z",
-      "category": "AI"
-    },
-    {
-      "id": "7d7d4b3f7f9230e1621e",
-      "source": "verge",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones…",
-      "image": "",
-      "published_at": "2026-12-24T11:27:03Z",
-      "category": "Cameras"
-    },
-    {
-      "id": "32e3c1d8f50a49b3b12e",
-      "source": "verge",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed…",
-      "image": "",
-      "published_at": "2026-12-24T10:50:37Z",
-      "category": "AI"
     },
     {
       "id": "62f7a86ea8987a5b3bf5",
@@ -1001,16 +1031,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
       "published_at": "2026-12-23T23:10:59Z",
       "category": "Culture"
-    },
-    {
-      "id": "e137cb681c36f91c81e4",
-      "source": "verge",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some…",
-      "image": "",
-      "published_at": "2026-12-23T21:40:44Z",
-      "category": "News"
     },
     {
       "id": "10084b0f4d2a5f6e2b28",
@@ -1233,26 +1253,6 @@
       "category": "Policy"
     },
     {
-      "id": "0d34344e30a062dea036",
-      "source": "ars",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-      "published_at": "2026-12-22T19:30:18Z",
-      "category": "Culture"
-    },
-    {
-      "id": "d8f7ebdb2dbc82182416",
-      "source": "ars",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-      "published_at": "2026-12-22T17:20:26Z",
-      "category": "AI"
-    },
-    {
       "id": "2f74370be1a04a00520b",
       "source": "mit",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -1380,46 +1380,6 @@
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom…",
       "image": "",
       "published_at": "2026-12-17T09:40:09Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "ee02d9732d0ebda1e4d0",
-      "source": "mit",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has…",
-      "image": "",
-      "published_at": "2026-12-16T14:10:00Z",
-      "category": "The Download"
-    },
-    {
-      "id": "32ae9e80aabb9e906d94",
-      "source": "mit",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly…",
-      "image": "",
-      "published_at": "2026-12-16T14:00:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "32e677f22ad0e2b01835",
-      "source": "mit",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing…",
-      "image": "",
-      "published_at": "2026-12-16T13:30:00Z",
-      "category": "Artificial intelligence"
-    },
-    {
-      "id": "fd508e7d358c429f772c",
-      "source": "mit",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside…",
-      "image": "",
-      "published_at": "2026-12-16T13:00:00Z",
       "category": "Artificial intelligence"
     }
   ]

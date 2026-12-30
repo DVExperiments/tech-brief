@@ -1,37 +1,127 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:40:06Z",
+  "updated_at": "2026-12-30T11:19:39Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T23:40:06Z",
+      "last_success_at": "2026-12-30T11:19:39Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T23:40:06Z",
+      "last_success_at": "2026-12-30T11:19:39Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 29,
-      "last_success_at": "2026-12-29T23:40:06Z",
+      "count": 31,
+      "last_success_at": "2026-12-30T11:19:39Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-29T23:40:06Z",
+      "last_success_at": "2026-12-30T11:19:39Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "db2aaf4b139e03283a8d",
+      "source": "verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
+      "image": "",
+      "published_at": "2026-12-30T11:00:48Z",
+      "category": "AI"
+    },
+    {
+      "id": "5daf801ba5e4ee8834f4",
+      "source": "wired",
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "published_at": "2026-12-30T11:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "b996e5665ab04a22b59c",
+      "source": "wired",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+      "published_at": "2026-12-30T11:00:00Z",
+      "category": "Security"
+    },
+    {
+      "id": "dd477219e8df47c4230b",
+      "source": "wired",
+      "title": "The Year That MAHA Crashed and Burned",
+      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
+      "image": "https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg",
+      "published_at": "2026-12-30T11:00:00Z",
+      "category": "Culture"
+    },
+    {
+      "id": "119b023775af732a35fd",
+      "source": "wired",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
+      "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
+      "published_at": "2026-12-30T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "c9a73c6bbac1bfe1c130",
+      "source": "wired",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
+      "image": "https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/master/pass/GettyImages-2291885807.jpg",
+      "published_at": "2026-12-30T10:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "f42934bac19c3196d423",
+      "source": "mit",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days…",
+      "image": "",
+      "published_at": "2026-12-30T10:00:00Z",
+      "category": "Biotechnology and health"
+    },
+    {
+      "id": "1217201e4ca3004a2d88",
+      "source": "mit",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and…",
+      "image": "",
+      "published_at": "2026-12-30T10:00:00Z",
+      "category": "Climate change and energy"
+    },
+    {
+      "id": "63f7312106c99316c5e7",
+      "source": "mit",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in…",
+      "image": "",
+      "published_at": "2026-12-30T10:00:00Z",
+      "category": "Biotechnology and health"
+    },
     {
       "id": "7d91abc6ba9e37129745",
       "source": "verge",
@@ -723,46 +813,6 @@
       "category": "Culture"
     },
     {
-      "id": "538149ed04b869e77849",
-      "source": "wired",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-      "published_at": "2026-12-26T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "53bb6e3df5700ab3ac50",
-      "source": "wired",
-      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-      "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
-      "published_at": "2026-12-26T10:30:00Z",
-      "category": "Science"
-    },
-    {
-      "id": "47deaead0a655dbecde0",
-      "source": "wired",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-      "published_at": "2026-12-26T10:00:00Z",
-      "category": "Security / Security Advice"
-    },
-    {
-      "id": "eb146e3f8b6099c14e5e",
-      "source": "wired",
-      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-      "url": "https://www.wired.com/story/att-vs-tmobile/",
-      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-      "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg",
-      "published_at": "2026-12-26T10:00:00Z",
-      "category": "Gear"
-    },
-    {
       "id": "a9c180b33aaa817b413e",
       "source": "verge",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
@@ -791,16 +841,6 @@
       "image": "",
       "published_at": "2026-12-25T12:00:00Z",
       "category": "Cars"
-    },
-    {
-      "id": "b1730a875123721be641",
-      "source": "wired",
-      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
-      "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
-      "published_at": "2026-12-25T12:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "f5fe42ee6fc2e1fb6f48",
@@ -971,16 +1011,6 @@
       "image": "",
       "published_at": "2026-12-23T21:40:44Z",
       "category": "News"
-    },
-    {
-      "id": "a11a6c2a6defd5e6ce97",
-      "source": "verge",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from…",
-      "image": "",
-      "published_at": "2026-12-23T21:09:22Z",
-      "category": "Autonomous Cars"
     },
     {
       "id": "10084b0f4d2a5f6e2b28",
@@ -1391,16 +1421,6 @@
       "image": "",
       "published_at": "2026-12-16T13:00:00Z",
       "category": "Artificial intelligence"
-    },
-    {
-      "id": "6927cfabf39da3f8a8f1",
-      "source": "mit",
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the…",
-      "image": "",
-      "published_at": "2026-12-16T10:00:00Z",
-      "category": "Business"
     }
   ]
 }

@@ -1,37 +1,67 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:43:37Z",
+  "updated_at": "2026-12-31T00:06:48Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T18:43:37Z",
+      "last_success_at": "2026-12-31T00:06:47Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T18:43:37Z",
+      "last_success_at": "2026-12-31T00:06:47Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
       "count": 27,
-      "last_success_at": "2026-12-30T18:43:37Z",
+      "last_success_at": "2026-12-31T00:06:48Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-30T18:43:37Z",
+      "last_success_at": "2026-12-31T00:06:48Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "eef97448d9f1dd1c0427",
+      "source": "verge",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical…",
+      "image": "",
+      "published_at": "2026-12-30T22:59:07Z",
+      "category": "Environment"
+    },
+    {
+      "id": "a5e4e7390fe69e9a97d2",
+      "source": "ars",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+      "published_at": "2026-12-30T21:07:58Z",
+      "category": "Science"
+    },
+    {
+      "id": "ea595c7ca28f164a1472",
+      "source": "ars",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "published_at": "2026-12-30T20:12:33Z",
+      "category": "Science"
+    },
     {
       "id": "8cb83f11cc5bfdcc889b",
       "source": "verge",
@@ -983,16 +1013,6 @@
       "category": "Science"
     },
     {
-      "id": "da1b981f247e77d7ec16",
-      "source": "verge",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted…",
-      "image": "",
-      "published_at": "2026-12-24T13:08:03Z",
-      "category": "AI"
-    },
-    {
       "id": "3acb3b0edd92bf1ed45c",
       "source": "ars",
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -1231,26 +1251,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
       "published_at": "2026-12-22T20:54:28Z",
       "category": "Tech"
-    },
-    {
-      "id": "b0ec478a0ed1b7d39a49",
-      "source": "ars",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "summary": "The privilege escalation flaw dates back to December 2018.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
-      "published_at": "2026-12-22T20:30:45Z",
-      "category": "Tech"
-    },
-    {
-      "id": "92ebca32737be76ed381",
-      "source": "ars",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
-      "published_at": "2026-12-22T19:55:05Z",
-      "category": "Policy"
     },
     {
       "id": "2f74370be1a04a00520b",

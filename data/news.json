@@ -1,37 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:55:12Z",
+  "updated_at": "2026-12-31T21:24:29Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-31T14:55:12Z",
+      "last_success_at": "2026-12-31T21:24:29Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-31T14:55:12Z",
+      "last_success_at": "2026-12-31T21:24:29Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
       "status": "ok",
-      "count": 25,
-      "last_success_at": "2026-12-31T14:55:12Z",
+      "count": 24,
+      "last_success_at": "2026-12-31T21:24:29Z",
       "feed_url": "https://www.technologyreview.com/feed/",
       "error": null
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2026-12-31T14:55:12Z",
+      "last_success_at": "2026-12-31T21:24:29Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "63f8fabfc797cc2d886b",
+      "source": "verge",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing]…",
+      "image": "",
+      "published_at": "2026-12-31T19:24:54Z",
+      "category": "Environment"
+    },
     {
       "id": "70ae11d03aca8819b37a",
       "source": "ars",
@@ -993,16 +1003,6 @@
       "category": "Instagram"
     },
     {
-      "id": "47915139b5a8e8f006ac",
-      "source": "verge",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-      "image": "",
-      "published_at": "2026-12-25T12:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "f5fe42ee6fc2e1fb6f48",
       "source": "ars",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -1351,16 +1351,6 @@
       "image": "",
       "published_at": "2026-12-18T10:00:00Z",
       "category": "Climate change and energy"
-    },
-    {
-      "id": "814e034fd72c01f1d20b",
-      "source": "mit",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an…",
-      "image": "",
-      "published_at": "2026-12-17T18:30:17Z",
-      "category": "Biotechnology and health"
     }
   ]
 }

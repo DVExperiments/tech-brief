@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:13:24Z",
+  "updated_at": "2027-01-01T23:43:05Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T18:13:22Z",
+      "last_success_at": "2027-01-01T23:43:03Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T18:13:22Z",
+      "last_success_at": "2027-01-01T23:43:03Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
@@ -26,12 +26,32 @@
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T18:13:24Z",
+      "last_success_at": "2027-01-01T23:43:05Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "c67be104fc1f99210827",
+      "source": "verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+      "image": "",
+      "published_at": "2027-01-01T21:08:31Z",
+      "category": "AI"
+    },
+    {
+      "id": "6869eaafad176e794c43",
+      "source": "ars",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "published_at": "2027-01-01T19:01:50Z",
+      "category": "Science"
+    },
     {
       "id": "fcfc46e0f307445acaac",
       "source": "verge",
@@ -1023,16 +1043,6 @@
       "category": "Accessory Reviews"
     },
     {
-      "id": "1445f820a4edc5a06fa3",
-      "source": "verge",
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary…",
-      "image": "",
-      "published_at": "2026-12-28T12:00:00Z",
-      "category": "AI"
-    },
-    {
       "id": "9c2dd25b8e4da7000bc5",
       "source": "mit",
       "title": "This invisible light could make indoor air safer",
@@ -1231,16 +1241,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "published_at": "2026-12-23T16:01:07Z",
       "category": "AI"
-    },
-    {
-      "id": "5e419616ae3e1f51002a",
-      "source": "ars",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-      "published_at": "2026-12-23T15:34:47Z",
-      "category": "Space"
     },
     {
       "id": "5196e91e389fb9f16d91",

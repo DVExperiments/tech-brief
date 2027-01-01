@@ -1,37 +1,187 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T09:47:55Z",
+  "updated_at": "2027-01-01T18:13:24Z",
   "sources": {
     "verge": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T09:47:55Z",
+      "last_success_at": "2027-01-01T18:13:22Z",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "error": null
     },
     "wired": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T09:47:55Z",
+      "last_success_at": "2027-01-01T18:13:22Z",
       "feed_url": "https://www.wired.com/feed/rss",
       "error": null
     },
     "mit": {
-      "status": "ok",
+      "status": "stale",
       "count": 24,
       "last_success_at": "2027-01-01T09:47:55Z",
       "feed_url": "https://www.technologyreview.com/feed/",
-      "error": null
+      "error": "ParseError: not well-formed (invalid token): line 262, column 245; ParseError: not well-formed (invalid token): line 262, column 245; ParseError: not well-formed (invalid token): line 262, column 245"
     },
     "ars": {
       "status": "ok",
       "count": 36,
-      "last_success_at": "2027-01-01T09:47:55Z",
+      "last_success_at": "2027-01-01T18:13:24Z",
       "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
       "error": null
     }
   },
   "articles": [
+    {
+      "id": "fcfc46e0f307445acaac",
+      "source": "verge",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most…",
+      "image": "",
+      "published_at": "2027-01-01T18:03:32Z",
+      "category": "Google"
+    },
+    {
+      "id": "12b1c422ce00c9b5e8da",
+      "source": "ars",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "published_at": "2027-01-01T17:01:02Z",
+      "category": "Science"
+    },
+    {
+      "id": "03ef8225b88bbbcb03d8",
+      "source": "verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't…",
+      "image": "",
+      "published_at": "2027-01-01T16:56:47Z",
+      "category": "AI"
+    },
+    {
+      "id": "52d982189b5572c4a55d",
+      "source": "ars",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "published_at": "2027-01-01T16:21:15Z",
+      "category": "Culture"
+    },
+    {
+      "id": "6959798c3e6d1ded9983",
+      "source": "ars",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "published_at": "2027-01-01T14:11:07Z",
+      "category": "Culture"
+    },
+    {
+      "id": "63126428c14fed8d55a0",
+      "source": "verge",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in…",
+      "image": "",
+      "published_at": "2027-01-01T14:00:00Z",
+      "category": "Copyright"
+    },
+    {
+      "id": "bc860d86b0e489875743",
+      "source": "verge",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on…",
+      "image": "",
+      "published_at": "2027-01-01T13:00:00Z",
+      "category": "AI"
+    },
+    {
+      "id": "701640eee6ce41d55e25",
+      "source": "verge",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most…",
+      "image": "",
+      "published_at": "2027-01-01T13:00:00Z",
+      "category": "CES"
+    },
+    {
+      "id": "908f7f51ef58f14ed543",
+      "source": "ars",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+      "published_at": "2027-01-01T13:00:00Z",
+      "category": "Science"
+    },
+    {
+      "id": "7cb4c52dacbba3d2d5d2",
+      "source": "ars",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+      "published_at": "2027-01-01T12:00:59Z",
+      "category": "AI"
+    },
+    {
+      "id": "37a75aa4b877d48e51c5",
+      "source": "wired",
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
+      "published_at": "2027-01-01T12:00:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "481b0c9eab1d7aa937fd",
+      "source": "wired",
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
+      "published_at": "2027-01-01T11:34:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "f42674540dec75f175d5",
+      "source": "wired",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
+      "published_at": "2027-01-01T11:09:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "7b1cebb3686da52e7ff0",
+      "source": "wired",
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/master/pass/120926-Best%20EV%2027.jpg",
+      "published_at": "2027-01-01T10:30:00Z",
+      "category": "Gear"
+    },
+    {
+      "id": "e56690dacedc87072628",
+      "source": "wired",
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "image": "https://media.wired.com/photos/6b28c8ad3b7ff4297f78c6ac/master/pass/GettyImages-2282015552.jpg",
+      "published_at": "2027-01-01T10:00:00Z",
+      "category": "Gear"
+    },
     {
       "id": "62dbba02251e08ab8e30",
       "source": "wired",
@@ -533,36 +683,6 @@
       "category": "Security"
     },
     {
-      "id": "dd477219e8df47c4230b",
-      "source": "wired",
-      "title": "The Year That MAHA Crashed and Burned",
-      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-      "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-      "image": "https://media.wired.com/photos/6b230a3adfcc50ef15f76867/master/pass/MAHA%20final.jpg",
-      "published_at": "2026-12-30T11:00:00Z",
-      "category": "Culture"
-    },
-    {
-      "id": "119b023775af732a35fd",
-      "source": "wired",
-      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-      "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-      "image": "https://media.wired.com/photos/6b287b75b22e55a831784fe0/master/pass/3.jpg",
-      "published_at": "2026-12-30T10:30:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "c9a73c6bbac1bfe1c130",
-      "source": "wired",
-      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-      "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-      "image": "https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/master/pass/GettyImages-2291885807.jpg",
-      "published_at": "2026-12-30T10:00:00Z",
-      "category": "Science"
-    },
-    {
       "id": "f42934bac19c3196d423",
       "source": "mit",
       "title": "Job titles of the future: Neural implant trainer",
@@ -731,26 +851,6 @@
       "image": "",
       "published_at": "2026-12-29T12:00:00Z",
       "category": "Entertainment"
-    },
-    {
-      "id": "9afb4e54510bda082db9",
-      "source": "wired",
-      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
-      "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
-      "image": "https://media.wired.com/photos/6b29df202a790a34c5aeff87/master/pass/IMG_3967.JPG",
-      "published_at": "2026-12-29T12:00:00Z",
-      "category": "Gear"
-    },
-    {
-      "id": "7eacf60798e78ead241a",
-      "source": "wired",
-      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
-      "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-      "image": "https://media.wired.com/photos/6b21bfe0d4eca3c692b3c7c1/master/pass/iFixit%20Workbench%20app%20SOURCE%20iFixit.jpg",
-      "published_at": "2026-12-29T12:00:00Z",
-      "category": "Gear"
     },
     {
       "id": "74bab5eec7b90a72ba85",
@@ -953,56 +1053,6 @@
       "category": "Uncategorized"
     },
     {
-      "id": "3337195e6abb42744799",
-      "source": "verge",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time…",
-      "image": "",
-      "published_at": "2026-12-27T14:00:00Z",
-      "category": "Gadgets"
-    },
-    {
-      "id": "38a57c1b9fd477a3c959",
-      "source": "verge",
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car…",
-      "image": "",
-      "published_at": "2026-12-27T12:00:00Z",
-      "category": "Books"
-    },
-    {
-      "id": "05d55bbea9024f12b324",
-      "source": "verge",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries…",
-      "image": "",
-      "published_at": "2026-12-26T13:00:00Z",
-      "category": "Analysis"
-    },
-    {
-      "id": "b18489df85d117152a56",
-      "source": "verge",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge…",
-      "image": "",
-      "published_at": "2026-12-26T12:00:00Z",
-      "category": "BMW"
-    },
-    {
-      "id": "a9c180b33aaa817b413e",
-      "source": "verge",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had…",
-      "image": "",
-      "published_at": "2026-12-25T13:00:00Z",
-      "category": "Instagram"
-    },
-    {
       "id": "f5fe42ee6fc2e1fb6f48",
       "source": "ars",
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -1193,26 +1243,6 @@
       "category": "Space"
     },
     {
-      "id": "8a1fcea9b1ca7bfe3516",
-      "source": "ars",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-      "published_at": "2026-12-23T15:30:14Z",
-      "category": "Policy"
-    },
-    {
-      "id": "79af27786c04b580bcc4",
-      "source": "ars",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-      "published_at": "2026-12-23T14:41:35Z",
-      "category": "Cars"
-    },
-    {
       "id": "5196e91e389fb9f16d91",
       "source": "mit",
       "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -1223,26 +1253,6 @@
       "category": "The Download"
     },
     {
-      "id": "87c485a9d2c230c023b8",
-      "source": "ars",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
-      "published_at": "2026-12-23T12:00:55Z",
-      "category": "Policy"
-    },
-    {
-      "id": "5c033c774f731b1f3230",
-      "source": "ars",
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "summary": "Wait, were there games released this year that weren't GTA VI ?",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
-      "published_at": "2026-12-23T12:00:48Z",
-      "category": "Features"
-    },
-    {
       "id": "3aa8c2dcf3eb36893c37",
       "source": "mit",
       "title": "This astrophysicist’s techniques could reveal the very first stars",
@@ -1250,16 +1260,6 @@
       "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in…",
       "image": "",
       "published_at": "2026-12-23T10:00:00Z",
-      "category": "Space"
-    },
-    {
-      "id": "43714a3e16b1fdc0604b",
-      "source": "ars",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
-      "published_at": "2026-12-22T23:14:44Z",
       "category": "Space"
     },
     {
